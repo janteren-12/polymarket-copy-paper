@@ -21,13 +21,17 @@ jobs:
         run: python bot.py
         env:
           MODE: copy
-      - name: Grok portfolio
+      - name: Install Anthropic SDK
+        run: pip install --quiet "anthropic>=2,<3"
+      - name: Claude portfolio
         continue-on-error: true
         run: python bot.py
         env:
           MODE: grok
-          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
-          GROK_MODEL: ${{ vars.GROK_MODEL || 'grok-4.7' }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          CLAUDE_EFFORT: ${{ vars.CLAUDE_EFFORT }}
+          MAX_AI_CALLS_PER_DAY: ${{ vars.MAX_AI_CALLS_PER_DAY || '40' }}
       - name: Save state
         run: |
           git config user.name "paper-bot"

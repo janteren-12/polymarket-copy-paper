@@ -20,12 +20,17 @@ START_BANKROLL = 1000.0
 MIN_HIS_TRADE_USD = 500.0
 MAX_MARKET_PCT = 0.15
 MIN_ORDER_USD = 1.0
-MODE = os.environ.get("MODE", "copy")            # "copy" = blind copy, "grok" = Grok decides
+# "copy" = blind copy, "grok" = the AI-decided portfolio. It now runs on Claude, not Grok.
+# The mode name and the *_grok.json file names stay so the external 2-day report keeps working.
+MODE = os.environ.get("MODE", "copy")
 STATE_FILE = os.environ.get("STATE_FILE", "state.json" if MODE == "copy" else "state_grok.json")
 DASH_FILE = os.environ.get("DASH_FILE", "docs/data.json" if MODE == "copy" else "docs/data_grok.json")
-XAI_KEY = os.environ.get("XAI_API_KEY", "")
-GROK_MODEL = os.environ.get("GROK_MODEL", "grok-4.7")
-MAX_GROK_CALLS_PER_DAY = int(os.environ.get("MAX_GROK_CALLS_PER_DAY", "40"))
+AI_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
+AI_MODEL = os.environ.get("CLAUDE_MODEL") or "claude-opus-5-5"
+AI_EFFORT = os.environ.get("CLAUDE_EFFORT") or "high"
+# Models that accept server-side refusal fallbacks (beta server-side-fallback-2026-07-01).
+FALLBACK_MODELS = {"claude-opus-5-5", "claude-opus-5", "claude-sonnet-5-5", "claude-fable-5-2", "claude-fable-5-1"}
+MAX_GROK_CALLS_PER_DAY = int(os.environ.get("MAX_AI_CALLS_PER_DAY", "40"))
 REVIEW_EVERY_H = 24
 
 DATA = "https://data-api.polymarket.com"
@@ -180,28 +185,29 @@ def grok_budget_ok(s):
 
 
 def ask_grok(s, payload):
-    """Send one decision request to Grok (xAI Responses API, with web + X search). Returns dict."""
+    """Send one decision request to Claude (Anthropic Messages API with web search). Returns dict."""
+    import anthropic
     day = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    s.setdefault("grok_calls", {})[day] = s["grok_calls"].get(day, 0) + 1
-    prompt = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "grok_prompt.md")).read()
-    body = json.dumps({
-        "model": GROK_MODEL,
-        "input": [{"role": "system", "content": prompt},
-                  {"role": "user", "content": json.dumps(payload)}],
-        "tools": [{"type": "web_search"}, {"type": "x_search"}],
-    }).encode()
-    req = urllib.request.Request("https://api.x.ai/v1/responses", data=body, method="POST",
-                                 headers={"Authorization": f"Bearer {XAI_KEY}",
-                                          "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=240) as r:
-        resp = json.loads(r.read().decode())
-    text = resp.get("output_text") or ""
-    if not text:
-        for item in resp.get("output", []):
-            for c in item.get("content", []) or []:
-                if c.get("type") in ("output_text", "text"):
-                    text += c.get("text", "")
-    text = text.strip()
+    calls = s.setdefault("grok_calls", {})
+    calls[day] = calls.get(day, 0) + 1
+    prompt = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ai_prompt.md"),
+                  encoding="utf-8").read()
+    client = anthropic.Anthropic(api_key=AI_KEY, timeout=300.0)
+    req = {"model": AI_MODEL, "max_tokens": 16000, "system": prompt,
+           "output_config": {"effort": AI_EFFORT},
+           "tools": [{"type": "web_search_20260318", "name": "web_search", "max_uses": 5}]}
+    if AI_MODEL in FALLBACK_MODELS:
+        req.update(betas=["server-side-fallback-2026-07-01"], fallbacks="default")
+    messages = [{"role": "user", "content": json.dumps(payload)}]
+    resp = client.beta.messages.create(messages=messages, **req)
+    for _ in range(5):   # web search can pause a long turn; resume it
+        if resp.stop_reason != "pause_turn":
+            break
+        messages.append({"role": "assistant", "content": resp.content})
+        resp = client.beta.messages.create(messages=messages, **req)
+    if resp.stop_reason in ("refusal", "pause_turn"):
+        raise RuntimeError(f"Claude stopped with {resp.stop_reason}")
+    text = "".join(b.text for b in resp.content if b.type == "text").strip()
     start, end = text.find("{"), text.rfind("}")
     return json.loads(text[start:end + 1])
 
@@ -253,14 +259,14 @@ def grok_review(s, marks):
                     s["cash"] += proceeds
                     p["shares"] -= sold
                     p["cost"] -= cost_part
-                    s["trades"].append({"time": iso(now_ts()), "side": "SELL (Grok)", "title": p["title"],
+                    s["trades"].append({"time": iso(now_ts()), "side": "SELL (Claude)", "title": p["title"],
                                         "outcome": p["outcome"], "our_price": round(avg, 4),
                                         "our_usd": round(proceeds, 2), "pnl": round(proceeds - cost_part, 2),
                                         "shares": round(sold, 2), "grok_reason": d.get("reason")})
                     if p["shares"] < 0.01:
-                        close(s, a, "Grok exit: " + str(d.get("reason")))
+                        close(s, a, "Claude exit: " + str(d.get("reason")))
         except Exception as e:
-            s["errors"].append(f"{iso(now_ts())} grok review {p['title']}: {e}")
+            s["errors"].append(f"{iso(now_ts())} claude review {p['title']}: {e}")
 
 
 # ---------- logic ----------
@@ -291,17 +297,17 @@ def handle_buy(s, t, his_value, marks):
     room = MAX_MARKET_PCT * eq - market_exposure(s, cond, marks)
     grok = None
     if MODE == "grok":
-        if not XAI_KEY:
-            return skip(s, t, "Grok: no XAI_API_KEY set")
+        if not AI_KEY:
+            return skip(s, t, "Claude: no ANTHROPIC_API_KEY set")
         if not grok_budget_ok(s):
-            return skip(s, t, "Grok: daily call budget used")
+            return skip(s, t, "Claude: daily call budget used")
         try:
             grok = grok_signal(s, t, pct, eq)
         except Exception as e:
-            s["errors"].append(f"{iso(now_ts())} grok {t.get('title')}: {e}")
-            return skip(s, t, "Grok: API error")
+            s["errors"].append(f"{iso(now_ts())} claude {t.get('title')}: {e}")
+            return skip(s, t, "Claude: API error")
         if grok.get("action") != "COPY":
-            return skip(s, t, f"Grok SKIP ({grok.get('confidence')}): {grok.get('reason')}")
+            return skip(s, t, f"Claude SKIP ({grok.get('confidence')}): {grok.get('reason')}")
         mult = max(0.25, min(2.0, float(grok.get("size_multiplier", 1))))
         pct = min(pct * mult, MAX_MARKET_PCT)
     usd = min(pct * eq, room, s["cash"])
@@ -401,7 +407,7 @@ def run():
             except Exception as e:
                 s["errors"].append(f"{iso(now_ts())} resolution {a[:10]}: {e}")
         marks = {a: (midpoint(a) or p["avg_price"]) for a, p in s["positions"].items()}
-        if MODE == "grok" and XAI_KEY:
+        if MODE == "grok" and AI_KEY:
             grok_review(s, marks)
             marks = {a: (midpoint(a) or p["avg_price"]) for a, p in s["positions"].items()}
         for a, p in s["positions"].items():
@@ -416,7 +422,7 @@ def run():
         s["equity"] = round(eq, 2)
         s["return_pct"] = round((eq / START_BANKROLL - 1) * 100, 2)
         s["updated"] = iso(now_ts())
-        s["config"] = {"mode": MODE, "grok_model": GROK_MODEL if MODE == "grok" else None, "target": TARGET, "start_bankroll": START_BANKROLL,
+        s["config"] = {"mode": MODE, "ai_model": AI_MODEL if MODE == "grok" else None, "target": TARGET, "start_bankroll": START_BANKROLL,
                        "min_his_trade_usd": MIN_HIS_TRADE_USD, "max_market_pct": MAX_MARKET_PCT}
     except Exception as e:
         s["errors"].append(f"{iso(now_ts())} run failed: {e}")

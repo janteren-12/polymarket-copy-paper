@@ -15,7 +15,7 @@ th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #eee;white-space:n
 .pos{color:#0a7d3e}.neg{color:#c0262d}td.t{white-space:normal;min-width:220px}
 </style></head><body><main>
 <h1>Paper copy-bot - @xtxpleasecallme</h1>
-<div style="margin:6px 0 10px"><select id="mode" style="font-size:14px;padding:4px 8px"><option value="data.json">Blind copy portfolio</option><option value="data_grok.json">Grok-decided portfolio</option></select></div>
+<div style="margin:6px 0 10px"><select id="mode" style="font-size:14px;padding:4px 8px"><option value="data.json">Blind copy portfolio</option><option value="data_grok.json">Claude-decided portfolio</option></select></div>
 <div class="sub" id="sub">Loading...</div>
 <div class="kpis" id="kpis"></div>
 <div class="card"><h2>Equity</h2><canvas id="eq" height="90"></canvas></div>
@@ -42,7 +42,7 @@ let chart;function load(file){fetch(file+'?'+Date.now()).then(r=>r.json()).then(
  const h=s.equity_history||[];
  if(chart)chart.destroy();chart=new Chart(document.getElementById('eq'),{type:'line',data:{labels:h.map(x=>x.time.slice(5,16)),datasets:[{data:h.map(x=>x.equity),borderColor:'#2f6fde',pointRadius:0,tension:.2}]},options:{plugins:{legend:{display:false}},scales:{x:{ticks:{maxTicksLimit:8}}}}});
  table('pos',[['Market',p=>p.title,()=>'t'],['Side',p=>p.outcome],['Shares',p=>f(p.shares)],['Avg',p=>f(p.avg_price*100,1)+'¢'],['Now',p=>f(p.mark*100,1)+'¢'],['Cost',p=>'$'+f(p.cost)],['Value',p=>'$'+f(p.value)],['P&L',p=>'$'+f(p.upnl),p=>cls(p.upnl)],['Opened',p=>p.opened]],pos);
- table('tr',[['Time',t=>t.time],['Action',t=>t.side],['Market',t=>t.title,()=>'t'],['Side',t=>t.outcome],['His price',t=>t.his_price!=null?f(t.his_price*100,1)+'¢':'-'],['Our price',t=>f(t.our_price*100,1)+'¢'],['Slippage',t=>t.slippage_c!=null?f(t.slippage_c)+'¢':'-'],['Delay',t=>t.delay_min!=null?t.delay_min+' min':'-'],['$',t=>'$'+f(t.our_usd)],['P&L',t=>t.pnl!=null?'$'+f(t.pnl):'-',t=>cls(t.pnl)],['Grok',t=>t.grok_reason?`${t.grok_conf||''} x${t.grok_mult??''}: ${t.grok_reason}`:'-',()=>'t']],tr);
+ table('tr',[['Time',t=>t.time],['Action',t=>t.side],['Market',t=>t.title,()=>'t'],['Side',t=>t.outcome],['His price',t=>t.his_price!=null?f(t.his_price*100,1)+'¢':'-'],['Our price',t=>f(t.our_price*100,1)+'¢'],['Slippage',t=>t.slippage_c!=null?f(t.slippage_c)+'¢':'-'],['Delay',t=>t.delay_min!=null?t.delay_min+' min':'-'],['$',t=>'$'+f(t.our_usd)],['P&L',t=>t.pnl!=null?'$'+f(t.pnl):'-',t=>cls(t.pnl)],['Claude',t=>t.grok_reason?`${t.grok_conf||''} x${t.grok_mult??''}: ${t.grok_reason}`:'-',()=>'t']],tr);
  table('sk',[['His time',x=>x.time],['Side',x=>x.side],['Market',x=>x.title,()=>'t'],['Outcome',x=>x.outcome],['His $',x=>'$'+f(x.his_usd)],['Reason',x=>x.reason]],(s.skipped||[]).slice().reverse());
  table('er',[['Error',x=>x,()=>'t']],(s.errors||[]).slice().reverse().map(e=>e));
 }).catch(e=>{document.getElementById('sub').textContent='No data yet - waiting for first bot run.';['kpis','pos','tr','sk','er'].forEach(i=>document.getElementById(i).innerHTML='')})}
