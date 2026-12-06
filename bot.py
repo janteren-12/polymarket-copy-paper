@@ -25,11 +25,11 @@ MIN_ORDER_USD = 1.0
 MODE = os.environ.get("MODE", "copy")
 STATE_FILE = os.environ.get("STATE_FILE", "state.json" if MODE == "copy" else "state_grok.json")
 DASH_FILE = os.environ.get("DASH_FILE", "docs/data.json" if MODE == "copy" else "docs/data_grok.json")
-AI_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
-AI_MODEL = os.environ.get("CLAUDE_MODEL") or "claude-opus-5-5"
-AI_EFFORT = os.environ.get("CLAUDE_EFFORT") or "high"
-# Models that accept server-side refusal fallbacks (beta server-side-fallback-2026-07-01).
-FALLBACK_MODELS = {"claude-opus-5-5", "claude-opus-5", "claude-sonnet-5-5", "claude-fable-5-2", "claude-fable-5-1"}
+# Claude runs through the Claude Code CLI (`claude -p`) on the user's Claude plan.
+# Credential: CLAUDE_CODE_OAUTH_TOKEN from `claude setup-token` (no paid API key needed).
+AI_KEY = os.environ.get("CLAUDE_CODE_OAUTH_TOKEN") or os.environ.get("ANTHROPIC_API_KEY", "")
+AI_MODEL = os.environ.get("CLAUDE_MODEL", "")   # empty = the plan's default model
+AI_TIMEOUT_S = 600
 MAX_GROK_CALLS_PER_DAY = int(os.environ.get("MAX_AI_CALLS_PER_DAY", "40"))
 REVIEW_EVERY_H = 24
 
@@ -185,29 +185,28 @@ def grok_budget_ok(s):
 
 
 def ask_grok(s, payload):
-    """Send one decision request to Claude (Anthropic Messages API with web search). Returns dict."""
-    import anthropic
+    """Ask Claude (Claude Code CLI, web search only) for one decision. Returns dict."""
+    import subprocess, shutil
     day = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     calls = s.setdefault("grok_calls", {})
     calls[day] = calls.get(day, 0) + 1
-    prompt = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "ai_prompt.md"),
-                  encoding="utf-8").read()
-    client = anthropic.Anthropic(api_key=AI_KEY, timeout=300.0)
-    req = {"model": AI_MODEL, "max_tokens": 16000, "system": prompt,
-           "output_config": {"effort": AI_EFFORT},
-           "tools": [{"type": "web_search_20260318", "name": "web_search", "max_uses": 5}]}
-    if AI_MODEL in FALLBACK_MODELS:
-        req.update(betas=["server-side-fallback-2026-07-01"], fallbacks="default")
-    messages = [{"role": "user", "content": json.dumps(payload)}]
-    resp = client.beta.messages.create(messages=messages, **req)
-    for _ in range(5):   # web search can pause a long turn; resume it
-        if resp.stop_reason != "pause_turn":
-            break
-        messages.append({"role": "assistant", "content": resp.content})
-        resp = client.beta.messages.create(messages=messages, **req)
-    if resp.stop_reason in ("refusal", "pause_turn"):
-        raise RuntimeError(f"Claude stopped with {resp.stop_reason}")
-    text = "".join(b.text for b in resp.content if b.type == "text").strip()
+    exe = shutil.which("claude")
+    if not exe:
+        raise RuntimeError("claude CLI not installed")
+    prompt_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ai_prompt.md")
+    cmd = [exe, "-p", "--output-format", "json", "--system-prompt-file", prompt_file,
+           "--tools", "WebSearch,WebFetch", "--allowedTools", "WebSearch,WebFetch"]
+    if AI_MODEL:
+        cmd += ["--model", AI_MODEL]
+    r = subprocess.run(cmd, input=json.dumps(payload), capture_output=True, text=True,
+                       encoding="utf-8", timeout=AI_TIMEOUT_S)
+    try:
+        out = json.loads(r.stdout)
+    except ValueError:
+        raise RuntimeError(f"claude exit {r.returncode}: {(r.stderr or r.stdout)[-300:]}")
+    if out.get("is_error"):
+        raise RuntimeError(f"claude error: {str(out.get('result'))[-300:]}")
+    text = str(out.get("result") or "").strip()
     start, end = text.find("{"), text.rfind("}")
     return json.loads(text[start:end + 1])
 
@@ -298,7 +297,7 @@ def handle_buy(s, t, his_value, marks):
     grok = None
     if MODE == "grok":
         if not AI_KEY:
-            return skip(s, t, "Claude: no ANTHROPIC_API_KEY set")
+            return skip(s, t, "Claude: no CLAUDE_CODE_OAUTH_TOKEN set")
         if not grok_budget_ok(s):
             return skip(s, t, "Claude: daily call budget used")
         try:

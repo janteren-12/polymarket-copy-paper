@@ -21,16 +21,15 @@ jobs:
         run: python bot.py
         env:
           MODE: copy
-      - name: Install Anthropic SDK
-        run: pip install --quiet "anthropic>=2,<3"
+      - name: Install Claude Code
+        run: npm install -g --silent @anthropic-ai/claude-code
       - name: Claude portfolio
         continue-on-error: true
         run: python bot.py
         env:
           MODE: grok
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
-          CLAUDE_EFFORT: ${{ vars.CLAUDE_EFFORT }}
           MAX_AI_CALLS_PER_DAY: ${{ vars.MAX_AI_CALLS_PER_DAY || '40' }}
       - name: Save state
         run: |
