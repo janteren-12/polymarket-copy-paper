@@ -1,0 +1,36 @@
+name: paper-copy-bot
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: bot
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Blind copy portfolio
+        run: python bot.py
+        env:
+          MODE: copy
+      - name: Grok portfolio
+        continue-on-error: true
+        run: python bot.py
+        env:
+          MODE: grok
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+          GROK_MODEL: ${{ vars.GROK_MODEL || 'grok-4.7' }}
+      - name: Save state
+        run: |
+          git config user.name "paper-bot"
+          git config user.email "paper-bot@users.noreply.github.com"
+          git add state*.json docs/data*.json
+          git diff --cached --quiet || (git commit -m "bot run $(date -u +%FT%TZ)" && git pull --rebase && git push)
