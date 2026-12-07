@@ -2,8 +2,10 @@
 Polymarket paper copy-trader - follows ONE wallet (@xtxpleasecallme) with fake money.
 
 Rules (agreed with Jannik, Dec 2026):
-- Copy only BUYS of >= $500 made after the bot started (no old positions).
+- Blind copy: copy EVERY buy he makes after the bot started (no old positions).
+  Claude portfolio: only his buys >= $500 go to Claude (MIN_HIS_TRADE_USD).
 - Size = same % of bankroll as he uses (his trade $ / his portfolio $) x our equity.
+  Copies under $1 are simulated but flagged below_real_min (Polymarket's real minimum).
 - Max 15% of our equity in any one market.
 - Exit: mirror his sells (same fraction) - otherwise hold to resolution.
 - Fills: walk the real orderbook at the moment the bot sees the trade (incl. delay + slippage).
@@ -17,14 +19,25 @@ import urllib.request, urllib.parse, urllib.error
 
 TARGET = "0xad5353afe30c2da57709e2704ef3ccdcf67eef24"   # @xtxpleasecallme
 START_BANKROLL = 1000.0
-MIN_HIS_TRADE_USD = 500.0
 MAX_MARKET_PCT = 0.15
-MIN_ORDER_USD = 1.0
 # "copy" = blind copy, "grok" = the AI-decided portfolio. It now runs on Claude, not Grok.
 # The mode name and the *_grok.json file names stay so the external 2-day report keeps working.
 MODE = os.environ.get("MODE", "copy")
-STATE_FILE = os.environ.get("STATE_FILE", "state.json" if MODE == "copy" else "state_grok.json")
-DASH_FILE = os.environ.get("DASH_FILE", "docs/data.json" if MODE == "copy" else "docs/data_grok.json")
+MIN_HIS_TRADE_USD = float(os.environ.get("MIN_HIS_TRADE_USD") or ("0" if MODE == "copy" else "500"))
+MIN_ORDER_USD = float(os.environ.get("MIN_ORDER_USD") or "0.01")
+REAL_MIN_ORDER_USD = 1.0
+HERE = os.path.dirname(os.path.abspath(__file__))
+SUFFIX = "" if MODE == "copy" else "_grok"
+# book = full internal ledger (changes only on trades); state = compact summary for the
+# dashboard and the 2-day report; logs = complete trade history, one JSON line per trade.
+BOOK_FILE = os.environ.get("BOOK_FILE", os.path.join(HERE, f"book{SUFFIX}.json"))
+STATE_FILE = os.environ.get("STATE_FILE", os.path.join(HERE, f"state{SUFFIX}.json"))
+DASH_FILE = os.environ.get("DASH_FILE", os.path.join(HERE, "docs", f"data{SUFFIX}.json"))
+LOG_DIR = os.environ.get("LOG_DIR", os.path.join(HERE, "logs"))
+KEEP_RECENT = 300                 # trades / skips / closes kept in book + summary
+TOP_POSITIONS = 100               # positions shown in the summary
+RESOLUTION_CHECK_S = 1800         # how often open positions are checked for resolution
+EQUITY_POINT_S = 600              # at most one equity-history point per 10 minutes
 # Claude runs through the Claude Code CLI (`claude -p`) on the user's Claude plan.
 # Credential: CLAUDE_CODE_OAUTH_TOKEN from `claude setup-token` (no paid API key needed).
 AI_KEY = os.environ.get("CLAUDE_CODE_OAUTH_TOKEN") or os.environ.get("ANTHROPIC_API_KEY", "")
@@ -63,25 +76,94 @@ def iso(ts):
 
 
 # ---------- state ----------
+VOLATILE_POS_FIELDS = ("mark", "value", "upnl")
+
+
+def new_stats():
+    return {"buys": 0, "sells": 0, "resolved": 0, "bought_usd": 0.0, "sold_usd": 0.0,
+            "realized_pnl": 0.0, "slippage_sum_c": 0.0, "delay_sum_min": 0.0, "below_real_min": 0}
+
+
 def load_state():
-    if os.path.exists(STATE_FILE):
-        with open(STATE_FILE) as f:
-            return json.load(f)
-    return {
-        "started": now_ts(), "last_ts": now_ts(), "cash": START_BANKROLL,
-        "positions": {}, "trades": [], "skipped": [], "closed": [],
-        "equity_history": [], "seen": [], "errors": [],
+    src = BOOK_FILE if os.path.exists(BOOK_FILE) else STATE_FILE   # STATE_FILE = pre-book format
+    if os.path.exists(src):
+        with open(src, encoding="utf-8-sig") as f:
+            s = json.load(f)
+        if "stats" not in s:            # migrate: rebuild totals from the old trade list
+            old, s["trades"], s["stats"], s["daily"] = s.get("trades", []), [], new_stats(), {}
+            for tr in old:
+                record_trade(s, tr, log=False)
+        return s
+    return {"started": now_ts(), "last_ts": now_ts(), "cash": START_BANKROLL,
+            "positions": {}, "trades": [], "skipped": [], "closed": [],
+            "equity_history": [], "seen": [], "errors": [], "stats": new_stats(), "daily": {}}
+
+
+def record_trade(s, tr, log=True):
+    """Append a trade, update running totals and daily figures, and log it permanently."""
+    s["trades"].append(tr)
+    st = s.setdefault("stats", new_stats())
+    day = s.setdefault("daily", {}).setdefault(tr["time"][:10], {"buys": 0, "sells": 0,
+                                               "bought_usd": 0.0, "realized_pnl": 0.0})
+    side, usd = tr.get("side", ""), float(tr.get("our_usd") or 0)
+    if side == "BUY":
+        st["buys"] += 1; day["buys"] += 1
+        st["bought_usd"] += usd; day["bought_usd"] = round(day["bought_usd"] + usd, 4)
+        st["slippage_sum_c"] += tr.get("slippage_c") or 0
+        st["delay_sum_min"] += tr.get("delay_min") or 0
+        st["below_real_min"] += 1 if tr.get("below_real_min") else 0
+    elif side.startswith("SELL"):
+        st["sells"] += 1; day["sells"] += 1; st["sold_usd"] += usd
+    elif side == "RESOLVED":
+        st["resolved"] += 1
+    pnl = float(tr.get("pnl") or 0)
+    st["realized_pnl"] += pnl
+    day["realized_pnl"] = round(day["realized_pnl"] + pnl, 4)
+    if log:
+        os.makedirs(LOG_DIR, exist_ok=True)
+        with open(os.path.join(LOG_DIR, f"trades{SUFFIX}_{tr['time'][:7]}.jsonl"), "a",
+                  encoding="utf-8") as f:
+            f.write(json.dumps(tr, ensure_ascii=False) + "\n")
+
+
+def summary(s):
+    """Compact, report-friendly view: totals, daily figures, top positions, recent activity."""
+    pos = sorted(s["positions"].items(), key=lambda kv: -(kv[1].get("value") or 0))
+    st = s["stats"]
+    return {k: s.get(k) for k in ("started", "updated", "equity", "return_pct", "cash", "config",
+                                  "equity_history", "errors", "grok_calls")} | {
+        "cash": round(s["cash"], 2),
+        "open_positions": len(pos),
+        "positions_value": round(sum(p.get("value") or 0 for _, p in pos), 2),
+        "positions": dict(pos[:TOP_POSITIONS]),
+        "stats": {**{k: round(v, 4) if isinstance(v, float) else v for k, v in st.items()},
+                  "avg_slippage_c": round(st["slippage_sum_c"] / st["buys"], 3) if st["buys"] else None,
+                  "avg_delay_min": round(st["delay_sum_min"] / st["buys"], 2) if st["buys"] else None},
+        "daily": s.get("daily", {}),
+        "trades": s["trades"], "skipped": s["skipped"], "closed": s["closed"][-KEEP_RECENT:],
     }
 
 
+def write_json(path, obj, **kw):
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, **kw)
+    os.replace(tmp, path)
+
+
 def save_state(s):
-    s["seen"] = s["seen"][-2000:]
+    s["seen"] = s["seen"][-KEEP_RECENT:]
     s["errors"] = s["errors"][-50:]
-    with open(STATE_FILE, "w") as f:
-        json.dump(s, f, indent=1)
-    os.makedirs(os.path.dirname(DASH_FILE) or ".", exist_ok=True)
-    with open(DASH_FILE, "w") as f:
-        json.dump(s, f)
+    s["trades"] = s["trades"][-KEEP_RECENT:]
+    s["closed"] = s["closed"][-KEEP_RECENT:]
+    s["equity_history"] = s["equity_history"][-5000:]
+    summ = summary(s)
+    book = {**s, "positions": {a: {k: v for k, v in p.items() if k not in VOLATILE_POS_FIELDS}
+                               for a, p in s["positions"].items()}}
+    write_json(BOOK_FILE, book, separators=(",", ":"))
+    write_json(STATE_FILE, summ, indent=1)
+    write_json(DASH_FILE, summ, separators=(",", ":"))
 
 
 # ---------- market data ----------
@@ -97,7 +179,7 @@ def v1_row(t):
 
 def his_trades_since(ts):
     out, cursor = [], None
-    params = {"user": TARGET, "type": "TRADE", "limit": 1000, "start": ts + 1,
+    params = {"user": TARGET, "type": "TRADE", "limit": 1000, "start": ts,
               "sort_by": "TIMESTAMP", "sort_direction": "ASC"}
     for _ in range(5):   # max 5,000 trades per run; the rest are picked up next run
         page = get(f"{DATA}/v2/activity", {**params, "cursor": cursor} if cursor else params)
@@ -105,7 +187,7 @@ def his_trades_since(ts):
         cursor = (page.get("pagination") or {}).get("next_cursor")
         if not cursor:
             break
-    return [t for t in out if int(t.get("timestamp", 0)) > ts]
+    return [t for t in out if int(t.get("timestamp", 0)) >= ts]
 
 
 def his_portfolio_value():
@@ -160,28 +242,54 @@ def fill_sell(asset, shares_to_sell):
     return (sold, got / sold) if sold > 0 else (0.0, None)
 
 
-def midpoint(asset):
-    try:
-        return float(get(f"{CLOB}/midpoint", {"token_id": asset}).get("mid"))
-    except Exception:
-        return None
+def post(url, body):
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
+                                 headers={"User-Agent": "paper-copy-bot/1.0",
+                                          "Content-Type": "application/json"})
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.loads(r.read().decode())
+        except Exception:
+            if attempt == 2:
+                raise
+            time.sleep(2 * (attempt + 1))
 
 
-def resolution(asset):
-    """Returns payout per share (1.0/0.0) if market resolved, else None."""
-    m = get(f"{GAMMA}/markets", {"clob_token_ids": asset})
-    if not m:
-        return None
-    m = m[0]
-    if not m.get("closed"):
-        return None
-    tokens = json.loads(m.get("clobTokenIds", "[]"))
-    prices = json.loads(m.get("outcomePrices", "[]"))
-    if str(asset) in tokens and prices:
-        p = float(prices[tokens.index(str(asset))])
-        if p >= 0.99 or p <= 0.01:
-            return round(p)
-    return None
+def midpoints(assets, chunk=100):
+    """Batch mid prices: {asset: price}. Assets the CLOB can't price are left out."""
+    assets, out = list(assets), {}
+    for i in range(0, len(assets), chunk):
+        try:
+            r = post(f"{CLOB}/midpoints", [{"token_id": a} for a in assets[i:i + chunk]])
+            out.update({str(k): float(v) for k, v in (r or {}).items() if v not in (None, "")})
+        except Exception:
+            pass
+    return out
+
+
+def marks_for(s):
+    mids = midpoints(s["positions"])
+    return {a: mids.get(a, p["avg_price"]) for a, p in s["positions"].items()}
+
+
+def resolutions(assets, chunk=40):
+    """Batch check: {asset: payout per share (1 or 0)} for markets that have resolved."""
+    assets, out = [str(a) for a in assets], {}
+    for i in range(0, len(assets), chunk):
+        part = assets[i:i + chunk]
+        markets = get(f"{GAMMA}/markets", [("clob_token_ids", a) for a in part] + [("limit", 500)])
+        for m in markets or []:
+            if not m.get("closed"):
+                continue
+            tokens = json.loads(m.get("clobTokenIds") or "[]")
+            prices = json.loads(m.get("outcomePrices") or "[]")
+            for a in part:
+                if a in tokens and len(prices) == len(tokens):
+                    p = float(prices[tokens.index(a)])
+                    if p >= 0.99 or p <= 0.01:
+                        out[a] = round(p)
+    return out
 
 
 # ---------- grok ----------
@@ -265,7 +373,7 @@ def grok_review(s, marks):
                     s["cash"] += proceeds
                     p["shares"] -= sold
                     p["cost"] -= cost_part
-                    s["trades"].append({"time": iso(now_ts()), "side": "SELL (Claude)", "title": p["title"],
+                    record_trade(s, {"time": iso(now_ts()), "side": "SELL (Claude)", "title": p["title"],
                                         "outcome": p["outcome"], "our_price": round(avg, 4),
                                         "our_usd": round(proceeds, 2), "pnl": round(proceeds - cost_part, 2),
                                         "shares": round(sold, 2), "grok_reason": d.get("reason")})
@@ -318,7 +426,10 @@ def handle_buy(s, t, his_value, marks):
         pct = min(pct * mult, MAX_MARKET_PCT)
     usd = min(pct * eq, room, s["cash"])
     if usd < MIN_ORDER_USD:
-        return skip(s, t, "15% market cap reached" if room < MIN_ORDER_USD else "too small / no cash")
+        reason = ("no cash left" if s["cash"] < MIN_ORDER_USD else
+                  "15% market cap reached" if room < MIN_ORDER_USD else
+                  f"copy would be under ${MIN_ORDER_USD} (his trade too small)")
+        return skip(s, t, reason)
     shares, avg = fill_buy(asset, usd)
     if not shares:
         return skip(s, t, "no liquidity in orderbook")
@@ -331,17 +442,18 @@ def handle_buy(s, t, his_value, marks):
     p["shares"] += shares
     p["cost"] += cost
     p["avg_price"] = p["cost"] / p["shares"]
-    s["trades"].append({"time": iso(now_ts()), "his_time": iso(int(t["timestamp"])),
-                        "delay_min": round((now_ts() - int(t["timestamp"])) / 60, 1),
-                        "side": "BUY", "title": t.get("title"), "outcome": t.get("outcome"),
-                        "his_price": float(t.get("price", 0)), "our_price": round(avg, 4),
-                        "slippage_c": round((avg - float(t.get("price", 0))) * 100, 2),
-                        "his_usd": round(his_usd, 2), "pct_of_his_book": round(pct * 100, 2),
-                        "our_usd": round(cost, 2), "shares": round(shares, 2)})
+    tr = {"time": iso(now_ts()), "his_time": iso(int(t["timestamp"])),
+          "delay_min": round((now_ts() - int(t["timestamp"])) / 60, 1),
+          "side": "BUY", "title": t.get("title"), "outcome": t.get("outcome"),
+          "his_price": float(t.get("price", 0)), "our_price": round(avg, 4),
+          "slippage_c": round((avg - float(t.get("price", 0))) * 100, 2),
+          "his_usd": round(his_usd, 2), "pct_of_his_book": round(pct * 100, 4),
+          "our_usd": round(cost, 4), "shares": round(shares, 4),
+          "below_real_min": cost < REAL_MIN_ORDER_USD}
     if grok:
-        s["trades"][-1].update({"grok_reason": grok.get("reason"), "grok_conf": grok.get("confidence"),
-                                "grok_prob": grok.get("probability"),
-                                "grok_mult": grok.get("size_multiplier")})
+        tr.update({"grok_reason": grok.get("reason"), "grok_conf": grok.get("confidence"),
+                   "grok_prob": grok.get("probability"), "grok_mult": grok.get("size_multiplier")})
+    record_trade(s, tr)
 
 
 def handle_sell(s, t):
@@ -361,13 +473,13 @@ def handle_sell(s, t):
     s["cash"] += proceeds
     p["shares"] -= sold
     p["cost"] -= cost_part
-    s["trades"].append({"time": iso(now_ts()), "his_time": iso(int(t["timestamp"])),
+    record_trade(s, {"time": iso(now_ts()), "his_time": iso(int(t["timestamp"])),
                         "delay_min": round((now_ts() - int(t["timestamp"])) / 60, 1),
                         "side": "SELL", "title": p["title"], "outcome": p["outcome"],
                         "his_price": float(t.get("price", 0)), "our_price": round(avg, 4),
                         "slippage_c": round((float(t.get("price", 0)) - avg) * 100, 2),
-                        "fraction": round(frac, 3), "our_usd": round(proceeds, 2),
-                        "pnl": round(proceeds - cost_part, 2), "shares": round(sold, 2)})
+                        "fraction": round(frac, 3), "our_usd": round(proceeds, 4),
+                        "pnl": round(proceeds - cost_part, 4), "shares": round(sold, 4)})
     if p["shares"] < 0.01:
         close(s, asset, "mirrored his exit")
 
@@ -377,10 +489,10 @@ def close(s, asset, reason, payout=None):
     if payout is not None and p["shares"] > 0:
         proceeds = p["shares"] * payout
         s["cash"] += proceeds
-        s["trades"].append({"time": iso(now_ts()), "side": "RESOLVED", "title": p["title"],
+        record_trade(s, {"time": iso(now_ts()), "side": "RESOLVED", "title": p["title"],
                             "outcome": p["outcome"], "our_price": payout,
-                            "our_usd": round(proceeds, 2), "pnl": round(proceeds - p["cost"], 2),
-                            "shares": round(p["shares"], 2)})
+                            "our_usd": round(proceeds, 4), "pnl": round(proceeds - p["cost"], 4),
+                            "shares": round(p["shares"], 4)})
     s["closed"].append({"title": p["title"], "outcome": p["outcome"], "opened": p["opened"],
                         "closed": iso(now_ts()), "reason": reason})
 
@@ -390,7 +502,7 @@ def run():
     try:
         trades = his_trades_since(s["last_ts"])
         his_value = his_portfolio_value() if trades else 0
-        marks = {a: (midpoint(a) or p["avg_price"]) for a, p in s["positions"].items()}
+        marks = marks_for(s) if trades else {}
         for t in sorted(trades, key=lambda x: int(x["timestamp"])):
             key = t.get("transactionHash", "") + str(t.get("asset")) + str(t.get("size"))
             if key in s["seen"]:
@@ -404,25 +516,25 @@ def run():
             except Exception as e:
                 s["errors"].append(f"{iso(now_ts())} trade {t.get('title')}: {e}")
             s["last_ts"] = max(s["last_ts"], int(t["timestamp"]))
-        # resolutions
-        for a in list(s["positions"]):
+        # resolutions (batched, every RESOLUTION_CHECK_S)
+        if s["positions"] and now_ts() - s.get("last_resolution_check", 0) >= RESOLUTION_CHECK_S:
             try:
-                pay = resolution(a)
-                if pay is not None:
+                for a, pay in resolutions(list(s["positions"])).items():
                     close(s, a, "market resolved", pay)
+                s["last_resolution_check"] = now_ts()
             except Exception as e:
-                s["errors"].append(f"{iso(now_ts())} resolution {a[:10]}: {e}")
-        marks = {a: (midpoint(a) or p["avg_price"]) for a, p in s["positions"].items()}
+                s["errors"].append(f"{iso(now_ts())} resolution check: {e}")
+        marks = marks_for(s)
         if MODE == "grok" and AI_KEY:
             grok_review(s, marks)
-            marks = {a: (midpoint(a) or p["avg_price"]) for a, p in s["positions"].items()}
+            marks = marks_for(s)
         for a, p in s["positions"].items():
             p["mark"] = marks[a]
-            p["value"] = round(p["shares"] * marks[a], 2)
-            p["upnl"] = round(p["value"] - p["cost"], 2)
+            p["value"] = round(p["shares"] * marks[a], 4)
+            p["upnl"] = round(p["value"] - p["cost"], 4)
         eq = equity(s, marks)
         hist = s["equity_history"]
-        if not hist or now_ts() - hist[-1]["ts"] >= 3600 or abs(hist[-1]["equity"] - eq) > 0.5:
+        if not hist or now_ts() - hist[-1]["ts"] >= EQUITY_POINT_S:
             hist.append({"ts": now_ts(), "time": iso(now_ts()), "equity": round(eq, 2),
                          "cash": round(s["cash"], 2)})
         s["equity"] = round(eq, 2)
