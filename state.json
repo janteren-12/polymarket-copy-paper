@@ -1,9 +1,9 @@
 {
  "started": 1796568303,
- "updated": "2026-12-07 20:54 UTC",
- "equity": 997.92,
- "return_pct": -0.21,
- "cash": 988.72,
+ "updated": "2026-12-07 21:06 UTC",
+ "equity": 997.81,
+ "return_pct": -0.22,
+ "cash": 987.36,
  "config": {
   "mode": "copy",
   "ai_model": null,
@@ -54,14 +54,20 @@
    "time": "2026-12-07 20:54 UTC",
    "equity": 997.92,
    "cash": 988.72
+  },
+  {
+   "ts": 1796677597,
+   "time": "2026-12-07 21:06 UTC",
+   "equity": 997.81,
+   "cash": 987.36
   }
  ],
  "errors": [
   "2026-12-07 13:57 UTC trade Will Zhao Yide be the next Party Secretary of Shanghai?: HTTP Error 404: Not Found"
  ],
  "grok_calls": null,
- "open_positions": 10,
- "positions_value": 9.21,
+ "open_positions": 18,
+ "positions_value": 10.45,
  "positions": {
   "38722711672393534078898112438831514960368249910936224218539994529874548584993": {
    "title": "Will TIME’s 2026 Person of the Year fall under Russia / Ukraine?",
@@ -98,9 +104,9 @@
    "cost": 1.5537947892596022,
    "avg_price": 0.9970000000000001,
    "opened": "2026-12-07 20:20 UTC",
-   "mark": 0.99,
-   "value": 1.5429,
-   "upnl": -0.0109
+   "mark": 0.9875,
+   "value": 1.539,
+   "upnl": -0.0148
   },
   "104236736263775307891497202874191911203963566711959725788584750440530976742193": {
    "title": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
@@ -128,6 +134,32 @@
    "value": 1.1537,
    "upnl": -2.0056
   },
+  "12112131836396043230656538739639403028988665762770785659177829957844770044580": {
+   "title": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
+   "outcome": "Yes",
+   "slug": "h100-average-rental-price-in-january-2027-above-3pt00",
+   "condition_id": "0x6dfcb9b361853768edfee746361b45aa1df575bac4740151b567bc69634c8a16",
+   "shares": 1.2144277468979678,
+   "cost": 0.5464924861040855,
+   "avg_price": 0.45,
+   "opened": "2026-12-07 21:06 UTC",
+   "mark": 0.44,
+   "value": 0.5343,
+   "upnl": -0.0122
+  },
+  "66407120440322285232593044892100906752420372076832874946639641619108675964858": {
+   "title": "Will You Can See Everything win Best Picture at the 99th Academy Awards?",
+   "outcome": "No",
+   "slug": "will-you-can-see-everything-win-best-picture-at-the-99th-academy-awards",
+   "condition_id": "0x93e8902bf20d0c1097f232a20d4c63b3ace27f624c4f198c0eb48d148b6cfff5",
+   "shares": 0.6034132318562834,
+   "cost": 0.4079073447348476,
+   "avg_price": 0.676,
+   "opened": "2026-12-07 21:04 UTC",
+   "mark": 0.664,
+   "value": 0.4007,
+   "upnl": -0.0072
+  },
   "518527734342924242372985430666084954210117165049684385079365734657486225408": {
    "title": "Howard Lutnick publicly testifies before Congress by December 17?",
    "outcome": "Yes",
@@ -150,9 +182,9 @@
    "cost": 0.16802862107545855,
    "avg_price": 0.42,
    "opened": "2026-12-07 20:54 UTC",
-   "mark": 0.38,
-   "value": 0.152,
-   "upnl": -0.016
+   "mark": 0.37,
+   "value": 0.148,
+   "upnl": -0.02
   },
   "12467087602934667449572364143481719931904072385297765663134063809828973306326": {
    "title": "Will Jean-Luc Mélenchon win the second-most votes in the first round of the 2027 French presidential election?",
@@ -163,9 +195,48 @@
    "cost": 0.09950224226237243,
    "avg_price": 0.43,
    "opened": "2026-12-07 20:54 UTC",
-   "mark": 0.41,
-   "value": 0.0949,
-   "upnl": -0.0046
+   "mark": 0.415,
+   "value": 0.096,
+   "upnl": -0.0035
+  },
+  "17359342548061759602113216852312062406625509877471793194963868445262506321559": {
+   "title": "SpaceX IPO: Officially added to S&P 500 by March 31, 2027?",
+   "outcome": "Yes",
+   "slug": "spacex-ipo-officially-added-to-sp-500-by-march-31-2027",
+   "condition_id": "0x1b894c8d7fa52b401fe17e263f91ea355da81920a38cf4d840984daf218f72eb",
+   "shares": 0.19559916842842592,
+   "cost": 0.13496342621561389,
+   "avg_price": 0.69,
+   "opened": "2026-12-07 21:00 UTC",
+   "mark": 0.415,
+   "value": 0.0812,
+   "upnl": -0.0538
+  },
+  "80335609827602144973400700286800607989091471408666208830272936565190453177519": {
+   "title": "Will the US economy be in a soft landing at the end of 2026?",
+   "outcome": "No",
+   "slug": "will-the-us-economy-be-in-a-soft-landing-at-the-end-of-2026",
+   "condition_id": "0x50e3ee8f93a464d04ea2cea6efff45c902f43642aedbf43f7afdc899e10f71d8",
+   "shares": 0.1772192785052589,
+   "cost": 0.08754632358159789,
+   "avg_price": 0.494,
+   "opened": "2026-12-07 21:02 UTC",
+   "mark": 0.4415,
+   "value": 0.0782,
+   "upnl": -0.0093
+  },
+  "89577242078253168354345979852585279332007782821791166238711399768700794267030": {
+   "title": "Will Apple’s market capitalization be between $5.00T and $5.50T at the end of 2026?",
+   "outcome": "No",
+   "slug": "will-apples-market-capitalization-be-between-5pt00t-and-5pt50t-at-the-end-of-2026-1785882876127",
+   "condition_id": "0x9bc915eb0a3ab074df4a10454eca451caa2790899e8ca4001f41b4048a364477",
+   "shares": 0.1537287411503282,
+   "cost": 0.0691779335176477,
+   "avg_price": 0.45000000000000007,
+   "opened": "2026-12-07 21:06 UTC",
+   "mark": 0.425,
+   "value": 0.0653,
+   "upnl": -0.0039
   },
   "26138270262309695784599785463601396213848416058626732347223658229633670897278": {
    "title": "Will a dozen eggs cost between $2.20 and $2.30 in November?",
@@ -176,9 +247,35 @@
    "cost": 0.043732448916291494,
    "avg_price": 0.929,
    "opened": "2026-12-07 20:54 UTC",
-   "mark": 0.9145,
-   "value": 0.043,
-   "upnl": -0.0007
+   "mark": 0.9155,
+   "value": 0.0431,
+   "upnl": -0.0006
+  },
+  "66843346969199102766565104438813141717566630115761008778736589228533348005657": {
+   "title": "Will Brazil’s Annual Inflation in 2026 be between 4.50% and 4.99%?",
+   "outcome": "No",
+   "slug": "will-brazils-annual-inflation-in-2026-be-between-4pt50-and-4pt99",
+   "condition_id": "0x37b4fd9e4e688b9fb124db1a58ae2c601bc87b1d283690b64885c09bfac66359",
+   "shares": 0.047098723552105155,
+   "cost": 0.03965712523087254,
+   "avg_price": 0.842,
+   "opened": "2026-12-07 20:56 UTC",
+   "mark": 0.822,
+   "value": 0.0387,
+   "upnl": -0.001
+  },
+  "6784054917372171642099512004637224231613966533491122989045167689855800763107": {
+   "title": "Will more than 8 tropical cyclones make landfall in China during 2026?",
+   "outcome": "Yes",
+   "slug": "will-more-than-8-typhoons-make-landfall-in-china-during-2026-20260805183925815",
+   "condition_id": "0xa37160b65b9182d309f196d61f86cdb67580a0b9a1f5438afbc5b23fd6d36808",
+   "shares": 0.19117957451731846,
+   "cost": 0.047794893629329614,
+   "avg_price": 0.25,
+   "opened": "2026-12-07 21:00 UTC",
+   "mark": 0.175,
+   "value": 0.0335,
+   "upnl": -0.0143
   },
   "102562519267620765688921488381394169186885741166290785551755196984422783681776": {
    "title": "Will \"Tangles\" be nominated for Best Animated Feature Film at the 99th Academy Awards?",
@@ -189,23 +286,36 @@
    "cost": 0.028455214403080895,
    "avg_price": 0.49,
    "opened": "2026-12-07 20:54 UTC",
-   "mark": 0.38,
-   "value": 0.0221,
-   "upnl": -0.0064
+   "mark": 0.415,
+   "value": 0.0241,
+   "upnl": -0.0044
+  },
+  "6527439894417506591879968948282318689407350936676236354099012095831027111289": {
+   "title": "Will the US economy be overheating at the end of 2026?",
+   "outcome": "Yes",
+   "slug": "will-the-us-economy-be-overheating-at-the-end-of-2026",
+   "condition_id": "0x4e54fc57fcd566b9c7a25fe7a6ed9596ffe1eb95489ba25575b1c4af0ac798f6",
+   "shares": 0.04014420455552027,
+   "cost": 0.018064892049984124,
+   "avg_price": 0.45,
+   "opened": "2026-12-07 21:02 UTC",
+   "mark": 0.423,
+   "value": 0.017,
+   "upnl": -0.0011
   }
  },
  "stats": {
-  "buys": 12,
+  "buys": 21,
   "sells": 0,
   "resolved": 0,
-  "bought_usd": 11.2828,
+  "bought_usd": 12.6344,
   "sold_usd": 0.0,
   "realized_pnl": 0.0,
-  "slippage_sum_c": -59.78,
-  "delay_sum_min": 1955.4,
-  "below_real_min": 6,
-  "avg_slippage_c": -4.982,
-  "avg_delay_min": 162.95
+  "slippage_sum_c": 18.92,
+  "delay_sum_min": 1969.9,
+  "below_real_min": 15,
+  "avg_slippage_c": 0.901,
+  "avg_delay_min": 93.8
  },
  "daily": {
   "2026-12-06": {
@@ -215,9 +325,9 @@
    "realized_pnl": 0.0
   },
   "2026-12-07": {
-   "buys": 10,
+   "buys": 19,
    "sells": 0,
-   "bought_usd": 6.8128,
+   "bought_usd": 8.1644,
    "realized_pnl": 0.0
   }
  },
@@ -407,6 +517,150 @@
    "our_usd": 0.0285,
    "shares": 0.0581,
    "below_real_min": true
+  },
+  {
+   "time": "2026-12-07 20:56 UTC",
+   "his_time": "2026-12-07 20:55 UTC",
+   "delay_min": 1.1,
+   "side": "BUY",
+   "title": "Will Brazil’s Annual Inflation in 2026 be between 4.50% and 4.99%?",
+   "outcome": "No",
+   "his_price": 0.826,
+   "our_price": 0.842,
+   "slippage_c": 1.6,
+   "his_usd": 16.33,
+   "pct_of_his_book": 0.004,
+   "our_usd": 0.0397,
+   "shares": 0.0471,
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-07 21:00 UTC",
+   "his_time": "2026-12-07 20:58 UTC",
+   "delay_min": 1.9,
+   "side": "BUY",
+   "title": "SpaceX IPO: Officially added to S&P 500 by March 31, 2027?",
+   "outcome": "Yes",
+   "his_price": 0.1800000002,
+   "our_price": 0.69,
+   "slippage_c": 51.0,
+   "his_usd": 55.54,
+   "pct_of_his_book": 0.0135,
+   "our_usd": 0.135,
+   "shares": 0.1956,
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-07 21:00 UTC",
+   "his_time": "2026-12-07 20:59 UTC",
+   "delay_min": 1.1,
+   "side": "BUY",
+   "title": "Will more than 8 tropical cyclones make landfall in China during 2026?",
+   "outcome": "Yes",
+   "his_price": 0.12,
+   "our_price": 0.25,
+   "slippage_c": 13.0,
+   "his_usd": 19.67,
+   "pct_of_his_book": 0.0048,
+   "our_usd": 0.0478,
+   "shares": 0.1912,
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-07 21:02 UTC",
+   "his_time": "2026-12-07 21:00 UTC",
+   "delay_min": 1.8,
+   "side": "BUY",
+   "title": "Will the US economy be overheating at the end of 2026?",
+   "outcome": "Yes",
+   "his_price": 0.438,
+   "our_price": 0.45,
+   "slippage_c": 1.2,
+   "his_usd": 7.43,
+   "pct_of_his_book": 0.0018,
+   "our_usd": 0.0181,
+   "shares": 0.0401,
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-07 21:02 UTC",
+   "his_time": "2026-12-07 21:00 UTC",
+   "delay_min": 1.8,
+   "side": "BUY",
+   "title": "Will the US economy be in a soft landing at the end of 2026?",
+   "outcome": "No",
+   "his_price": 0.45,
+   "our_price": 0.494,
+   "slippage_c": 4.4,
+   "his_usd": 36.0,
+   "pct_of_his_book": 0.0088,
+   "our_usd": 0.0875,
+   "shares": 0.1772,
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-07 21:04 UTC",
+   "his_time": "2026-12-07 21:03 UTC",
+   "delay_min": 0.9,
+   "side": "BUY",
+   "title": "Will You Can See Everything win Best Picture at the 99th Academy Awards?",
+   "outcome": "No",
+   "his_price": 0.661,
+   "our_price": 0.676,
+   "slippage_c": 1.5,
+   "his_usd": 167.92,
+   "pct_of_his_book": 0.0409,
+   "our_usd": 0.4079,
+   "shares": 0.6034,
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-07 21:06 UTC",
+   "his_time": "2026-12-07 21:04 UTC",
+   "delay_min": 2.0,
+   "side": "BUY",
+   "title": "Will Apple’s market capitalization be between $5.00T and $5.50T at the end of 2026?",
+   "outcome": "No",
+   "his_price": 0.37,
+   "our_price": 0.45,
+   "slippage_c": 8.0,
+   "his_usd": 14.8,
+   "pct_of_his_book": 0.0036,
+   "our_usd": 0.0359,
+   "shares": 0.0799,
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-07 21:06 UTC",
+   "his_time": "2026-12-07 21:04 UTC",
+   "delay_min": 2.0,
+   "side": "BUY",
+   "title": "Will Apple’s market capitalization be between $5.00T and $5.50T at the end of 2026?",
+   "outcome": "No",
+   "his_price": 0.47,
+   "our_price": 0.45,
+   "slippage_c": -2.0,
+   "his_usd": 13.68,
+   "pct_of_his_book": 0.0033,
+   "our_usd": 0.0332,
+   "shares": 0.0738,
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-07 21:06 UTC",
+   "his_time": "2026-12-07 21:04 UTC",
+   "delay_min": 1.9,
+   "side": "BUY",
+   "title": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
+   "outcome": "Yes",
+   "his_price": 0.45,
+   "our_price": 0.45,
+   "slippage_c": 0.0,
+   "his_usd": 225.0,
+   "pct_of_his_book": 0.0548,
+   "our_usd": 0.5465,
+   "shares": 1.2144,
+   "below_real_min": true
   }
  ],
  "skipped": [
@@ -424,6 +678,30 @@
    "title": "Will Mexico’s 2026 Annual Inflation be between 3.50% and 3.99%?",
    "outcome": "No",
    "his_usd": 0.85,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-07 20:56 UTC",
+   "side": "BUY",
+   "title": "Will PSOE abstain or vote for Feijóo in his investiture vote?",
+   "outcome": "Yes",
+   "his_usd": 2.17,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-07 20:59 UTC",
+   "side": "BUY",
+   "title": "Will the Democratic Party candidate win the 2026 NY-08 House election by 60%-65%?",
+   "outcome": "Yes",
+   "his_usd": 2.99,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-07 21:03 UTC",
+   "side": "BUY",
+   "title": "Will Fomo launch a token by December 31 2026?",
+   "outcome": "Yes",
+   "his_usd": 1.17,
    "reason": "copy would be under $0.01 (his trade too small)"
   }
  ],
