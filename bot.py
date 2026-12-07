@@ -13,7 +13,7 @@ Runs every few minutes from GitHub Actions; all state lives in state.json.
 """
 import json, os, time, sys
 from datetime import datetime, timezone
-import urllib.request, urllib.parse
+import urllib.request, urllib.parse, urllib.error
 
 TARGET = "0xad5353afe30c2da57709e2704ef3ccdcf67eef24"   # @xtxpleasecallme
 START_BANKROLL = 1000.0
@@ -47,7 +47,9 @@ def get(url, params=None):
             with urllib.request.urlopen(req, timeout=20) as r:
                 return json.loads(r.read().decode())
         except Exception as e:
-            if attempt == 2:
+            # 4xx (except 429) will not succeed on retry
+            if attempt == 2 or (isinstance(e, urllib.error.HTTPError) and 400 <= e.code < 500
+                                and e.code != 429):
                 raise
             time.sleep(2 * (attempt + 1))
 
@@ -121,7 +123,12 @@ def his_position_size(asset, condition_id):
 
 
 def book(asset):
-    return get(f"{CLOB}/book", {"token_id": asset})
+    try:
+        return get(f"{CLOB}/book", {"token_id": asset})
+    except urllib.error.HTTPError as e:
+        if e.code == 404:   # no orderbook (market closed/paused) = no liquidity
+            return {"bids": [], "asks": []}
+        raise
 
 
 def fill_buy(asset, usd):
