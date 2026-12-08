@@ -1,9 +1,9 @@
 {
  "started": 1796568303,
- "updated": "2026-12-08 06:00 UTC",
+ "updated": "2026-12-08 06:12 UTC",
  "equity": 1000.0,
- "return_pct": 0.0,
- "cash": 1000.0,
+ "return_pct": -0.0,
+ "cash": 998.31,
  "config": {
   "mode": "grok",
   "ai_model": "",
@@ -354,28 +354,78 @@
    "time": "2026-12-08 05:52 UTC",
    "equity": 1000.0,
    "cash": 1000.0
+  },
+  {
+   "ts": 1796709897,
+   "time": "2026-12-08 06:04 UTC",
+   "equity": 1000.0,
+   "cash": 1000.0
   }
  ],
  "errors": [],
- "grok_calls": null,
- "open_positions": 0,
- "positions_value": 0,
- "positions": {},
+ "grok_calls": {
+  "2026-12-08": 1
+ },
+ "open_positions": 1,
+ "positions_value": 1.69,
+ "positions": {
+  "54892629532396715672060844552184409083592827625930470370999146720346626910259": {
+   "title": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+   "outcome": "No",
+   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+   "condition_id": "0xfd0fb47daa40f79ed1bd8a0645d028c4583391b70860e4447f93b3b9fe797865",
+   "shares": 1.706856917313867,
+   "cost": 1.693202061975356,
+   "avg_price": 0.992,
+   "opened": "2026-12-08 06:07 UTC",
+   "mark": 0.991,
+   "value": 1.6915,
+   "upnl": -0.0017
+  }
+ },
  "stats": {
-  "buys": 0,
+  "buys": 1,
   "sells": 0,
   "resolved": 0,
-  "bought_usd": 0.0,
+  "bought_usd": 1.6932,
   "sold_usd": 0.0,
   "realized_pnl": 0.0,
-  "slippage_sum_c": 0.0,
-  "delay_sum_min": 0.0,
+  "slippage_sum_c": 0.1,
+  "delay_sum_min": 1.5,
   "below_real_min": 0,
-  "avg_slippage_c": null,
-  "avg_delay_min": null
+  "avg_slippage_c": 0.1,
+  "avg_delay_min": 1.5
  },
- "daily": {},
- "trades": [],
+ "daily": {
+  "2026-12-08": {
+   "buys": 1,
+   "sells": 0,
+   "bought_usd": 1.6932,
+   "realized_pnl": 0.0
+  }
+ },
+ "trades": [
+  {
+   "time": "2026-12-08 06:07 UTC",
+   "his_time": "2026-12-08 06:05 UTC",
+   "delay_min": 1.5,
+   "side": "BUY",
+   "title": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+   "outcome": "No",
+   "his_price": 0.991,
+   "our_price": 0.992,
+   "slippage_c": 0.1,
+   "his_usd": 1427.17,
+   "pct_of_his_book": 0.1693,
+   "our_usd": 1.6932,
+   "shares": 1.7069,
+   "below_real_min": false,
+   "grok_reason": "A 50+ bps Fed cut in January 2027 is very unlikely. Edge is thin (99.2c ask, about 0.8c upside), so I'm sizing down. I did no searches.",
+   "grok_conf": "medium",
+   "grok_prob": 0.99,
+   "grok_mult": 0.5
+  }
+ ],
  "skipped": [
   {
    "time": "2026-12-06 15:21 UTC",
