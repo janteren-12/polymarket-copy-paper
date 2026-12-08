@@ -1,9 +1,9 @@
 {
  "started": 1796568303,
- "updated": "2026-12-08 02:36 UTC",
- "equity": 996.44,
- "return_pct": -0.36,
- "cash": 971.2,
+ "updated": "2026-12-08 02:48 UTC",
+ "equity": 996.54,
+ "return_pct": -0.35,
+ "cash": 971.17,
  "config": {
   "mode": "copy",
   "ai_model": null,
@@ -246,6 +246,12 @@
    "time": "2026-12-08 02:32 UTC",
    "equity": 996.47,
    "cash": 971.41
+  },
+  {
+   "ts": 1796697896,
+   "time": "2026-12-08 02:44 UTC",
+   "equity": 996.49,
+   "cash": 971.17
   }
  ],
  "errors": [
@@ -253,7 +259,7 @@
  ],
  "grok_calls": null,
  "open_positions": 196,
- "positions_value": 25.24,
+ "positions_value": 25.38,
  "positions": {
   "38722711672393534078898112438831514960368249910936224218539994529874548584993": {
    "title": "Will TIME’s 2026 Person of the Year fall under Russia / Ukraine?",
@@ -342,9 +348,9 @@
    "cost": 0.6864480569158258,
    "avg_price": 0.8770912181744569,
    "opened": "2026-12-07 22:06 UTC",
-   "mark": 0.8455,
-   "value": 0.6617,
-   "upnl": -0.0247
+   "mark": 0.842,
+   "value": 0.659,
+   "upnl": -0.0274
   },
   "12112131836396043230656538739639403028988665762770785659177829957844770044580": {
    "title": "Will the average Ornn H100 rental price in January 2027 be above $3.00?",
@@ -437,19 +443,6 @@
    "value": 0.3099,
    "upnl": 0.0112
   },
-  "15764762514977439830369109742355894144447754077019561451046436564012758072460": {
-   "title": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
-   "outcome": "Yes",
-   "slug": "will-anthropics-valuation-hit-high-1pt75t-by-december-31-328",
-   "condition_id": "0xc68fea7daba83292fdd7bb704f26d38c4f678cbc2ff69c4175d47c55e74b4321",
-   "shares": 0.5635978402579601,
-   "cost": 0.29852209494430954,
-   "avg_price": 0.5296721768977597,
-   "opened": "2026-12-07 21:10 UTC",
-   "mark": 0.51,
-   "value": 0.2874,
-   "upnl": -0.0111
-  },
   "518527734342924242372985430666084954210117165049684385079365734657486225408": {
    "title": "Howard Lutnick publicly testifies before Congress by December 17?",
    "outcome": "Yes",
@@ -462,6 +455,19 @@
    "mark": 0.775,
    "value": 0.2849,
    "upnl": 0.0018
+  },
+  "15764762514977439830369109742355894144447754077019561451046436564012758072460": {
+   "title": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
+   "outcome": "Yes",
+   "slug": "will-anthropics-valuation-hit-high-1pt75t-by-december-31-328",
+   "condition_id": "0xc68fea7daba83292fdd7bb704f26d38c4f678cbc2ff69c4175d47c55e74b4321",
+   "shares": 0.5635978402579601,
+   "cost": 0.29852209494430954,
+   "avg_price": 0.5296721768977597,
+   "opened": "2026-12-07 21:10 UTC",
+   "mark": 0.485,
+   "value": 0.2733,
+   "upnl": -0.0252
   },
   "98240427214814292367800145888353395431035829598925577273533613992758873433102": {
    "title": "Will the US approve NVIDIA Blackwell sales to China by December 31, 2027?",
@@ -476,19 +482,6 @@
    "value": 0.2713,
    "upnl": -0.0142
   },
-  "54395081911976840305441547051218334048641312862246788554513983521391756990156": {
-   "title": "Next Gemini Argon released by December 31, 2026?",
-   "outcome": "No",
-   "slug": "next-gemini-argon-released-by-december-31-2026",
-   "condition_id": "0xa3b7e247c3f874c88ff8c8574a689b94407a7fd8ebfc3892a7f1a3a02f07d55e",
-   "shares": 0.33321201707195996,
-   "cost": 0.2965586951940444,
-   "avg_price": 0.89,
-   "opened": "2026-12-07 22:54 UTC",
-   "mark": 0.81,
-   "value": 0.2699,
-   "upnl": -0.0267
-  },
   "86133145766024620794326846736990314538835551516300421202658445380585042531809": {
    "title": "Will Pierre Céré win the 2026 Rosemont—La Petite-Patrie by-election?",
    "outcome": "No",
@@ -498,9 +491,22 @@
    "cost": 0.27241097464730096,
    "avg_price": 0.82,
    "opened": "2026-12-07 23:58 UTC",
-   "mark": 0.8,
-   "value": 0.2658,
-   "upnl": -0.0066
+   "mark": 0.81,
+   "value": 0.2691,
+   "upnl": -0.0033
+  },
+  "54395081911976840305441547051218334048641312862246788554513983521391756990156": {
+   "title": "Next Gemini Argon released by December 31, 2026?",
+   "outcome": "No",
+   "slug": "next-gemini-argon-released-by-december-31-2026",
+   "condition_id": "0xa3b7e247c3f874c88ff8c8574a689b94407a7fd8ebfc3892a7f1a3a02f07d55e",
+   "shares": 0.33321201707195996,
+   "cost": 0.2965586951940444,
+   "avg_price": 0.89,
+   "opened": "2026-12-07 22:54 UTC",
+   "mark": 0.795,
+   "value": 0.2649,
+   "upnl": -0.0317
   },
   "6504540929868662842912462242061866048776561093012060896778122690600675771790": {
    "title": "New COVID variant of concern before 2027?",
@@ -576,9 +582,9 @@
    "cost": 0.21708014835989825,
    "avg_price": 0.7324861396846146,
    "opened": "2026-12-07 22:42 UTC",
-   "mark": 0.7035,
-   "value": 0.2085,
-   "upnl": -0.0086
+   "mark": 0.703,
+   "value": 0.2083,
+   "upnl": -0.0088
   },
   "107284318603127824141296897317338592741299671696589656327590665033388481497376": {
    "title": "Will FURIA Win the PGL Major Singapore 2026?",
@@ -592,6 +598,19 @@
    "mark": 0.795,
    "value": 0.1916,
    "upnl": -0.0012
+  },
+  "19392496359083021647044012724190068151542879747204555136899639060283539904980": {
+   "title": "Will Caroline Émond win the 2026 Saint-Hyacinthe—Bagot—Acton by-election?",
+   "outcome": "No",
+   "slug": "will-caroline-emond-win-the-2026-saint-hyacinthebagotacton-by-election-1793634152234",
+   "condition_id": "0xc9bac6536aa7ad3eaa0ba9a5e417ed451e5de446ec70edc6bbc6e28bc065f881",
+   "shares": 0.2946860621265179,
+   "cost": 0.07956523677415983,
+   "avg_price": 0.27,
+   "opened": "2026-12-07 22:14 UTC",
+   "mark": 0.64,
+   "value": 0.1886,
+   "upnl": 0.109
   },
   "902328333044278901675658437219197162754908146990130538320420692248074884901": {
    "title": "Next Israeli government formed by December 12, 2026?",
@@ -615,9 +634,9 @@
    "cost": 0.18723464166652595,
    "avg_price": 0.82,
    "opened": "2026-12-08 00:18 UTC",
-   "mark": 0.795,
-   "value": 0.1815,
-   "upnl": -0.0057
+   "mark": 0.805,
+   "value": 0.1838,
+   "upnl": -0.0034
   },
   "66267245770464149085791972403237599859116013689939243879264057703507671827524": {
    "title": "Will the average Ornn B200 rental price in March 2027 be above $9.50?",
@@ -684,18 +703,18 @@
    "value": 0.1669,
    "upnl": -0.0024
   },
-  "61811040880213197254045922627868910942081450493858475153625701822966274926447": {
-   "title": "Will Chantal Soucy win the 2026 Saint-Hyacinthe—Bagot—Acton by-election?",
+  "613622170899484646869076314207297827752424761986643488372039975937171783681": {
+   "title": "Will CoreWeave (CRWV) Q4 RPO be above $137.5B?",
    "outcome": "No",
-   "slug": "will-chantal-soucy-win-the-2026-saint-hyacinthebagotacton-by-election-1793634152233",
-   "condition_id": "0x8a17dd70d5ac5055411b1898e0b73770bf18ec6626339f0241f16a84601d1b31",
-   "shares": 0.25362098617048706,
-   "cost": 0.16231743114911173,
-   "avg_price": 0.64,
-   "opened": "2026-12-08 00:20 UTC",
-   "mark": 0.65,
-   "value": 0.1649,
-   "upnl": 0.0026
+   "slug": "will-coreweave-crwv-q4-rpo-be-above-137pt5b",
+   "condition_id": "0x015b4c3f4e138557e06e7bd7d2bcd10db4000000000000000000000000000000",
+   "shares": 0.37995937271604513,
+   "cost": 0.17478131144938078,
+   "avg_price": 0.46,
+   "opened": "2026-12-08 01:12 UTC",
+   "mark": 0.43,
+   "value": 0.1634,
+   "upnl": -0.0114
   },
   "36179797899937131077981612147722945101866970419418520192836160953427507663253": {
    "title": "Pedro Sánchez out as PM of Spain by January 22, 2027?",
@@ -749,6 +768,19 @@
    "value": 0.1458,
    "upnl": -0.0074
   },
+  "45549125479408739833984478080463305956054208002749897183686352165810022372950": {
+   "title": "Will Saturn launch a token by December 31, 2026?",
+   "outcome": "No",
+   "slug": "will-saturn-launch-a-token-by-december-31-2026",
+   "condition_id": "0x620d447895762dc6a78733bb186b02cef4ffced5b06874c6eae5882995bbcc78",
+   "shares": 0.426420379494482,
+   "cost": 0.18762496697757208,
+   "avg_price": 0.44,
+   "opened": "2026-12-08 00:54 UTC",
+   "mark": 0.335,
+   "value": 0.1429,
+   "upnl": -0.0447
+  },
   "76523789410282665716732069128650626499455980311901045488803251552601674501403": {
    "title": "Will Jean-Sébastien Vallée win the 2026 Rosemont—La Petite-Patrie by-election?",
    "outcome": "Yes",
@@ -758,9 +790,9 @@
    "cost": 0.1345227981569132,
    "avg_price": 0.73,
    "opened": "2026-12-07 22:16 UTC",
-   "mark": 0.78,
-   "value": 0.1437,
-   "upnl": 0.0092
+   "mark": 0.77,
+   "value": 0.1419,
+   "upnl": 0.0074
   },
   "31933528504584192672992381411934399360090493571553921259711846900594520989258": {
    "title": "Will Trump speak to Vladimir Putin by December 31?",
@@ -784,22 +816,9 @@
    "cost": 0.14471189615362717,
    "avg_price": 0.32,
    "opened": "2026-12-07 21:22 UTC",
-   "mark": 0.305,
-   "value": 0.1379,
-   "upnl": -0.0068
-  },
-  "45549125479408739833984478080463305956054208002749897183686352165810022372950": {
-   "title": "Will Saturn launch a token by December 31, 2026?",
-   "outcome": "No",
-   "slug": "will-saturn-launch-a-token-by-december-31-2026",
-   "condition_id": "0x620d447895762dc6a78733bb186b02cef4ffced5b06874c6eae5882995bbcc78",
-   "shares": 0.426420379494482,
-   "cost": 0.18762496697757208,
-   "avg_price": 0.44,
-   "opened": "2026-12-08 00:54 UTC",
-   "mark": 0.32,
-   "value": 0.1365,
-   "upnl": -0.0511
+   "mark": 0.295,
+   "value": 0.1334,
+   "upnl": -0.0113
   },
   "33273167705718001130608124647465919290198484900091074697910990485236380780740": {
    "title": "Will John Malkovich be nominated for Best Actor at the 99th Academy Awards?",
@@ -853,6 +872,32 @@
    "value": 0.1238,
    "upnl": -0.0
   },
+  "61811040880213197254045922627868910942081450493858475153625701822966274926447": {
+   "title": "Will Chantal Soucy win the 2026 Saint-Hyacinthe—Bagot—Acton by-election?",
+   "outcome": "No",
+   "slug": "will-chantal-soucy-win-the-2026-saint-hyacinthebagotacton-by-election-1793634152233",
+   "condition_id": "0x8a17dd70d5ac5055411b1898e0b73770bf18ec6626339f0241f16a84601d1b31",
+   "shares": 0.25362098617048706,
+   "cost": 0.16231743114911173,
+   "avg_price": 0.64,
+   "opened": "2026-12-08 00:20 UTC",
+   "mark": 0.485,
+   "value": 0.123,
+   "upnl": -0.0393
+  },
+  "97218070056374022993743030126988615761279154301334490572568354887811631567530": {
+   "title": "Will three people dissent the January Fed decision?",
+   "outcome": "No",
+   "slug": "will-three-people-dissent-the-january-fed-decision-20260730001232363",
+   "condition_id": "0xdafee0677c5c85bc354d03652e5fa34671142ef234c50907e9fedbde0a1e9f94",
+   "shares": 0.14075184164531102,
+   "cost": 0.12442462801445493,
+   "avg_price": 0.884,
+   "opened": "2026-12-08 02:20 UTC",
+   "mark": 0.874,
+   "value": 0.123,
+   "upnl": -0.0014
+  },
   "773635540590373677497917761984705759485977007166583220220928175419083744756": {
    "title": "Houthis capture Taiz city by December 31?",
    "outcome": "Yes",
@@ -866,19 +911,6 @@
    "value": 0.1229,
    "upnl": -0.0103
   },
-  "97218070056374022993743030126988615761279154301334490572568354887811631567530": {
-   "title": "Will three people dissent the January Fed decision?",
-   "outcome": "No",
-   "slug": "will-three-people-dissent-the-january-fed-decision-20260730001232363",
-   "condition_id": "0xdafee0677c5c85bc354d03652e5fa34671142ef234c50907e9fedbde0a1e9f94",
-   "shares": 0.14075184164531102,
-   "cost": 0.12442462801445493,
-   "avg_price": 0.884,
-   "opened": "2026-12-08 02:20 UTC",
-   "mark": 0.8725,
-   "value": 0.1228,
-   "upnl": -0.0016
-  },
   "26982065803903800033457341583586452059225174765951597079232073980980850955660": {
    "title": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
    "outcome": "Yes",
@@ -888,9 +920,22 @@
    "cost": 0.12516219105992754,
    "avg_price": 0.887,
    "opened": "2026-12-07 22:58 UTC",
-   "mark": 0.8645,
-   "value": 0.122,
-   "upnl": -0.0032
+   "mark": 0.863,
+   "value": 0.1218,
+   "upnl": -0.0034
+  },
+  "107648992359267264532973875723222174262905527791146342831026361465504661550601": {
+   "title": "Benjamin Netanyahu announced resignation or removal by February 28, 2027?",
+   "outcome": "No",
+   "slug": "benjamin-netanyahu-announced-resignation-or-removal-by-february-28-2027",
+   "condition_id": "0x4a1d32fdd08a7db37c0ccdac6131b59e82f0f0893152626aeede563620baaec9",
+   "shares": 0.1501212466533209,
+   "cost": 0.129104272121856,
+   "avg_price": 0.86,
+   "opened": "2026-12-08 01:56 UTC",
+   "mark": 0.79,
+   "value": 0.1186,
+   "upnl": -0.0105
   },
   "52921079894950818582746642056427838202737246651943245748088271107297686754984": {
    "title": "Will Flávio Bolsonaro rank in Google’s Top 5 Most Searched People of 2026?",
@@ -901,9 +946,9 @@
    "cost": 0.16802862107545855,
    "avg_price": 0.42,
    "opened": "2026-12-07 20:54 UTC",
-   "mark": 0.3,
-   "value": 0.12,
-   "upnl": -0.048
+   "mark": 0.295,
+   "value": 0.118,
+   "upnl": -0.05
   },
   "8683454432634624399954307195989506598731234091254628301701131012443192487482": {
    "title": "Will US gas hit $3.55 (High) in December?",
@@ -917,19 +962,6 @@
    "mark": 0.395,
    "value": 0.118,
    "upnl": -0.0313
-  },
-  "107648992359267264532973875723222174262905527791146342831026361465504661550601": {
-   "title": "Benjamin Netanyahu announced resignation or removal by February 28, 2027?",
-   "outcome": "No",
-   "slug": "benjamin-netanyahu-announced-resignation-or-removal-by-february-28-2027",
-   "condition_id": "0x4a1d32fdd08a7db37c0ccdac6131b59e82f0f0893152626aeede563620baaec9",
-   "shares": 0.1501212466533209,
-   "cost": 0.129104272121856,
-   "avg_price": 0.86,
-   "opened": "2026-12-08 01:56 UTC",
-   "mark": 0.785,
-   "value": 0.1178,
-   "upnl": -0.0113
   },
   "82581313058890085421008842067671553203830530700369010103297716435245404523305": {
    "title": "Will Alejandro González Iñárritu be nominated for Best Director at the 99th Academy Awards?",
@@ -979,9 +1011,9 @@
    "cost": 0.11668455519680335,
    "avg_price": 0.55,
    "opened": "2026-12-08 00:14 UTC",
-   "mark": 0.525,
-   "value": 0.1114,
-   "upnl": -0.0053
+   "mark": 0.53,
+   "value": 0.1124,
+   "upnl": -0.0043
   },
   "912277972742346174016099990514274729328611440285958419899264550985504199069": {
    "title": "Will Paul Giamatti win Best Supporting Actor at the 32nd Critics Choice Awards?",
@@ -996,6 +1028,19 @@
    "value": 0.1106,
    "upnl": 0.0068
   },
+  "819920136100624590474145433893623648742479063427734888809320186863220162560": {
+   "title": "Hezbollah ministers resign from Lebanon’s cabinet by March 31, 2027?",
+   "outcome": "Yes",
+   "slug": "hezbollah-ministers-resign-from-lebanons-cabinet-by-march-31-2027",
+   "condition_id": "0x01d00ef01e74c1589d31c3c47bd80bf995000000000000000000000000000000",
+   "shares": 0.8165733348305599,
+   "cost": 0.1306517335728896,
+   "avg_price": 0.16,
+   "opened": "2026-12-08 02:36 UTC",
+   "mark": 0.135,
+   "value": 0.1102,
+   "upnl": -0.0205
+  },
   "27386290533524997082866679339131999836917892776908108299056862697979027408150": {
    "title": "Will the Indiana Pacers make the 2027 NBA Playoffs?",
    "outcome": "No",
@@ -1009,19 +1054,6 @@
    "value": 0.1082,
    "upnl": -0.012
   },
-  "19392496359083021647044012724190068151542879747204555136899639060283539904980": {
-   "title": "Will Caroline Émond win the 2026 Saint-Hyacinthe—Bagot—Acton by-election?",
-   "outcome": "No",
-   "slug": "will-caroline-emond-win-the-2026-saint-hyacinthebagotacton-by-election-1793634152234",
-   "condition_id": "0xc9bac6536aa7ad3eaa0ba9a5e417ed451e5de446ec70edc6bbc6e28bc065f881",
-   "shares": 0.2946860621265179,
-   "cost": 0.07956523677415983,
-   "avg_price": 0.27,
-   "opened": "2026-12-07 22:14 UTC",
-   "mark": 0.365,
-   "value": 0.1076,
-   "upnl": 0.028
-  },
   "97593588413398689590542097559674748361990718484828170466163887204165983538310": {
    "title": "AI lab announces Birch and Swinnerton-Dyer solution next?",
    "outcome": "No",
@@ -1031,9 +1063,9 @@
    "cost": 0.10552738637584963,
    "avg_price": 0.903489634708385,
    "opened": "2026-12-07 21:36 UTC",
-   "mark": 0.9005,
-   "value": 0.1052,
-   "upnl": -0.0003
+   "mark": 0.897,
+   "value": 0.1048,
+   "upnl": -0.0007
   },
   "26469496211408362856903612383565393426007760442702603951756075624735702340888": {
    "title": "Will Bad Bunny rank in Google’s Top 5 Most Searched People of 2026?",
@@ -1083,9 +1115,9 @@
    "cost": 0.15740156318120602,
    "avg_price": 0.249,
    "opened": "2026-12-08 00:56 UTC",
-   "mark": 0.158,
-   "value": 0.0999,
-   "upnl": -0.0575
+   "mark": 0.1585,
+   "value": 0.1002,
+   "upnl": -0.0572
   },
   "12467087602934667449572364143481719931904072385297765663134063809828973306326": {
    "title": "Will Jean-Luc Mélenchon win the second-most votes in the first round of the 2027 French presidential election?",
@@ -1100,32 +1132,6 @@
    "value": 0.0937,
    "upnl": -0.0058
   },
-  "613622170899484646869076314207297827752424761986643488372039975937171783681": {
-   "title": "Will CoreWeave (CRWV) Q4 RPO be above $137.5B?",
-   "outcome": "No",
-   "slug": "will-coreweave-crwv-q4-rpo-be-above-137pt5b",
-   "condition_id": "0x015b4c3f4e138557e06e7bd7d2bcd10db4000000000000000000000000000000",
-   "shares": 0.37995937271604513,
-   "cost": 0.17478131144938078,
-   "avg_price": 0.46,
-   "opened": "2026-12-08 01:12 UTC",
-   "mark": 0.245,
-   "value": 0.0931,
-   "upnl": -0.0817
-  },
-  "107689067773511806753871965508435328537456690922667373601005159311329266241059": {
-   "title": "Will Drake London have 1,349.5+ receiving yards in the 2026-27 NFL regular season?",
-   "outcome": "No",
-   "slug": "drake-london-1349pt5-receiving-yards-2026-27",
-   "condition_id": "0xd19ff5c29d4963b64df06899fd04a33dc29b6b8d2a3fd6a07fbb36478903da73",
-   "shares": 0.15521587013704077,
-   "cost": 0.13038133091511425,
-   "avg_price": 0.84,
-   "opened": "2026-12-07 21:56 UTC",
-   "mark": 0.58,
-   "value": 0.09,
-   "upnl": -0.0404
-  },
   "97806489194696733029422645971666312024603836541254493188417797244494620840534": {
    "title": "Will TreVeyon Henderson have 2.5+ rushing touchdowns in the 2026-27 NFL regular season?",
    "outcome": "No",
@@ -1135,9 +1141,22 @@
    "cost": 0.10085954066703141,
    "avg_price": 0.87,
    "opened": "2026-12-08 02:00 UTC",
-   "mark": 0.7715,
-   "value": 0.0894,
-   "upnl": -0.0115
+   "mark": 0.7765,
+   "value": 0.09,
+   "upnl": -0.0109
+  },
+  "70149299436712302853763648866928556080548913481040684057808094496368068173375": {
+   "title": "Will the next Gemini model family be named Gemini Krypton?",
+   "outcome": "Yes",
+   "slug": "will-the-next-gemini-model-family-be-named-gemini-krypton-20261119",
+   "condition_id": "0x347745927684d386d68155d89b022c14977718c8806448887a971465b357ff36",
+   "shares": 0.40536488486542877,
+   "cost": 0.13782406085424578,
+   "avg_price": 0.34,
+   "opened": "2026-12-07 22:14 UTC",
+   "mark": 0.22,
+   "value": 0.0892,
+   "upnl": -0.0486
   },
   "845269157389490745572033721565980149899881140440069750035786440869100388353": {
    "title": "Will Farsi, Hengam, Hormuz or Kharg Island no longer be under Iranian control by December 31, 2026?",
@@ -1178,18 +1197,44 @@
    "value": 0.0876,
    "upnl": -0.003
   },
-  "70149299436712302853763648866928556080548913481040684057808094496368068173375": {
-   "title": "Will the next Gemini model family be named Gemini Krypton?",
+  "597155728873720719790355169295620239775521777859651117102367920846146633729": {
+   "title": "Will Warsh say \"AI\" or \"Artificial Intelligence\" during December Press Conference?",
+   "outcome": "No",
+   "slug": "will-warsh-say-ai-during-december-press-conference",
+   "condition_id": "0x0151fa690649faf985271795e496e0fa52000000000000000000000000000000",
+   "shares": 0.3908917024529374,
+   "cost": 0.09772292561323435,
+   "avg_price": 0.25,
+   "opened": "2026-12-08 00:44 UTC",
+   "mark": 0.205,
+   "value": 0.0801,
+   "upnl": -0.0176
+  },
+  "107689067773511806753871965508435328537456690922667373601005159311329266241059": {
+   "title": "Will Drake London have 1,349.5+ receiving yards in the 2026-27 NFL regular season?",
+   "outcome": "No",
+   "slug": "drake-london-1349pt5-receiving-yards-2026-27",
+   "condition_id": "0xd19ff5c29d4963b64df06899fd04a33dc29b6b8d2a3fd6a07fbb36478903da73",
+   "shares": 0.15521587013704077,
+   "cost": 0.13038133091511425,
+   "avg_price": 0.84,
+   "opened": "2026-12-07 21:56 UTC",
+   "mark": 0.515,
+   "value": 0.0799,
+   "upnl": -0.0505
+  },
+  "732266678606501935208200978797953008763679235192095725251011532089846661120": {
+   "title": "US-Iran Nuclear Deal by June 30, 2027?",
    "outcome": "Yes",
-   "slug": "will-the-next-gemini-model-family-be-named-gemini-krypton-20261119",
-   "condition_id": "0x347745927684d386d68155d89b022c14977718c8806448887a971465b357ff36",
-   "shares": 0.40536488486542877,
-   "cost": 0.13782406085424578,
-   "avg_price": 0.34,
-   "opened": "2026-12-07 22:14 UTC",
-   "mark": 0.215,
-   "value": 0.0872,
-   "upnl": -0.0506
+   "slug": "us-iran-nuclear-deal-by-june-30-2027",
+   "condition_id": "0x019e72c0aeaba999655f311392d99ff444000000000000000000000000000000",
+   "shares": 0.2819583330259102,
+   "cost": 0.09288854932169414,
+   "avg_price": 0.3294406954560845,
+   "opened": "2026-12-08 00:22 UTC",
+   "mark": 0.28,
+   "value": 0.0789,
+   "upnl": -0.014
   },
   "17359342548061759602113216852312062406625509877471793194963868445262506321559": {
    "title": "SpaceX IPO: Officially added to S&P 500 by March 31, 2027?",
@@ -1200,9 +1245,9 @@
    "cost": 0.13496342621561389,
    "avg_price": 0.69,
    "opened": "2026-12-07 21:00 UTC",
-   "mark": 0.41,
-   "value": 0.0802,
-   "upnl": -0.0548
+   "mark": 0.4,
+   "value": 0.0782,
+   "upnl": -0.0568
   },
   "66843346969199102766565104438813141717566630115761008778736589228533348005657": {
    "title": "Will Brazil’s Annual Inflation in 2026 be between 4.50% and 4.99%?",
@@ -1213,7 +1258,7 @@
    "cost": 0.0791061306221793,
    "avg_price": 0.8405012693688786,
    "opened": "2026-12-07 20:56 UTC",
-   "mark": 0.8295,
+   "mark": 0.83,
    "value": 0.0781,
    "upnl": -0.001
   },
@@ -1230,19 +1275,6 @@
    "value": 0.0781,
    "upnl": -0.004
   },
-  "819920136100624590474145433893623648742479063427734888809320186863220162560": {
-   "title": "Hezbollah ministers resign from Lebanon’s cabinet by March 31, 2027?",
-   "outcome": "Yes",
-   "slug": "hezbollah-ministers-resign-from-lebanons-cabinet-by-march-31-2027",
-   "condition_id": "0x01d00ef01e74c1589d31c3c47bd80bf995000000000000000000000000000000",
-   "shares": 0.8165733348305599,
-   "cost": 0.1306517335728896,
-   "avg_price": 0.16,
-   "opened": "2026-12-08 02:36 UTC",
-   "mark": 0.095,
-   "value": 0.0776,
-   "upnl": -0.0531
-  },
   "80335609827602144973400700286800607989091471408666208830272936565190453177519": {
    "title": "Will the US economy be in a soft landing at the end of 2026?",
    "outcome": "No",
@@ -1252,22 +1284,9 @@
    "cost": 0.08754632358159789,
    "avg_price": 0.494,
    "opened": "2026-12-07 21:02 UTC",
-   "mark": 0.4325,
-   "value": 0.0766,
-   "upnl": -0.0109
-  },
-  "82445753627842397047147106431245536859227677606350558972867780315749034247015": {
-   "title": "Will Denver Broncos win the 2026 AFC West?",
-   "outcome": "No",
-   "slug": "will-denver-broncos-win-the-2026-afc-west",
-   "condition_id": "0xc157dcb7324b6956deb3e2275ea2c694d850abeabba1db750a7ec1d12a27895b",
-   "shares": 0.13740014976401713,
-   "cost": 0.0769440838678496,
-   "avg_price": 0.56,
-   "opened": "2026-12-08 00:52 UTC",
-   "mark": 0.55,
-   "value": 0.0756,
-   "upnl": -0.0013
+   "mark": 0.433,
+   "value": 0.0767,
+   "upnl": -0.0108
   },
   "1336790321650000617095067980169748016963345837300421385207005774020662528001": {
    "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 505m?",
@@ -1278,9 +1297,22 @@
    "cost": 0.07741920589021359,
    "avg_price": 0.8539443312618288,
    "opened": "2026-12-07 22:16 UTC",
-   "mark": 0.8325,
-   "value": 0.0755,
-   "upnl": -0.0019
+   "mark": 0.8305,
+   "value": 0.0753,
+   "upnl": -0.0021
+  },
+  "82445753627842397047147106431245536859227677606350558972867780315749034247015": {
+   "title": "Will Denver Broncos win the 2026 AFC West?",
+   "outcome": "No",
+   "slug": "will-denver-broncos-win-the-2026-afc-west",
+   "condition_id": "0xc157dcb7324b6956deb3e2275ea2c694d850abeabba1db750a7ec1d12a27895b",
+   "shares": 0.13740014976401713,
+   "cost": 0.0769440838678496,
+   "avg_price": 0.56,
+   "opened": "2026-12-08 00:52 UTC",
+   "mark": 0.54,
+   "value": 0.0742,
+   "upnl": -0.0027
   },
   "49517284725333637523689283482639524571204102217289335128447058405915493050019": {
    "title": "Another NVIDIA board member announced resignation or removal by June 30, 2027?",
@@ -1308,6 +1340,19 @@
    "value": 0.0716,
    "upnl": 0.0017
   },
+  "46496157105665373820646313884538892401671109061983899586574127601058692411053": {
+   "title": "Will Denver Broncos win the 2026 AFC West?",
+   "outcome": "Yes",
+   "slug": "will-denver-broncos-win-the-2026-afc-west",
+   "condition_id": "0xc157dcb7324b6956deb3e2275ea2c694d850abeabba1db750a7ec1d12a27895b",
+   "shares": 0.1492728809833189,
+   "cost": 0.06717279644249351,
+   "avg_price": 0.45,
+   "opened": "2026-12-07 22:32 UTC",
+   "mark": 0.46,
+   "value": 0.0687,
+   "upnl": 0.0015
+  },
   "33387473342308994220841845269842681671693260690746646069737160879094135584309": {
    "title": "Will Jahmyr Gibbs be the highest-scoring RB of the 2026-27 NFL season?",
    "outcome": "No",
@@ -1334,19 +1379,6 @@
    "value": 0.0684,
    "upnl": -0.0008
   },
-  "597155728873720719790355169295620239775521777859651117102367920846146633729": {
-   "title": "Will Warsh say \"AI\" or \"Artificial Intelligence\" during December Press Conference?",
-   "outcome": "No",
-   "slug": "will-warsh-say-ai-during-december-press-conference",
-   "condition_id": "0x0151fa690649faf985271795e496e0fa52000000000000000000000000000000",
-   "shares": 0.3908917024529374,
-   "cost": 0.09772292561323435,
-   "avg_price": 0.25,
-   "opened": "2026-12-08 00:44 UTC",
-   "mark": 0.175,
-   "value": 0.0684,
-   "upnl": -0.0293
-  },
   "1266448039847255569482008637870704049992050934318885292088334328832479723776": {
    "title": "Will there be 1 earthquake of 6.5 or above magnitude worldwide?",
    "outcome": "Yes",
@@ -1359,19 +1391,6 @@
    "mark": 0.33,
    "value": 0.0675,
    "upnl": -0.0082
-  },
-  "46496157105665373820646313884538892401671109061983899586574127601058692411053": {
-   "title": "Will Denver Broncos win the 2026 AFC West?",
-   "outcome": "Yes",
-   "slug": "will-denver-broncos-win-the-2026-afc-west",
-   "condition_id": "0xc157dcb7324b6956deb3e2275ea2c694d850abeabba1db750a7ec1d12a27895b",
-   "shares": 0.1492728809833189,
-   "cost": 0.06717279644249351,
-   "avg_price": 0.45,
-   "opened": "2026-12-07 22:32 UTC",
-   "mark": 0.45,
-   "value": 0.0672,
-   "upnl": 0.0
   },
   "533016583886503372758321267031414534206976424997923216130811676938995761153": {
    "title": "Will the US nuclear warhead stockpile estimate be at least 3,700 in 2027?",
@@ -1408,9 +1427,9 @@
    "cost": 0.06548563016068601,
    "avg_price": 0.929,
    "opened": "2026-12-07 20:54 UTC",
-   "mark": 0.9145,
-   "value": 0.0645,
-   "upnl": -0.001
+   "mark": 0.914,
+   "value": 0.0644,
+   "upnl": -0.0011
   },
   "64878024075602183699156662219369658987528318242892742621033559221343264826784": {
    "title": "Will the US economy be overheating at the end of 2026?",
@@ -1434,9 +1453,9 @@
    "cost": 0.06258650974343268,
    "avg_price": 0.881080595526306,
    "opened": "2026-12-07 21:36 UTC",
-   "mark": 0.892,
-   "value": 0.0634,
-   "upnl": 0.0008
+   "mark": 0.882,
+   "value": 0.0627,
+   "upnl": 0.0001
   },
   "81775677715327042291293633343231534290799381845465124459618121288741919819810": {
    "title": "Will Missouri enact a data center moratorium by December 31, 2027?",
@@ -1460,9 +1479,9 @@
    "cost": 0.06307817530075625,
    "avg_price": 0.17,
    "opened": "2026-12-08 00:38 UTC",
-   "mark": 0.165,
-   "value": 0.0612,
-   "upnl": -0.0019
+   "mark": 0.1615,
+   "value": 0.0599,
+   "upnl": -0.0032
   },
   "1336835236173269401110175058425155254811955275957330078953774554584528717056": {
    "title": "Will Raphaël Glucksmann win the most votes in the first round of the 2027 French presidential election from Nouvelle-Aquitaine?",
@@ -1529,19 +1548,6 @@
    "value": 0.0503,
    "upnl": -0.0397
   },
-  "732266678606501935208200978797953008763679235192095725251011532089846661120": {
-   "title": "US-Iran Nuclear Deal by June 30, 2027?",
-   "outcome": "Yes",
-   "slug": "us-iran-nuclear-deal-by-june-30-2027",
-   "condition_id": "0x019e72c0aeaba999655f311392d99ff444000000000000000000000000000000",
-   "shares": 0.17865194202644968,
-   "cost": 0.06189663202185598,
-   "avg_price": 0.3464649268278992,
-   "opened": "2026-12-08 00:22 UTC",
-   "mark": 0.28,
-   "value": 0.05,
-   "upnl": -0.0119
-  },
   "4887662308985912310798999818715070642841382180366245076177499154141895762519": {
    "title": "Will SpaceX have between 120-139 launches in 2026?",
    "outcome": "Yes",
@@ -1551,23 +1557,23 @@
    "cost": 0.0845221701534234,
    "avg_price": 0.254,
    "opened": "2026-12-08 00:58 UTC",
-   "mark": 0.1425,
-   "value": 0.0474,
-   "upnl": -0.0371
+   "mark": 0.1445,
+   "value": 0.0481,
+   "upnl": -0.0364
   }
  },
  "stats": {
-  "buys": 241,
+  "buys": 242,
   "sells": 0,
   "resolved": 0,
-  "bought_usd": 28.8015,
+  "bought_usd": 28.8325,
   "sold_usd": 0.0,
   "realized_pnl": 0.0,
-  "slippage_sum_c": 1319.32,
-  "delay_sum_min": 2205.1,
-  "below_real_min": 235,
-  "avg_slippage_c": 5.474,
-  "avg_delay_min": 9.15
+  "slippage_sum_c": 1323.32,
+  "delay_sum_min": 2206.7,
+  "below_real_min": 236,
+  "avg_slippage_c": 5.468,
+  "avg_delay_min": 9.12
  },
  "daily": {
   "2026-12-06": {
@@ -1583,9 +1589,9 @@
    "realized_pnl": 0.0
   },
   "2026-12-08": {
-   "buys": 114,
+   "buys": 115,
    "sells": 0,
-   "bought_usd": 6.9956,
+   "bought_usd": 7.0266,
    "realized_pnl": 0.0
   }
  },
@@ -5439,6 +5445,22 @@
    "our_usd": 0.1307,
    "shares": 0.8166,
    "below_real_min": true
+  },
+  {
+   "time": "2026-12-08 02:42 UTC",
+   "his_time": "2026-12-08 02:41 UTC",
+   "delay_min": 1.6,
+   "side": "BUY",
+   "title": "US-Iran Nuclear Deal by June 30, 2027?",
+   "outcome": "Yes",
+   "his_price": 0.26,
+   "our_price": 0.3,
+   "slippage_c": 4.0,
+   "his_usd": 13.0,
+   "pct_of_his_book": 0.0031,
+   "our_usd": 0.031,
+   "shares": 0.1033,
+   "below_real_min": true
   }
  ],
  "skipped": [
@@ -7008,6 +7030,70 @@
    "title": "Will South Korea’s 2026 Annual Inflation be between 2.7% and 2.9%?",
    "outcome": "No",
    "his_usd": 1.42,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 02:37 UTC",
+   "side": "BUY",
+   "title": "Marco Rubio publicly testifies before Congress by January 31?",
+   "outcome": "Yes",
+   "his_usd": 0.09,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 02:37 UTC",
+   "side": "BUY",
+   "title": "Will \"Godzilla x Kong: Supernova\" Opening Weekend Box Office be less than 50m?",
+   "outcome": "Yes",
+   "his_usd": 3.6,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 02:38 UTC",
+   "side": "BUY",
+   "title": "Will Turkey join the Abraham Accords before 2028?",
+   "outcome": "Yes",
+   "his_usd": 0.06,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 02:39 UTC",
+   "side": "BUY",
+   "title": "Will Pakistan recognize Israel by December 31, 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.0,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 02:41 UTC",
+   "side": "BUY",
+   "title": "Will John Lee be the next Chief Executive of Hong Kong?",
+   "outcome": "No",
+   "his_usd": 0.38,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 02:45 UTC",
+   "side": "BUY",
+   "title": "Will Bad Bunny be the #2 searched person on Google this year?",
+   "outcome": "Yes",
+   "his_usd": 1.62,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 02:45 UTC",
+   "side": "BUY",
+   "title": "Will Russia capture all of Krasnopodillya by January 31, 2027?",
+   "outcome": "Yes",
+   "his_usd": 2.68,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 02:47 UTC",
+   "side": "BUY",
+   "title": "Will \"You Can See Everything\" be nominated for Best Documentary Feature Film at the 99th Academy Awards?",
+   "outcome": "No",
+   "his_usd": 1.45,
    "reason": "copy would be under $0.01 (his trade too small)"
   }
  ],
