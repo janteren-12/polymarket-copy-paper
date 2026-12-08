@@ -1,9 +1,9 @@
 {
  "started": 1796568303,
- "updated": "2026-12-08 19:31 UTC",
- "equity": 995.52,
- "return_pct": -0.45,
- "cash": 896.42,
+ "updated": "2026-12-08 19:43 UTC",
+ "equity": 995.18,
+ "return_pct": -0.48,
+ "cash": 895.57,
  "config": {
   "mode": "copy",
   "ai_model": null,
@@ -822,14 +822,20 @@
    "time": "2026-12-08 19:31 UTC",
    "equity": 995.52,
    "cash": 896.42
+  },
+  {
+   "ts": 1796758913,
+   "time": "2026-12-08 19:41 UTC",
+   "equity": 995.5,
+   "cash": 895.71
   }
  ],
  "errors": [
   "2026-12-07 13:57 UTC trade Will Zhao Yide be the next Party Secretary of Shanghai?: HTTP Error 404: Not Found"
  ],
  "grok_calls": null,
- "open_positions": 826,
- "positions_value": 99.09,
+ "open_positions": 840,
+ "positions_value": 99.61,
  "positions": {
   "91252481949300462374406729242899035603879534289731242877924532453048036160438": {
    "title": "Will 320+ ships transit the Suez Canal week of November 30?",
@@ -944,9 +950,9 @@
    "cost": 0.9937560503759937,
    "avg_price": 0.8875126179405415,
    "opened": "2026-12-07 22:10 UTC",
-   "mark": 0.89,
-   "value": 0.9965,
-   "upnl": 0.0027
+   "mark": 0.891,
+   "value": 0.9977,
+   "upnl": 0.0039
   },
   "689983966080992215206209199201347913105189857786625311112219787137466236928": {
    "title": "Rio de Janeiro: Nicolas Zanellato vs Maxime Janvier",
@@ -983,9 +989,9 @@
    "cost": 0.7887409217709773,
    "avg_price": 0.5814723494750806,
    "opened": "2026-12-08 01:38 UTC",
-   "mark": 0.5705,
-   "value": 0.7739,
-   "upnl": -0.0148
+   "mark": 0.5715,
+   "value": 0.7752,
+   "upnl": -0.0135
   },
   "79030900490490014973907457185163034429125943141081948802365706543658364807516": {
    "title": "Will the average Ornn B200 rental price in February 2027 be above $7.50?",
@@ -1026,19 +1032,6 @@
    "value": 0.707,
    "upnl": 0.0582
   },
-  "55164579187330138346837789191330319075552948407691030348507285963431967405783": {
-   "title": "Will Vesna Spasojević Brkić be the next Prime Minister of Serbia?",
-   "outcome": "No",
-   "slug": "will-vesna-spasojevic-brkic-be-the-next-prime-minister-of-serbia-20260629223938659",
-   "condition_id": "0xfaa4ebb4d59570d553b9bf42fe48bde93db3bcda30e19308235e743f2e9d0636",
-   "shares": 0.9569183388734063,
-   "cost": 0.808267511272986,
-   "avg_price": 0.8446567261158052,
-   "opened": "2026-12-07 22:06 UTC",
-   "mark": 0.697,
-   "value": 0.667,
-   "upnl": -0.1413
-  },
   "21470657030234341404821825924898000374240796575091989038794320936827959382028": {
    "title": "Will Flávio Bolsonaro be the #1 searched person on Google this year?",
    "outcome": "No",
@@ -1052,6 +1045,19 @@
    "value": 0.655,
    "upnl": 0.0355
   },
+  "55164579187330138346837789191330319075552948407691030348507285963431967405783": {
+   "title": "Will Vesna Spasojević Brkić be the next Prime Minister of Serbia?",
+   "outcome": "No",
+   "slug": "will-vesna-spasojevic-brkic-be-the-next-prime-minister-of-serbia-20260629223938659",
+   "condition_id": "0xfaa4ebb4d59570d553b9bf42fe48bde93db3bcda30e19308235e743f2e9d0636",
+   "shares": 0.9569183388734063,
+   "cost": 0.808267511272986,
+   "avg_price": 0.8446567261158052,
+   "opened": "2026-12-07 22:06 UTC",
+   "mark": 0.6815,
+   "value": 0.6521,
+   "upnl": -0.1562
+  },
   "23665295109809971694504555454860431283104681327393218359474806922152289704854": {
    "title": "Ossoff's Democratic nomination odds hit 30% by December 31?",
    "outcome": "No",
@@ -1061,9 +1067,9 @@
    "cost": 0.6379854640235291,
    "avg_price": 0.8279939374704165,
    "opened": "2026-12-08 13:29 UTC",
-   "mark": 0.745,
-   "value": 0.574,
-   "upnl": -0.064
+   "mark": 0.76,
+   "value": 0.5856,
+   "upnl": -0.0524
   },
   "9594162615037339673634137339526408263794115034073658919149651088374863431416": {
    "title": "AOC's Democratic nomination odds dip to 10% by December 31?",
@@ -1087,9 +1093,9 @@
    "cost": 0.6183724300380166,
    "avg_price": 0.8223765156056295,
    "opened": "2026-12-08 15:47 UTC",
-   "mark": 0.723,
-   "value": 0.5436,
-   "upnl": -0.0748
+   "mark": 0.7155,
+   "value": 0.538,
+   "upnl": -0.0804
   },
   "20132237062167365404998909129911048746862681590837665379747803118406574449154": {
    "title": "Will Jumper launch a token by December 31, 2026?",
@@ -1103,19 +1109,6 @@
    "mark": 0.53,
    "value": 0.5202,
    "upnl": 0.2469
-  },
-  "20791037566150856691540366005000537576512083062253898159671172505826584415172": {
-   "title": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
-   "outcome": "Yes",
-   "slug": "will-russia-and-ukraine-hold-any-diplomatic-meeting-by-december-15-2026-20261111",
-   "condition_id": "0xc7cef53a9e55b0dde56aa68e6004c6563992aed3a0cbe959635617c514619938",
-   "shares": 1.1169159924058767,
-   "cost": 0.5204454836084433,
-   "avg_price": 0.46596654282600547,
-   "opened": "2026-12-07 23:38 UTC",
-   "mark": 0.455,
-   "value": 0.5082,
-   "upnl": -0.0122
   },
   "86133145766024620794326846736990314538835551516300421202658445380585042531809": {
    "title": "Will Pierre Céré win the 2026 Rosemont—La Petite-Patrie by-election?",
@@ -1143,6 +1136,19 @@
    "value": 0.4986,
    "upnl": -0.274
   },
+  "20791037566150856691540366005000537576512083062253898159671172505826584415172": {
+   "title": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
+   "outcome": "Yes",
+   "slug": "will-russia-and-ukraine-hold-any-diplomatic-meeting-by-december-15-2026-20261111",
+   "condition_id": "0xc7cef53a9e55b0dde56aa68e6004c6563992aed3a0cbe959635617c514619938",
+   "shares": 1.1169159924058767,
+   "cost": 0.5204454836084433,
+   "avg_price": 0.46596654282600547,
+   "opened": "2026-12-07 23:38 UTC",
+   "mark": 0.445,
+   "value": 0.497,
+   "upnl": -0.0234
+  },
   "63494570934197913959000946597243684498330394560508088003403015982905484332932": {
    "title": "Will the average Ornn H100 rental price in December 2026 be above $2.80?",
    "outcome": "Yes",
@@ -1165,9 +1171,9 @@
    "cost": 0.535451881062837,
    "avg_price": 0.3387542824284515,
    "opened": "2026-12-08 10:23 UTC",
-   "mark": 0.305,
-   "value": 0.4821,
-   "upnl": -0.0534
+   "mark": 0.31,
+   "value": 0.49,
+   "upnl": -0.0455
   },
   "47933601525689707634965808847658079848980057891279945570018217175055091007809": {
    "title": "Cuban regime falls by December 31, 2027?",
@@ -1182,6 +1188,19 @@
    "value": 0.4758,
    "upnl": 0.0212
   },
+  "1021459591286674250924726266324686023211425093846773291291702646941195173888": {
+   "title": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Bretagne?",
+   "outcome": "Yes",
+   "slug": "will-marine-le-pen-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-bretagne",
+   "condition_id": "0x02422029fc9e6523fff9f0750438f17c4d008000000000000000000000000000",
+   "shares": 1.0375831510057012,
+   "cost": 0.4733090939228143,
+   "avg_price": 0.4561649767192621,
+   "opened": "2026-12-08 15:37 UTC",
+   "mark": 0.455,
+   "value": 0.4721,
+   "upnl": -0.0012
+  },
   "12097403442561494989169124216221639178865583820137748582571432119105840675164": {
    "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
    "outcome": "No",
@@ -1194,19 +1213,6 @@
    "mark": 0.885,
    "value": 0.4669,
    "upnl": 0.0079
-  },
-  "1021459591286674250924726266324686023211425093846773291291702646941195173888": {
-   "title": "Will Marine Le Pen win the most votes in the first round of the 2027 French presidential election from Bretagne?",
-   "outcome": "Yes",
-   "slug": "will-marine-le-pen-win-the-most-votes-in-the-first-round-of-the-2027-french-presidential-election-from-bretagne",
-   "condition_id": "0x02422029fc9e6523fff9f0750438f17c4d008000000000000000000000000000",
-   "shares": 1.0375831510057012,
-   "cost": 0.4733090939228143,
-   "avg_price": 0.4561649767192621,
-   "opened": "2026-12-08 15:37 UTC",
-   "mark": 0.45,
-   "value": 0.4669,
-   "upnl": -0.0064
   },
   "95090088492059906191553550254281372911807326485952396298346416448807057151131": {
    "title": "Will Gina Hinojosa be TIME Person of the Year 2026?",
@@ -1246,6 +1252,19 @@
    "mark": 0.375,
    "value": 0.4462,
    "upnl": 0.0059
+  },
+  "44398986370399739429781664587754666272203958787803321316347486142381753968941": {
+   "title": "Will no Russia-Ukraine senior diplomatic meeting take place by December 31, 2027?",
+   "outcome": "No",
+   "slug": "will-no-russia-ukraine-senior-diplomatic-meeting-take-place-by-december-31-2027",
+   "condition_id": "0x6341da1a2fb6dc1deaa0718acd7e8ca0782292c3688be08cc6c6f95ad557615b",
+   "shares": 0.5350600142178134,
+   "cost": 0.45908149219888383,
+   "avg_price": 0.858,
+   "opened": "2026-12-08 09:11 UTC",
+   "mark": 0.828,
+   "value": 0.443,
+   "upnl": -0.0161
   },
   "19911149085355716665861085655822618253983780633577263822015476686923456611887": {
    "title": "Will TIME’s 2026 Person of the Year fall under Democrats / Midterms?",
@@ -1299,32 +1318,6 @@
    "value": 0.4195,
    "upnl": -0.0
   },
-  "1339036763370201678305884161984088798045047770326350661420051453491290308864": {
-   "title": "Will NVIDIA be the 3rd largest company by market cap end of 2027?",
-   "outcome": "Yes",
-   "slug": "will-nvidia-be-the-third-largest-company-in-the-world-by-market-cap-on-december-31-2027",
-   "condition_id": "0x02f5de31fca509f20c538426868ee2314e008000000000000000000000000100",
-   "shares": 3.0575755330724625,
-   "cost": 0.030575755330724628,
-   "avg_price": 0.01,
-   "opened": "2026-12-08 12:53 UTC",
-   "mark": 0.1365,
-   "value": 0.4174,
-   "upnl": 0.3868
-  },
-  "44398986370399739429781664587754666272203958787803321316347486142381753968941": {
-   "title": "Will no Russia-Ukraine senior diplomatic meeting take place by December 31, 2027?",
-   "outcome": "No",
-   "slug": "will-no-russia-ukraine-senior-diplomatic-meeting-take-place-by-december-31-2027",
-   "condition_id": "0x6341da1a2fb6dc1deaa0718acd7e8ca0782292c3688be08cc6c6f95ad557615b",
-   "shares": 0.5350600142178134,
-   "cost": 0.45908149219888383,
-   "avg_price": 0.858,
-   "opened": "2026-12-08 09:11 UTC",
-   "mark": 0.7775,
-   "value": 0.416,
-   "upnl": -0.0431
-  },
   "100213012487150932762018589919126300976957769404630235265938847680089161893095": {
    "title": "Will \"Fjord\" be nominated for Best Picture at the 99th Academy Awards?",
    "outcome": "No",
@@ -1350,6 +1343,19 @@
    "mark": 0.8025,
    "value": 0.4087,
    "upnl": -0.0156
+  },
+  "4430082062504798873042519247318379841883449262295536908673657711073378030107": {
+   "title": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
+   "outcome": "No",
+   "slug": "will-russia-and-ukraine-hold-any-diplomatic-meeting-by-december-15-2026-20261111",
+   "condition_id": "0xc7cef53a9e55b0dde56aa68e6004c6563992aed3a0cbe959635617c514619938",
+   "shares": 0.7349310095040293,
+   "cost": 0.3802279557066559,
+   "avg_price": 0.5173655088567484,
+   "opened": "2026-12-08 10:11 UTC",
+   "mark": 0.555,
+   "value": 0.4079,
+   "upnl": 0.0277
   },
   "1092020749709385196087615362788103814737109556459912767565444034652739561997": {
    "title": "Will Bad Bunny be the #1 searched person on Google this year?",
@@ -1377,18 +1383,18 @@
    "value": 0.4044,
    "upnl": -0.0343
   },
-  "4430082062504798873042519247318379841883449262295536908673657711073378030107": {
-   "title": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
-   "outcome": "No",
-   "slug": "will-russia-and-ukraine-hold-any-diplomatic-meeting-by-december-15-2026-20261111",
-   "condition_id": "0xc7cef53a9e55b0dde56aa68e6004c6563992aed3a0cbe959635617c514619938",
-   "shares": 0.7349310095040293,
-   "cost": 0.3802279557066559,
-   "avg_price": 0.5173655088567484,
-   "opened": "2026-12-08 10:11 UTC",
-   "mark": 0.545,
-   "value": 0.4005,
-   "upnl": 0.0203
+  "1339036763370201678305884161984088798045047770326350661420051453491290308864": {
+   "title": "Will NVIDIA be the 3rd largest company by market cap end of 2027?",
+   "outcome": "Yes",
+   "slug": "will-nvidia-be-the-third-largest-company-in-the-world-by-market-cap-on-december-31-2027",
+   "condition_id": "0x02f5de31fca509f20c538426868ee2314e008000000000000000000000000100",
+   "shares": 3.0575755330724625,
+   "cost": 0.030575755330724628,
+   "avg_price": 0.01,
+   "opened": "2026-12-08 12:53 UTC",
+   "mark": 0.1315,
+   "value": 0.4021,
+   "upnl": 0.3715
   },
   "817481359668509771731800726435213362627888850565058148445799748913600659456": {
    "title": "Ethereum quantum-resistant signature upgrade activated by December 31, 2028?",
@@ -1425,9 +1431,9 @@
    "cost": 0.3232455565704787,
    "avg_price": 0.575945510454679,
    "opened": "2026-12-08 09:39 UTC",
-   "mark": 0.69,
-   "value": 0.3873,
-   "upnl": 0.0641
+   "mark": 0.7005,
+   "value": 0.3932,
+   "upnl": 0.07
   },
   "42549299328838725409640362743278424032840455367959219178474060318966591384899": {
    "title": "Will the average Ornn B300 rental price in February 2027 be above $9.00?",
@@ -1451,9 +1457,22 @@
    "cost": 0.3711565278147193,
    "avg_price": 0.579,
    "opened": "2026-12-08 07:55 UTC",
-   "mark": 0.597,
-   "value": 0.3827,
-   "upnl": 0.0115
+   "mark": 0.5975,
+   "value": 0.383,
+   "upnl": 0.0118
+  },
+  "5462830169476195665734777815344754329003895886185214911569179198667620224913": {
+   "title": "Will China’s CPI increase by ≤0.4% over the 12 month period ending in November 2026?",
+   "outcome": "No",
+   "slug": "will-chinas-cpi-increase-by-0pt4-over-the-12-month-period-ending-in-november-2026",
+   "condition_id": "0x5a08dbcad3a3bdea6a6c40d244bd521367c9b6b2641ddfe8de60deed6a3cecaa",
+   "shares": 0.5366009675601044,
+   "cost": 0.38714553050607015,
+   "avg_price": 0.7214775110570522,
+   "opened": "2026-12-08 08:49 UTC",
+   "mark": 0.71,
+   "value": 0.381,
+   "upnl": -0.0061
   },
   "26469496211408362856903612383565393426007760442702603951756075624735702340888": {
    "title": "Will Bad Bunny rank in Google’s Top 5 Most Searched People of 2026?",
@@ -1464,9 +1483,9 @@
    "cost": 0.4101993638115329,
    "avg_price": 0.5045288733136255,
    "opened": "2026-12-08 01:50 UTC",
-   "mark": 0.46,
-   "value": 0.374,
-   "upnl": -0.0362
+   "mark": 0.455,
+   "value": 0.3699,
+   "upnl": -0.0403
   },
   "36291695148102958938970893749767965649079086685075188917501095722943221114642": {
    "title": "Will the average Ornn H100 rental price in June 2027 be above $2.00?",
@@ -1494,18 +1513,18 @@
    "value": 0.3541,
    "upnl": 0.012
   },
-  "5462830169476195665734777815344754329003895886185214911569179198667620224913": {
-   "title": "Will China’s CPI increase by ≤0.4% over the 12 month period ending in November 2026?",
+  "110234370526287683894729327696614873707144855943099848995226737849576275505124": {
+   "title": "Government shutdown by December 12?",
    "outcome": "No",
-   "slug": "will-chinas-cpi-increase-by-0pt4-over-the-12-month-period-ending-in-november-2026",
-   "condition_id": "0x5a08dbcad3a3bdea6a6c40d244bd521367c9b6b2641ddfe8de60deed6a3cecaa",
-   "shares": 0.5366009675601044,
-   "cost": 0.38714553050607015,
-   "avg_price": 0.7214775110570522,
-   "opened": "2026-12-08 08:49 UTC",
-   "mark": 0.655,
-   "value": 0.3515,
-   "upnl": -0.0356
+   "slug": "government-shutdown-by-december-12",
+   "condition_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
+   "shares": 0.47002941366996337,
+   "cost": 0.3243202954322747,
+   "avg_price": 0.69,
+   "opened": "2026-12-08 05:24 UTC",
+   "mark": 0.735,
+   "value": 0.3455,
+   "upnl": 0.0212
   },
   "26138270262309695784599785463601396213848416058626732347223658229633670897278": {
    "title": "Will a dozen eggs cost between $2.20 and $2.30 in November?",
@@ -1519,19 +1538,6 @@
    "mark": 0.906,
    "value": 0.3431,
    "upnl": -0.0084
-  },
-  "110234370526287683894729327696614873707144855943099848995226737849576275505124": {
-   "title": "Government shutdown by December 12?",
-   "outcome": "No",
-   "slug": "government-shutdown-by-december-12",
-   "condition_id": "0x914f77b6298fd736d6f477303de84c27fd5fef104fb3e81c1fbbce0cdd001b4e",
-   "shares": 0.47002941366996337,
-   "cost": 0.3243202954322747,
-   "avg_price": 0.69,
-   "opened": "2026-12-08 05:24 UTC",
-   "mark": 0.725,
-   "value": 0.3408,
-   "upnl": 0.0165
   },
   "110321574685575500724292755064114526578898891432031116912714122516717651335741": {
    "title": "Will the Reserve Bank of India increase the policy repo rate by 25 bps at the February meeting?",
@@ -1555,9 +1561,22 @@
    "cost": 0.3354835794168961,
    "avg_price": 0.984,
    "opened": "2026-12-08 04:52 UTC",
-   "mark": 0.9775,
-   "value": 0.3333,
-   "upnl": -0.0022
+   "mark": 0.978,
+   "value": 0.3334,
+   "upnl": -0.0021
+  },
+  "109404666598367385821059940228916547819859483870168074377048880637979051636389": {
+   "title": "Will the Republican Party candidate win the 2026 LA-06 House runoff by 8%-12%?",
+   "outcome": "No",
+   "slug": "will-the-republican-party-candidate-win-the-2026-la-06-house-runoff-by-8-12",
+   "condition_id": "0x58d4eac8d5b89146f53d5825b2fab444d6991a4d9baebe382cf8db408b35a7ec",
+   "shares": 0.42965783071340835,
+   "cost": 0.3480228428778608,
+   "avg_price": 0.81,
+   "opened": "2026-12-08 19:35 UTC",
+   "mark": 0.775,
+   "value": 0.333,
+   "upnl": -0.015
   },
   "61112461522722523065415042821577406142554173161592369281533580780771589559592": {
    "title": "Will One Nation win the third-most seats in the next Victorian state election?",
@@ -1568,9 +1587,9 @@
    "cost": 0.3159324107944044,
    "avg_price": 0.689,
    "opened": "2026-12-08 06:44 UTC",
-   "mark": 0.726,
-   "value": 0.3329,
-   "upnl": 0.017
+   "mark": 0.7255,
+   "value": 0.3327,
+   "upnl": 0.0168
   },
   "59651014827572880441762344832852090862760606679501075115470428132971378973709": {
    "title": "Will Russia enter Druzkhivka by June 30, 2027?",
@@ -1624,19 +1643,6 @@
    "value": 0.3241,
    "upnl": -0.0355
   },
-  "108063188057336444709770537730065322637293901159355185425863574549259655953844": {
-   "title": "Next Israeli government formed by December 11, 2026?",
-   "outcome": "Yes",
-   "slug": "next-israeli-government-formed-by-december-11-2026",
-   "condition_id": "0x7df71e12ed07ff95c7679b9ffe4dc8b02203351d4a41cd840acef33f689fb576",
-   "shares": 0.4622210962005197,
-   "cost": 0.2588438138722911,
-   "avg_price": 0.5600000000000002,
-   "opened": "2026-12-08 16:41 UTC",
-   "mark": 0.695,
-   "value": 0.3212,
-   "upnl": 0.0624
-  },
   "74238227306835639866729493811532382656592114039699744521710837835333585662047": {
    "title": "Will Bad Bunny be the #2 searched person on Google this year?",
    "outcome": "No",
@@ -1650,6 +1656,19 @@
    "value": 0.3208,
    "upnl": -0.0412
   },
+  "108063188057336444709770537730065322637293901159355185425863574549259655953844": {
+   "title": "Next Israeli government formed by December 11, 2026?",
+   "outcome": "Yes",
+   "slug": "next-israeli-government-formed-by-december-11-2026",
+   "condition_id": "0x7df71e12ed07ff95c7679b9ffe4dc8b02203351d4a41cd840acef33f689fb576",
+   "shares": 0.4622210962005197,
+   "cost": 0.2588438138722911,
+   "avg_price": 0.5600000000000002,
+   "opened": "2026-12-08 16:41 UTC",
+   "mark": 0.69,
+   "value": 0.3189,
+   "upnl": 0.0601
+  },
   "19980193062204370547309083633533629846535069961563823131974254703662157560388": {
    "title": "Will the average Ornn B200 rental price in December 2026 be above $8.80?",
    "outcome": "Yes",
@@ -1662,6 +1681,19 @@
    "mark": 0.425,
    "value": 0.3174,
    "upnl": 0.0187
+  },
+  "7089918148835535177786277654467316864461482714587495612529942006449294994593": {
+   "title": "Will the 30-year Treasury yield dip below 5.20% before 2027?",
+   "outcome": "No",
+   "slug": "will-the-30-year-treasury-yield-dip-below-5pt20-before-2027",
+   "condition_id": "0xb30a9b4cd13eb8f6ea55ba8f836cd89d9d112cd422a1cd7b762329ef1cba70df",
+   "shares": 0.4255097080872338,
+   "cost": 0.31913228106542535,
+   "avg_price": 0.75,
+   "opened": "2026-12-08 16:05 UTC",
+   "mark": 0.735,
+   "value": 0.3127,
+   "upnl": -0.0064
   },
   "59661843592502983961372483690404685459956383855590766548305461003405420323595": {
    "title": "Will OpenAI have the best Text-to-Image AI at the end of December 2026?",
@@ -1689,18 +1721,18 @@
    "value": 0.3106,
    "upnl": -0.0135
   },
-  "7089918148835535177786277654467316864461482714587495612529942006449294994593": {
-   "title": "Will the 30-year Treasury yield dip below 5.20% before 2027?",
+  "52921079894950818582746642056427838202737246651943245748088271107297686754984": {
+   "title": "Will Flávio Bolsonaro rank in Google’s Top 5 Most Searched People of 2026?",
    "outcome": "No",
-   "slug": "will-the-30-year-treasury-yield-dip-below-5pt20-before-2027",
-   "condition_id": "0xb30a9b4cd13eb8f6ea55ba8f836cd89d9d112cd422a1cd7b762329ef1cba70df",
-   "shares": 0.4255097080872338,
-   "cost": 0.31913228106542535,
-   "avg_price": 0.75,
-   "opened": "2026-12-08 16:05 UTC",
-   "mark": 0.73,
-   "value": 0.3106,
-   "upnl": -0.0085
+   "slug": "will-flavio-bolsonaro-rank-in-googles-top-5-most-searched-people-of-2026",
+   "condition_id": "0x690e730e0ad0b9760feae78860736aed4ef84e24b217cd442e5d8f6692f83f5c",
+   "shares": 0.6370349422477819,
+   "cost": 0.24148832809276577,
+   "avg_price": 0.37908176157601753,
+   "opened": "2026-12-07 20:54 UTC",
+   "mark": 0.485,
+   "value": 0.309,
+   "upnl": 0.0675
   },
   "2857394002800171535376849212033443354377510549857037213867522289596097213056": {
    "title": "Variational FDV above $2B one day after launch?",
@@ -1724,9 +1756,9 @@
    "cost": 0.2895197620932332,
    "avg_price": 0.8,
    "opened": "2026-12-08 11:59 UTC",
-   "mark": 0.8475,
-   "value": 0.3067,
-   "upnl": 0.0172
+   "mark": 0.848,
+   "value": 0.3069,
+   "upnl": 0.0174
   },
   "12317916072638353019884182568513633183365696698578054809580806867948813363530": {
    "title": "Google Year in Search 2026 released by December 10?",
@@ -1741,32 +1773,6 @@
    "value": 0.3062,
    "upnl": 0.043
   },
-  "52921079894950818582746642056427838202737246651943245748088271107297686754984": {
-   "title": "Will Flávio Bolsonaro rank in Google’s Top 5 Most Searched People of 2026?",
-   "outcome": "No",
-   "slug": "will-flavio-bolsonaro-rank-in-googles-top-5-most-searched-people-of-2026",
-   "condition_id": "0x690e730e0ad0b9760feae78860736aed4ef84e24b217cd442e5d8f6692f83f5c",
-   "shares": 0.6370349422477819,
-   "cost": 0.24148832809276577,
-   "avg_price": 0.37908176157601753,
-   "opened": "2026-12-07 20:54 UTC",
-   "mark": 0.48,
-   "value": 0.3058,
-   "upnl": 0.0643
-  },
-  "546330937307977236745302939652503282028603055116679482843734316922555072512": {
-   "title": "FY2027 NDAA becomes law by December 31, 2026?",
-   "outcome": "Yes",
-   "slug": "fy2027-ndaa-becomes-law-by-december-31-2026",
-   "condition_id": "0x0135365cbacff5fed431bad6653dc4e9a8000000000000000000000000000000",
-   "shares": 0.4930439848383235,
-   "cost": 0.34262716258651127,
-   "avg_price": 0.6949221025358697,
-   "opened": "2026-12-08 03:00 UTC",
-   "mark": 0.62,
-   "value": 0.3057,
-   "upnl": -0.0369
-  },
   "44318073132366679987492615321937161657200768441956129081352611575048445651917": {
    "title": "Harris's Democratic nomination odds hit 8% by December 31?",
    "outcome": "No",
@@ -1776,9 +1782,9 @@
    "cost": 0.42298963377893795,
    "avg_price": 0.8092777747892004,
    "opened": "2026-12-08 13:55 UTC",
-   "mark": 0.58,
-   "value": 0.3032,
-   "upnl": -0.1198
+   "mark": 0.585,
+   "value": 0.3058,
+   "upnl": -0.1172
   },
   "62710052221118107235395786953403505785075897542204461312501801322668332302243": {
    "title": "Will Donald Trump post 120-139 Truth Social posts from December 1 to December 8, 2026?",
@@ -1792,6 +1798,19 @@
    "mark": 0.8099559164250801,
    "value": 0.3008,
    "upnl": -0.0
+  },
+  "546330937307977236745302939652503282028603055116679482843734316922555072512": {
+   "title": "FY2027 NDAA becomes law by December 31, 2026?",
+   "outcome": "Yes",
+   "slug": "fy2027-ndaa-becomes-law-by-december-31-2026",
+   "condition_id": "0x0135365cbacff5fed431bad6653dc4e9a8000000000000000000000000000000",
+   "shares": 0.4930439848383235,
+   "cost": 0.34262716258651127,
+   "avg_price": 0.6949221025358697,
+   "opened": "2026-12-08 03:00 UTC",
+   "mark": 0.605,
+   "value": 0.2983,
+   "upnl": -0.0443
   },
   "23861675459287856184989995379160251586287847238722208175446550416164381164398": {
    "title": "Will Guy Cormier win the 2026 Laurier—Sainte-Marie by-election?",
@@ -1819,19 +1838,6 @@
    "value": 0.2979,
    "upnl": -0.0078
   },
-  "518527734342924242372985430666084954210117165049684385079365734657486225408": {
-   "title": "Howard Lutnick publicly testifies before Congress by December 17?",
-   "outcome": "Yes",
-   "slug": "howard-lutnick-publicly-testifies-before-congress-by-december-17",
-   "condition_id": "0x012579ee9d823218f8fff07558e5c3118d000000000000000000000000000000",
-   "shares": 0.3676256426190408,
-   "cost": 0.2830717448166614,
-   "avg_price": 0.77,
-   "opened": "2026-12-07 20:54 UTC",
-   "mark": 0.81,
-   "value": 0.2978,
-   "upnl": 0.0147
-  },
   "47433149513072677428394080942670472935202544263160248138705557283457263507798": {
    "title": "Will Spider-Man: Brand New Day rank in Google’s Top 5 Most Searched Movies of 2026?",
    "outcome": "Yes",
@@ -1841,9 +1847,9 @@
    "cost": 0.32221401966008334,
    "avg_price": 0.896,
    "opened": "2026-12-08 15:57 UTC",
-   "mark": 0.825,
-   "value": 0.2967,
-   "upnl": -0.0255
+   "mark": 0.827,
+   "value": 0.2974,
+   "upnl": -0.0248
   },
   "89588136836250289625135644055511540296940235180505062717207365984056022677221": {
    "title": "Will the average Ornn H100 rental price in September 2027 be above $3.60?",
@@ -1880,9 +1886,9 @@
    "cost": 0.2821785640350358,
    "avg_price": 0.956,
    "opened": "2026-12-08 10:29 UTC",
-   "mark": 0.984,
-   "value": 0.2904,
-   "upnl": 0.0082
+   "mark": 0.9885,
+   "value": 0.2918,
+   "upnl": 0.0096
   },
   "36610457746288203875544141716681407804807028876055094181268489431621043471792": {
    "title": "Government shutdown by December 31, 2027?",
@@ -1893,9 +1899,9 @@
    "cost": 0.31745600609592983,
    "avg_price": 0.6332794070399468,
    "opened": "2026-12-08 02:24 UTC",
-   "mark": 0.565,
-   "value": 0.2832,
-   "upnl": -0.0343
+   "mark": 0.575,
+   "value": 0.2882,
+   "upnl": -0.0293
   },
   "34858318832747051952743091197411197970956496621388520224239238536734887762295": {
    "title": "Will 175+ ships transit the Bab el-Mandeb Strait week of November 30?",
@@ -1932,9 +1938,9 @@
    "cost": 0.307202526721296,
    "avg_price": 0.9,
    "opened": "2026-12-08 18:21 UTC",
-   "mark": 0.8185,
-   "value": 0.2794,
-   "upnl": -0.0278
+   "mark": 0.821,
+   "value": 0.2802,
+   "upnl": -0.027
   },
   "54395081911976840305441547051218334048641312862246788554513983521391756990156": {
    "title": "Next Gemini Argon released by December 31, 2026?",
@@ -1945,9 +1951,9 @@
    "cost": 0.2965586951940444,
    "avg_price": 0.89,
    "opened": "2026-12-07 22:54 UTC",
-   "mark": 0.835,
-   "value": 0.2782,
-   "upnl": -0.0184
+   "mark": 0.83,
+   "value": 0.2766,
+   "upnl": -0.02
   },
   "902328333044278901675658437219197162754908146990130538320420692248074884901": {
    "title": "Next Israeli government formed by December 12, 2026?",
@@ -1971,9 +1977,9 @@
    "cost": 0.2905424359488294,
    "avg_price": 0.64,
    "opened": "2026-12-08 17:23 UTC",
-   "mark": 0.599,
-   "value": 0.2719,
-   "upnl": -0.0186
+   "mark": 0.596,
+   "value": 0.2706,
+   "upnl": -0.0199
   },
   "35684762136472846418275071345162793615998998165803229459623095853510471399575": {
    "title": "Will CMI declare a Millennium Prize Problem solved by December 31, 2028?",
@@ -2001,19 +2007,6 @@
    "value": 0.2693,
    "upnl": 0.0022
   },
-  "15764762514977439830369109742355894144447754077019561451046436564012758072460": {
-   "title": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
-   "outcome": "Yes",
-   "slug": "will-anthropics-valuation-hit-high-1pt75t-by-december-31-328",
-   "condition_id": "0xc68fea7daba83292fdd7bb704f26d38c4f678cbc2ff69c4175d47c55e74b4321",
-   "shares": 0.5635978402579601,
-   "cost": 0.29852209494430954,
-   "avg_price": 0.5296721768977597,
-   "opened": "2026-12-07 21:10 UTC",
-   "mark": 0.475,
-   "value": 0.2677,
-   "upnl": -0.0308
-  },
   "784977623563330291157679754264480676022339047381795228238724039986517114881": {
    "title": "Will the Bitcoin Volatility Index dip to 45 by December 31?",
    "outcome": "No",
@@ -2040,6 +2033,45 @@
    "value": 0.2658,
    "upnl": -0.0
   },
+  "15764762514977439830369109742355894144447754077019561451046436564012758072460": {
+   "title": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
+   "outcome": "Yes",
+   "slug": "will-anthropics-valuation-hit-high-1pt75t-by-december-31-328",
+   "condition_id": "0xc68fea7daba83292fdd7bb704f26d38c4f678cbc2ff69c4175d47c55e74b4321",
+   "shares": 0.5635978402579601,
+   "cost": 0.29852209494430954,
+   "avg_price": 0.5296721768977597,
+   "opened": "2026-12-07 21:10 UTC",
+   "mark": 0.47,
+   "value": 0.2649,
+   "upnl": -0.0336
+  },
+  "27809879512926315328312537583845468861140685852405714687436973542962009461240": {
+   "title": "Will Export-control chip security become law this year?",
+   "outcome": "Yes",
+   "slug": "will-export-control-chip-security-become-law-this-year",
+   "condition_id": "0xbd264d3ca85be3e899ba8cf8f5599369c673378b0574c83fc5dc96cc1c231f40",
+   "shares": 0.5118875602983579,
+   "cost": 0.2681647200109101,
+   "avg_price": 0.5238742661662027,
+   "opened": "2026-12-07 21:50 UTC",
+   "mark": 0.515,
+   "value": 0.2636,
+   "upnl": -0.0046
+  },
+  "112885325928349908255319840779553128821906741425934782840929675931452131265479": {
+   "title": "Lily James announced as next Bond girl?",
+   "outcome": "No",
+   "slug": "lily-james-announced-as-next-bond-girl",
+   "condition_id": "0xe5262fcc9fe4cfdb19bc3593585208b05bcbfa8f4979202760b19602cc0e38d9",
+   "shares": 0.2978137116438509,
+   "cost": 0.2704148501726166,
+   "avg_price": 0.908,
+   "opened": "2026-12-08 13:37 UTC",
+   "mark": 0.885,
+   "value": 0.2636,
+   "upnl": -0.0068
+  },
   "23361032691922067836535326175970559550225258388859021406796531703209923381757": {
    "title": "Will US GDP growth in Q4 2026 be less than 1.5%?",
    "outcome": "No",
@@ -2053,6 +2085,19 @@
    "value": 0.2633,
    "upnl": -0.0239
   },
+  "20568186306479883089463993787132495945207970217749527709015794671091797439371": {
+   "title": "Will Alice Huang be federally charged by December 31, 2026?",
+   "outcome": "No",
+   "slug": "alice-huang-federally-charged-by-december-31-2026",
+   "condition_id": "0xa04c16368ee3288419caf5e8609da3933a5a617f2ef7d8fcf5354f11f8267e25",
+   "shares": 0.3087307401054911,
+   "cost": 0.2747703586938871,
+   "avg_price": 0.89,
+   "opened": "2026-12-08 16:49 UTC",
+   "mark": 0.85,
+   "value": 0.2624,
+   "upnl": -0.0124
+  },
   "98240427214814292367800145888353395431035829598925577273533613992758873433102": {
    "title": "Will the US approve NVIDIA Blackwell sales to China by December 31, 2027?",
    "outcome": "No",
@@ -2065,45 +2110,6 @@
    "mark": 0.835,
    "value": 0.2619,
    "upnl": -0.0236
-  },
-  "27809879512926315328312537583845468861140685852405714687436973542962009461240": {
-   "title": "Will Export-control chip security become law this year?",
-   "outcome": "Yes",
-   "slug": "will-export-control-chip-security-become-law-this-year",
-   "condition_id": "0xbd264d3ca85be3e899ba8cf8f5599369c673378b0574c83fc5dc96cc1c231f40",
-   "shares": 0.5118875602983579,
-   "cost": 0.2681647200109101,
-   "avg_price": 0.5238742661662027,
-   "opened": "2026-12-07 21:50 UTC",
-   "mark": 0.51,
-   "value": 0.2611,
-   "upnl": -0.0071
-  },
-  "20568186306479883089463993787132495945207970217749527709015794671091797439371": {
-   "title": "Will Alice Huang be federally charged by December 31, 2026?",
-   "outcome": "No",
-   "slug": "alice-huang-federally-charged-by-december-31-2026",
-   "condition_id": "0xa04c16368ee3288419caf5e8609da3933a5a617f2ef7d8fcf5354f11f8267e25",
-   "shares": 0.3087307401054911,
-   "cost": 0.2747703586938871,
-   "avg_price": 0.89,
-   "opened": "2026-12-08 16:49 UTC",
-   "mark": 0.845,
-   "value": 0.2609,
-   "upnl": -0.0139
-  },
-  "112885325928349908255319840779553128821906741425934782840929675931452131265479": {
-   "title": "Lily James announced as next Bond girl?",
-   "outcome": "No",
-   "slug": "lily-james-announced-as-next-bond-girl",
-   "condition_id": "0xe5262fcc9fe4cfdb19bc3593585208b05bcbfa8f4979202760b19602cc0e38d9",
-   "shares": 0.2978137116438509,
-   "cost": 0.2704148501726166,
-   "avg_price": 0.908,
-   "opened": "2026-12-08 13:37 UTC",
-   "mark": 0.875,
-   "value": 0.2606,
-   "upnl": -0.0098
   },
   "554700027010654668745359787392069887662622798420246749687862905867761352704": {
    "title": "Israel military action against Lebanon on December 8?",
@@ -2133,17 +2139,17 @@
   }
  },
  "stats": {
-  "buys": 1122,
+  "buys": 1136,
   "sells": 0,
   "resolved": 0,
-  "bought_usd": 103.574,
+  "bought_usd": 104.43,
   "sold_usd": 0.0,
   "realized_pnl": 0.0,
-  "slippage_sum_c": 6978.5,
-  "delay_sum_min": 3122.1,
-  "below_real_min": 1113,
-  "avg_slippage_c": 6.22,
-  "avg_delay_min": 2.78
+  "slippage_sum_c": 7155.8,
+  "delay_sum_min": 3136.2,
+  "below_real_min": 1127,
+  "avg_slippage_c": 6.299,
+  "avg_delay_min": 2.76
  },
  "daily": {
   "2026-12-06": {
@@ -2159,237 +2165,13 @@
    "realized_pnl": 0.0
   },
   "2026-12-08": {
-   "buys": 995,
+   "buys": 1009,
    "sells": 0,
-   "bought_usd": 81.7681,
+   "bought_usd": 82.6241,
    "realized_pnl": 0.0
   }
  },
  "trades": [
-  {
-   "time": "2026-12-08 14:07 UTC",
-   "his_time": "2026-12-08 14:05 UTC",
-   "delay_min": 2.1,
-   "side": "BUY",
-   "title": "Will Aston Villa finish in the top 6 of the 2026-27 English Premier League season?",
-   "outcome": "No",
-   "his_price": 0.73,
-   "our_price": 0.74,
-   "slippage_c": 1.0,
-   "his_usd": 71.93,
-   "pct_of_his_book": 0.0175,
-   "our_usd": 0.1736,
-   "shares": 0.2347,
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-08 14:07 UTC",
-   "his_time": "2026-12-08 14:05 UTC",
-   "delay_min": 2.0,
-   "side": "BUY",
-   "title": "Will Brazil’s Annual Inflation in 2026 be between 4.50% and 4.99%?",
-   "outcome": "No",
-   "his_price": 0.806,
-   "our_price": 0.83,
-   "slippage_c": 2.4,
-   "his_usd": 40.3,
-   "pct_of_his_book": 0.0098,
-   "our_usd": 0.0973,
-   "shares": 0.1172,
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-08 14:07 UTC",
-   "his_time": "2026-12-08 14:05 UTC",
-   "delay_min": 1.6,
-   "side": "BUY",
-   "title": "Will Anthropic have the best Math AI model at the end of December 2026?",
-   "outcome": "No",
-   "his_price": 0.78,
-   "our_price": 0.82,
-   "slippage_c": 4.0,
-   "his_usd": 19.46,
-   "pct_of_his_book": 0.0047,
-   "our_usd": 0.047,
-   "shares": 0.0573,
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-08 14:07 UTC",
-   "his_time": "2026-12-08 14:06 UTC",
-   "delay_min": 0.6,
-   "side": "BUY",
-   "title": "Will Take-Two report between 30 million and 33 million GTA VI units sold before 2027?",
-   "outcome": "No",
-   "his_price": 0.336,
-   "our_price": 0.372,
-   "slippage_c": 3.6,
-   "his_usd": 26.88,
-   "pct_of_his_book": 0.0065,
-   "our_usd": 0.0649,
-   "shares": 0.1744,
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-08 14:11 UTC",
-   "his_time": "2026-12-08 14:10 UTC",
-   "delay_min": 1.3,
-   "side": "BUY",
-   "title": "Will Cherelle Parker win the 2027 Philadelphia mayoral election?",
-   "outcome": "Yes",
-   "his_price": 0.38,
-   "our_price": 0.65,
-   "slippage_c": 27.0,
-   "his_usd": 19.12,
-   "pct_of_his_book": 0.0046,
-   "our_usd": 0.0461,
-   "shares": 0.0709,
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-08 14:11 UTC",
-   "his_time": "2026-12-08 14:10 UTC",
-   "delay_min": 1.3,
-   "side": "BUY",
-   "title": "Will Alicia García be the next Spanish Minister of Labour?",
-   "outcome": "No",
-   "his_price": 0.76,
-   "our_price": 0.86,
-   "slippage_c": 10.0,
-   "his_usd": 16.71,
-   "pct_of_his_book": 0.0041,
-   "our_usd": 0.0403,
-   "shares": 0.0468,
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-08 14:13 UTC",
-   "his_time": "2026-12-08 14:12 UTC",
-   "delay_min": 1.3,
-   "side": "BUY",
-   "title": "Will the Republicans win the Kentucky governor race in 2027?",
-   "outcome": "No",
-   "his_price": 0.4700000105,
-   "our_price": 0.5,
-   "slippage_c": 3.0,
-   "his_usd": 6.73,
-   "pct_of_his_book": 0.0016,
-   "our_usd": 0.0163,
-   "shares": 0.0325,
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-08 14:13 UTC",
-   "his_time": "2026-12-08 14:12 UTC",
-   "delay_min": 1.0,
-   "side": "BUY",
-   "title": "US-Russia Nuclear Deal by June 30, 2027?",
-   "outcome": "No",
-   "his_price": 0.83,
-   "our_price": 0.86,
-   "slippage_c": 3.0,
-   "his_usd": 24.07,
-   "pct_of_his_book": 0.0059,
-   "our_usd": 0.0582,
-   "shares": 0.0676,
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-08 14:13 UTC",
-   "his_time": "2026-12-08 14:13 UTC",
-   "delay_min": 0.3,
-   "side": "BUY",
-   "title": "Will a ≤5% Uranium Enrichment Cap (1+ Year) be in a US-Iran deal before 2028?",
-   "outcome": "No",
-   "his_price": 0.68,
-   "our_price": 0.82,
-   "slippage_c": 14.0,
-   "his_usd": 9.52,
-   "pct_of_his_book": 0.0023,
-   "our_usd": 0.023,
-   "shares": 0.0281,
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-08 14:15 UTC",
-   "his_time": "2026-12-08 14:14 UTC",
-   "delay_min": 1.3,
-   "side": "BUY",
-   "title": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Centre-Val de Loire?",
-   "outcome": "No",
-   "his_price": 0.907,
-   "our_price": 0.928,
-   "slippage_c": 2.1,
-   "his_usd": 4.54,
-   "pct_of_his_book": 0.0011,
-   "our_usd": 0.0109,
-   "shares": 0.0118,
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-08 14:15 UTC",
-   "his_time": "2026-12-08 14:14 UTC",
-   "delay_min": 1.3,
-   "side": "BUY",
-   "title": "Will the Russian nuclear warhead stockpile estimate be at least 4,400 in 2027?",
-   "outcome": "No",
-   "his_price": 0.25,
-   "our_price": 0.35,
-   "slippage_c": 10.0,
-   "his_usd": 6.75,
-   "pct_of_his_book": 0.0016,
-   "our_usd": 0.0163,
-   "shares": 0.0465,
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-08 14:15 UTC",
-   "his_time": "2026-12-08 14:14 UTC",
-   "delay_min": 1.3,
-   "side": "BUY",
-   "title": "Will Lionel Messi rank in Google’s Top 5 Most Searched People of 2026?",
-   "outcome": "No",
-   "his_price": 0.804,
-   "our_price": 0.878,
-   "slippage_c": 7.4,
-   "his_usd": 8.04,
-   "pct_of_his_book": 0.002,
-   "our_usd": 0.0194,
-   "shares": 0.0221,
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-08 14:15 UTC",
-   "his_time": "2026-12-08 14:14 UTC",
-   "delay_min": 1.3,
-   "side": "BUY",
-   "title": "Ethereum quantum-resistant signature upgrade activated by December 31, 2028?",
-   "outcome": "No",
-   "his_price": 0.21,
-   "our_price": 0.24,
-   "slippage_c": 3.0,
-   "his_usd": 36.43,
-   "pct_of_his_book": 0.0089,
-   "our_usd": 0.0879,
-   "shares": 0.3662,
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-08 14:15 UTC",
-   "his_time": "2026-12-08 14:14 UTC",
-   "delay_min": 0.8,
-   "side": "BUY",
-   "title": "Israel x Iran ceasefire continues through June 30, 2027?",
-   "outcome": "Yes",
-   "his_price": 0.3500000039,
-   "our_price": 0.36,
-   "slippage_c": 1.0,
-   "his_usd": 13.48,
-   "pct_of_his_book": 0.0033,
-   "our_usd": 0.0325,
-   "shares": 0.0903,
-   "below_real_min": true
-  },
   {
    "time": "2026-12-08 14:15 UTC",
    "his_time": "2026-12-08 14:14 UTC",
@@ -6965,561 +6747,233 @@
    "our_usd": 0.1053,
    "shares": 0.3397,
    "below_real_min": true
+  },
+  {
+   "time": "2026-12-08 19:33 UTC",
+   "his_time": "2026-12-08 19:31 UTC",
+   "delay_min": 1.9,
+   "side": "BUY",
+   "title": "Will Xiaomi be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
+   "outcome": "Yes",
+   "his_price": 0.09,
+   "our_price": 0.56,
+   "slippage_c": 47.0,
+   "his_usd": 18.87,
+   "pct_of_his_book": 0.0046,
+   "our_usd": 0.0456,
+   "shares": 0.0815,
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-08 19:33 UTC",
+   "his_time": "2026-12-08 19:32 UTC",
+   "delay_min": 1.7,
+   "side": "BUY",
+   "title": "Will Euphoria be the #1 searched TV show on Google this year?",
+   "outcome": "No",
+   "his_price": 0.748000002,
+   "our_price": 0.836,
+   "slippage_c": 8.8,
+   "his_usd": 14.84,
+   "pct_of_his_book": 0.0036,
+   "our_usd": 0.0359,
+   "shares": 0.0429,
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-08 19:33 UTC",
+   "his_time": "2026-12-08 19:32 UTC",
+   "delay_min": 1.0,
+   "side": "BUY",
+   "title": "Will Tencent be the best AI lab on February 15, 2027?",
+   "outcome": "Yes",
+   "his_price": 0.11,
+   "our_price": 0.63,
+   "slippage_c": 52.0,
+   "his_usd": 26.36,
+   "pct_of_his_book": 0.0064,
+   "our_usd": 0.0638,
+   "shares": 0.1012,
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-08 19:33 UTC",
+   "his_time": "2026-12-08 19:33 UTC",
+   "delay_min": 0.8,
+   "side": "BUY",
+   "title": "Will Film/TV production expensing become law this year?",
+   "outcome": "No",
+   "his_price": 0.92,
+   "our_price": 0.935,
+   "slippage_c": 1.5,
+   "his_usd": 6.32,
+   "pct_of_his_book": 0.0015,
+   "our_usd": 0.0153,
+   "shares": 0.0164,
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-08 19:35 UTC",
+   "his_time": "2026-12-08 19:34 UTC",
+   "delay_min": 1.4,
+   "side": "BUY",
+   "title": "Will Amazon have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_price": 0.09,
+   "our_price": 0.27,
+   "slippage_c": 18.0,
+   "his_usd": 9.0,
+   "pct_of_his_book": 0.0022,
+   "our_usd": 0.0218,
+   "shares": 0.0806,
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-08 19:35 UTC",
+   "his_time": "2026-12-08 19:34 UTC",
+   "delay_min": 1.2,
+   "side": "BUY",
+   "title": "Will the Republican Party candidate win the 2026 LA-06 House runoff by 8%-12%?",
+   "outcome": "No",
+   "his_price": 0.77,
+   "our_price": 0.81,
+   "slippage_c": 4.0,
+   "his_usd": 143.99,
+   "pct_of_his_book": 0.035,
+   "our_usd": 0.348,
+   "shares": 0.4297,
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-08 19:35 UTC",
+   "his_time": "2026-12-08 19:35 UTC",
+   "delay_min": 0.5,
+   "side": "BUY",
+   "title": "Will the Central Bank of Chile increase the monetary policy rate by 25 bps at the March meeting?",
+   "outcome": "No",
+   "his_price": 0.8,
+   "our_price": 0.85,
+   "slippage_c": 5.0,
+   "his_usd": 7.67,
+   "pct_of_his_book": 0.0019,
+   "our_usd": 0.0185,
+   "shares": 0.0218,
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-08 19:35 UTC",
+   "his_time": "2026-12-08 19:35 UTC",
+   "delay_min": 0.4,
+   "side": "BUY",
+   "title": "Will Baidu be the #2 AI lab at the end of February 2027?",
+   "outcome": "Yes",
+   "his_price": 0.14,
+   "our_price": 0.1,
+   "slippage_c": -4.0,
+   "his_usd": 33.55,
+   "pct_of_his_book": 0.0081,
+   "our_usd": 0.0811,
+   "shares": 0.8109,
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-08 19:39 UTC",
+   "his_time": "2026-12-08 19:38 UTC",
+   "delay_min": 1.7,
+   "side": "BUY",
+   "title": "Will Meituan be the #3 AI Lab at the end of February 2027 (Style Control On)?",
+   "outcome": "Yes",
+   "his_price": 0.13,
+   "our_price": 0.5,
+   "slippage_c": 37.0,
+   "his_usd": 30.16,
+   "pct_of_his_book": 0.0073,
+   "our_usd": 0.0729,
+   "shares": 0.1458,
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-08 19:41 UTC",
+   "his_time": "2026-12-08 19:39 UTC",
+   "delay_min": 1.9,
+   "side": "BUY",
+   "title": "Will MiniMax have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_price": 0.11,
+   "our_price": 0.1,
+   "slippage_c": -1.0,
+   "his_usd": 5.95,
+   "pct_of_his_book": 0.0014,
+   "our_usd": 0.0144,
+   "shares": 0.1436,
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "his_time": "2026-12-08 19:43 UTC",
+   "delay_min": 0.5,
+   "side": "BUY",
+   "title": "Lindsay Clancy convicted of murder by December 31, 2027?",
+   "outcome": "No",
+   "his_price": 0.8,
+   "our_price": 0.82,
+   "slippage_c": 2.0,
+   "his_usd": 16.0,
+   "pct_of_his_book": 0.0038,
+   "our_usd": 0.0383,
+   "shares": 0.0467,
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "his_time": "2026-12-08 19:43 UTC",
+   "delay_min": 0.4,
+   "side": "BUY",
+   "title": "Will Israel come in 2nd place at Eurovision 2027?",
+   "outcome": "No",
+   "his_price": 0.8,
+   "our_price": 0.85,
+   "slippage_c": 5.0,
+   "his_usd": 12.53,
+   "pct_of_his_book": 0.003,
+   "our_usd": 0.03,
+   "shares": 0.0353,
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "his_time": "2026-12-08 19:43 UTC",
+   "delay_min": 0.4,
+   "side": "BUY",
+   "title": "Will Mistral be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
+   "outcome": "Yes",
+   "his_price": 0.11,
+   "our_price": 0.1,
+   "slippage_c": -1.0,
+   "his_usd": 22.0,
+   "pct_of_his_book": 0.0053,
+   "our_usd": 0.0527,
+   "shares": 0.5266,
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "his_time": "2026-12-08 19:43 UTC",
+   "delay_min": 0.3,
+   "side": "BUY",
+   "title": "Will Javier Milei win the most votes in the first round of the 2027 Argentina presidential election?",
+   "outcome": "No",
+   "his_price": 0.37,
+   "our_price": 0.4,
+   "slippage_c": 3.0,
+   "his_usd": 7.4,
+   "pct_of_his_book": 0.0018,
+   "our_usd": 0.0177,
+   "shares": 0.0443,
+   "below_real_min": true
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will ByteDance have the best Code Arena | WebDev AI at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.81,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will MiniMax have the best Code Arena | WebDev AI at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.14,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will Mistral have the best Code Arena | WebDev AI at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.54,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will Meta have the best Code Arena | WebDev AI at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.14,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will Mistral have the best Code Arena | WebDev AI at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.06,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will ByteDance have the best Code Arena | WebDev AI at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.09,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will Xiaomi have the best Code Arena | WebDev AI at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.09,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will Thinking Machines have the best Code Arena | WebDev AI at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.06,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will MiniMax have the best Code Arena | WebDev AI at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.06,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will Moonshot have the best Code Arena | WebDev AI at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.09,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will SpaceXAI have the best Code Arena | WebDev AI at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.09,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will DeepSeek have the best Code Arena | WebDev AI at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.06,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will Meta have the best Code Arena | WebDev AI at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.06,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will Poolside have the best Code Arena | WebDev AI at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.06,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will Alibaba have the best Code Arena | WebDev AI at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.09,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will MiniMax have the best Code Arena | WebDev AI at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.4,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will Meta have the best Code Arena | WebDev AI at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.4,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will Tencent have the best Code Arena | WebDev AI at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.06,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will Poolside be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.22,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will Tencent be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.22,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will Thinking Machines be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.22,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will Xiaomi be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.22,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will Meta be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.18,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will DeepSeek be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.22,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:00 UTC",
-   "side": "BUY",
-   "title": "Will Mistral be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.22,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Baidu have the best AI model on LiveBench (Coding) at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.61,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Meta have the best AI model on LiveBench (Coding) at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.61,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Alibaba have the best AI model on LiveBench (Coding) at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.61,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Xiaomi have the best AI model on LiveBench (Coding) at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.61,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will ByteDance have the best AI model on LiveBench (Coding) at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.61,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Amazon have the best AI model on LiveBench (Coding) at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.61,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will SpaceXAI have the best AI model on LiveBench (Coding) at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.61,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will DeepSeek have the best AI model on LiveBench (Coding) at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.61,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Moonshot have the best AI model on LiveBench (Coding) at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.61,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Nvidia have the best AI model on LiveBench (Coding) at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.61,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Z.ai have the best AI model on LiveBench (Coding) at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.61,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Z.ai be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.02,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will ByteDance be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.02,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Moonshot be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.02,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will MiniMax be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.02,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will DeepSeek be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.02,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Tencent be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.02,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Mistral be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.02,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Poolside be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.02,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Xiaomi be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.02,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Meta be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.02,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Alibaba be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.02,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will SpaceXAI be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.02,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Thinking Machines be the second-best Code Arena | WebDev AI lab at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.02,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Amazon be the best AI lab on February 15, 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.4,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Z.ai be the best AI lab on February 15, 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.4,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Baidu be the best AI lab on February 15, 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.4,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will SpaceXAI be the best AI lab on February 15, 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.4,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will ByteDance be the best AI lab on February 15, 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.4,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Meta be the best AI lab on February 15, 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.4,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will DeepSeek be the best AI lab on February 15, 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.4,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Moonshot be the best AI lab on February 15, 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.4,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Xiaomi be the best AI lab on February 15, 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.4,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Alibaba be the best AI lab on February 15, 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.4,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Moonshot be the best AI lab on February 15, 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.18,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Z.ai be the best AI lab on February 15, 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.18,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will DeepSeek be the best AI lab on February 15, 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.18,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will SpaceXAI be the best AI lab on February 15, 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.18,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:01 UTC",
-   "side": "BUY",
-   "title": "Will Xiaomi be the best AI lab on February 15, 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.18,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:02 UTC",
-   "side": "BUY",
-   "title": "Will Nvidia have the #1 AI model at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.54,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:02 UTC",
-   "side": "BUY",
-   "title": "Will MiniMax have the #1 AI model at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.54,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:02 UTC",
-   "side": "BUY",
-   "title": "Will Alibaba have the #1 AI model at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.54,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:02 UTC",
-   "side": "BUY",
-   "title": "Will Meituan have the #1 AI model at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.54,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-08 17:02 UTC",
-   "side": "BUY",
-   "title": "Will Moonshot have the #1 AI model at the end of February 2027?",
-   "outcome": "Yes",
-   "his_usd": 0.54,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
   {
    "time": "2026-12-08 17:02 UTC",
    "side": "BUY",
@@ -9366,6 +8820,558 @@
    "title": "Will Ukraine target Moscow on December 7, 2026?",
    "outcome": "Yes",
    "his_usd": 1.06,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:31 UTC",
+   "side": "BUY",
+   "title": "Will the next governing coalition of Israel consist of Yashar + Together + YB + Democrats?",
+   "outcome": "Yes",
+   "his_usd": 1.56,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:32 UTC",
+   "side": "BUY",
+   "title": "Will GPT Astra 6.3+ debut with an HLE-Diamond score of 60% or higher?",
+   "outcome": "No",
+   "his_usd": 0.4,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:33 UTC",
+   "side": "BUY",
+   "title": "Will Mistral have the best AI Agent at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.06,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:33 UTC",
+   "side": "BUY",
+   "title": "Will Tencent have the best AI Agent at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.06,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:35 UTC",
+   "side": "BUY",
+   "title": "Will the 7-day average ship traffic through the Panama Canal be 29+ on December 31?",
+   "outcome": "Yes",
+   "his_usd": 2.2,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:37 UTC",
+   "side": "BUY",
+   "title": "Will MiniMax have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.2,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:37 UTC",
+   "side": "BUY",
+   "title": "Will Baidu have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.2,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:37 UTC",
+   "side": "BUY",
+   "title": "Will SpaceXAI have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.2,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:37 UTC",
+   "side": "BUY",
+   "title": "Will Meituan have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.36,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:37 UTC",
+   "side": "BUY",
+   "title": "Will Tencent have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.36,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:37 UTC",
+   "side": "BUY",
+   "title": "Will Nvidia have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.36,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:37 UTC",
+   "side": "BUY",
+   "title": "Will Anthropic have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 2.52,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:37 UTC",
+   "side": "BUY",
+   "title": "Will OpenAI have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.05,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:37 UTC",
+   "side": "BUY",
+   "title": "Will Microsoft have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.36,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:37 UTC",
+   "side": "BUY",
+   "title": "Will Moonshot have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.36,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:37 UTC",
+   "side": "BUY",
+   "title": "Will Meta have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.36,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:37 UTC",
+   "side": "BUY",
+   "title": "Will Alibaba have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.36,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:37 UTC",
+   "side": "BUY",
+   "title": "Will Mistral have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.22,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:37 UTC",
+   "side": "BUY",
+   "title": "Will Thinking Machines have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.36,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:37 UTC",
+   "side": "BUY",
+   "title": "Will Xiaomi have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.54,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:37 UTC",
+   "side": "BUY",
+   "title": "Will DeepSeek have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.72,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:38 UTC",
+   "side": "BUY",
+   "title": "Will Mistral have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.02,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:38 UTC",
+   "side": "BUY",
+   "title": "Will DeepSeek have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.08,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:38 UTC",
+   "side": "BUY",
+   "title": "Will Microsoft have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.08,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:38 UTC",
+   "side": "BUY",
+   "title": "Will SpaceXAI have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.02,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:38 UTC",
+   "side": "BUY",
+   "title": "Will Meta have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.04,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:38 UTC",
+   "side": "BUY",
+   "title": "Will Anthropic have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.28,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:38 UTC",
+   "side": "BUY",
+   "title": "Will Alibaba have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.08,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:38 UTC",
+   "side": "BUY",
+   "title": "Will Baidu have the #1 AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.03,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:39 UTC",
+   "side": "BUY",
+   "title": "Will OpenRouter process between 1025T and 1075T tokens Nov 30 to Dec 27, 2026?",
+   "outcome": "Yes",
+   "his_usd": 2.57,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:39 UTC",
+   "side": "BUY",
+   "title": "Will Thinking Machines have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.4,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:39 UTC",
+   "side": "BUY",
+   "title": "Will ByteDance have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.81,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:39 UTC",
+   "side": "BUY",
+   "title": "Will SpaceXAI have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.4,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:39 UTC",
+   "side": "BUY",
+   "title": "Will Meta have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.81,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:39 UTC",
+   "side": "BUY",
+   "title": "Will Poolside have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.4,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:39 UTC",
+   "side": "BUY",
+   "title": "Will Tencent have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.6,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:39 UTC",
+   "side": "BUY",
+   "title": "Will DeepSeek have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 1.01,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:39 UTC",
+   "side": "BUY",
+   "title": "Will Z.ai have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.18,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:39 UTC",
+   "side": "BUY",
+   "title": "Will Google have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 2.02,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:39 UTC",
+   "side": "BUY",
+   "title": "Will OpenAI have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 2.02,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:39 UTC",
+   "side": "BUY",
+   "title": "Will Xiaomi have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.4,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:40 UTC",
+   "side": "BUY",
+   "title": "Will Édouard Philippe win the most votes in the first round of the 2027 French presidential election from Normandie?",
+   "outcome": "Yes",
+   "his_usd": 0.52,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:41 UTC",
+   "side": "BUY",
+   "title": "Will Eurozone GDP growth in Q4 2026 be between 1.6% and 1.9%?",
+   "outcome": "No",
+   "his_usd": 1.03,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:42 UTC",
+   "side": "BUY",
+   "title": "Israel x Iran ceasefire continues through December 13?",
+   "outcome": "No",
+   "his_usd": 1.47,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:42 UTC",
+   "side": "BUY",
+   "title": "Will Tesla be the 3rd largest company by market cap end of January 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.23,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:42 UTC",
+   "side": "BUY",
+   "title": "Will Apple be the 3rd largest company by market cap end of January 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.25,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:42 UTC",
+   "side": "BUY",
+   "title": "Will NVIDIA be the 3rd largest company by market cap end of January 2027?",
+   "outcome": "Yes",
+   "his_usd": 2.88,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:42 UTC",
+   "side": "BUY",
+   "title": "Will Broadcom be the 3rd largest company by market cap end of January 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.9,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "side": "BUY",
+   "title": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
+   "outcome": "Yes",
+   "his_usd": 3.93,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "side": "BUY",
+   "title": "Will Trump meet with Ali al-Zaidi by December 31, 2026?",
+   "outcome": "Yes",
+   "his_usd": 1.81,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "side": "BUY",
+   "title": "Will Russia capture all of Bilohirya by March 31, 2027?",
+   "outcome": "Yes",
+   "his_usd": 2.75,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "side": "BUY",
+   "title": "Will Donald Trump publicly insult Hillary Clinton by November 30, 2026?",
+   "outcome": "Yes",
+   "his_usd": 0.56,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "side": "BUY",
+   "title": "Next Gemini Neon (4.1+) released by January 31, 2027?",
+   "outcome": "Yes",
+   "his_usd": 1.8,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "side": "BUY",
+   "title": "Will SpaceXAI have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.36,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "side": "BUY",
+   "title": "Will Meta have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.72,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "side": "BUY",
+   "title": "Will Z.ai have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.16,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "side": "BUY",
+   "title": "Will DeepSeek have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.9,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "side": "BUY",
+   "title": "Will ByteDance have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.72,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "side": "BUY",
+   "title": "Will Xiaomi have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.36,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "side": "BUY",
+   "title": "Will Alibaba have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.36,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "side": "BUY",
+   "title": "Will Moonshot have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.34,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "side": "BUY",
+   "title": "Will Google have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 1.8,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "side": "BUY",
+   "title": "Will Poolside have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.36,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "side": "BUY",
+   "title": "Will Algeria join the Mecca Agreement by December 31, 2027?",
+   "outcome": "Yes",
+   "his_usd": 3.1,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "side": "BUY",
+   "title": "Will OpenAI have the best Code Arena | WebDev AI at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 1.3,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "side": "BUY",
+   "title": "Will SpaceX's nameplate compute be above 2.45 GW at the end of 2026?",
+   "outcome": "Yes",
+   "his_usd": 4.02,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "side": "BUY",
+   "title": "Will Serbia be in the top 5 at Eurovision 2027?",
+   "outcome": "Yes",
+   "his_usd": 3.2,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "side": "BUY",
+   "title": "Will Euphoria be the #1 searched TV show on Google this year?",
+   "outcome": "Yes",
+   "his_usd": 2.69,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-08 19:43 UTC",
+   "side": "BUY",
+   "title": "Will Wang Yi be a member of China’s 21st Politburo Standing Committee?",
+   "outcome": "Yes",
+   "his_usd": 1.0,
    "reason": "copy would be under $0.01 (his trade too small)"
   }
  ],
