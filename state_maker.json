@@ -1,9 +1,9 @@
 {
  "started": 1796843178,
- "updated": "2026-12-09 20:16 UTC",
- "equity": 1001.1,
- "return_pct": 0.11,
- "cash": 984.01,
+ "updated": "2026-12-09 20:28 UTC",
+ "equity": 998.34,
+ "return_pct": -0.17,
+ "cash": 980.28,
  "config": {
   "mode": "maker",
   "ai_model": null,
@@ -54,14 +54,20 @@
    "time": "2026-12-09 20:08 UTC",
    "equity": 1000.12,
    "cash": 988.55
+  },
+  {
+   "ts": 1796847502,
+   "time": "2026-12-09 20:18 UTC",
+   "equity": 1001.24,
+   "cash": 981.48
   }
  ],
  "errors": [],
  "grok_calls": null,
- "open_positions": 17,
- "open_orders": 33,
- "reserved_in_orders": 4.7052,
- "positions_value": 12.38,
+ "open_positions": 23,
+ "open_orders": 46,
+ "reserved_in_orders": 4.8481,
+ "positions_value": 13.21,
  "positions": {
   "13707761272063185033084273997321282553232999497653452620386294915179257041056": {
    "title": "Will there be no head of state of Venezuela end of 2026?",
@@ -76,19 +82,6 @@
    "value": 3.7809,
    "upnl": 0.0019
   },
-  "109630463470387618533291078498267360848768366307887990718778308610383419010536": {
-   "title": "Will Real Madrid CF win on 2026-12-09?",
-   "outcome": "No",
-   "slug": "ucl-ars-rma-2026-12-09-rma",
-   "condition_id": "0x2bc21f983c1d07b29e496bba2ba44a07471b2dacbcc5d839a711db197e51a387",
-   "shares": 4.470991843551513,
-   "cost": 1.028328124016848,
-   "avg_price": 0.23,
-   "opened": "2026-12-09 20:10 UTC",
-   "mark": 0.455,
-   "value": 2.0343,
-   "upnl": 1.006
-  },
   "54892629532396715672060844552184409083592827625930470370999146720346626910259": {
    "title": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
    "outcome": "No",
@@ -101,6 +94,19 @@
    "mark": 0.992,
    "value": 1.864,
    "upnl": -0.0018
+  },
+  "70916907309983952558241461796695870993449464490394563339293711266521843655214": {
+   "title": "Will Arsenal FC win on 2026-12-09?",
+   "outcome": "No",
+   "slug": "ucl-ars-rma-2026-12-09-ars",
+   "condition_id": "0x36cae7ae334e59325697e8f9bc06474c435e28ac3ff4656b07086cfedcd73a0a",
+   "shares": 1.4328789257387058,
+   "cost": 1.0746591943040296,
+   "avg_price": 0.7500000000000001,
+   "opened": "2026-12-09 20:18 UTC",
+   "mark": 0.915,
+   "value": 1.3111,
+   "upnl": 0.2364
   },
   "57215896395961892590587881975134811480859693216952469706292999050590981348372": {
    "title": "Will the Fed decrease interest rates by 50+ bps after the March 2027 meeting?",
@@ -128,6 +134,19 @@
    "value": 1.0592,
    "upnl": 0.1796
   },
+  "109630463470387618533291078498267360848768366307887990718778308610383419010536": {
+   "title": "Will Real Madrid CF win on 2026-12-09?",
+   "outcome": "No",
+   "slug": "ucl-ars-rma-2026-12-09-rma",
+   "condition_id": "0x2bc21f983c1d07b29e496bba2ba44a07471b2dacbcc5d839a711db197e51a387",
+   "shares": 4.470991843551513,
+   "cost": 1.028328124016848,
+   "avg_price": 0.23,
+   "opened": "2026-12-09 20:10 UTC",
+   "mark": 0.215,
+   "value": 0.9613,
+   "upnl": -0.067
+  },
   "57259613093686047901278606487669208446230542739240553961952219198406966385660": {
    "title": "Will Liverpool FC win on 2026-12-09?",
    "outcome": "No",
@@ -137,9 +156,9 @@
    "cost": 0.7833045745713155,
    "avg_price": 0.4,
    "opened": "2026-12-09 20:16 UTC",
-   "mark": 0.395,
-   "value": 0.7735,
-   "upnl": -0.0098
+   "mark": 0.425,
+   "value": 0.8323,
+   "upnl": 0.049
   },
   "11336635539871747467148539685152593565839196415939703623965568848361386577805": {
    "title": "Will the Fed decrease interest rates by 25 bps after the March 2027 meeting?",
@@ -163,9 +182,22 @@
    "cost": 0.43893619081169033,
    "avg_price": 0.43,
    "opened": "2026-12-09 20:10 UTC",
-   "mark": 0.415,
-   "value": 0.4236,
-   "upnl": -0.0153
+   "mark": 0.405,
+   "value": 0.4134,
+   "upnl": -0.0255
+  },
+  "25715601149536779980353312137982957951644067688802517563755439342665389600004": {
+   "title": "Will Arsenal FC win on 2026-12-09?",
+   "outcome": "Yes",
+   "slug": "ucl-ars-rma-2026-12-09-ars",
+   "condition_id": "0x36cae7ae334e59325697e8f9bc06474c435e28ac3ff4656b07086cfedcd73a0a",
+   "shares": 4.658801167632127,
+   "cost": 1.0249362564131879,
+   "avg_price": 0.2199999999,
+   "opened": "2026-12-09 20:20 UTC",
+   "mark": 0.085,
+   "value": 0.396,
+   "upnl": -0.6289
   },
   "38112589392441916177044760730298731748462011113173074549857072032594838568376": {
    "title": "Will between 60 and 62 Knesset members vote “For” the new Israeli government?",
@@ -176,9 +208,9 @@
    "cost": 0.19656614830272337,
    "avg_price": 0.574,
    "opened": "2026-12-09 20:06 UTC",
-   "mark": 0.5,
-   "value": 0.1712,
-   "upnl": -0.0254
+   "mark": 0.4985,
+   "value": 0.1707,
+   "upnl": -0.0259
   },
   "1180903441547063864657881908193757077125185972110402534765919020329721660160": {
    "title": "Will the Fed increase interest rates by 25 bps after the June 2027 meeting?",
@@ -206,6 +238,19 @@
    "value": 0.152,
    "upnl": -0.0144
   },
+  "567972108632201944643124717359783636343158165179988601856380353481065627649": {
+   "title": "Will an OpenAI AI model reach 1490 Overall Arena Score by March 31, 2027?",
+   "outcome": "No",
+   "slug": "will-an-openai-ai-model-reach-1490-overall-arena-score-by-march-31-2027",
+   "condition_id": "0x014175f8633818131ee3fa1df163317bb0000000000000000000000000000000",
+   "shares": 0.22770906680585404,
+   "cost": 0.13207125874739534,
+   "avg_price": 0.58,
+   "opened": "2026-12-09 20:22 UTC",
+   "mark": 0.58,
+   "value": 0.1321,
+   "upnl": 0.0
+  },
   "477689681663747926000919682584519395592002465948462647493097352387585114112": {
    "title": "Will Perplexity be acquired or acquihired before 2028?",
    "outcome": "Yes",
@@ -228,9 +273,9 @@
    "cost": 0.025387077065975497,
    "avg_price": 0.5050313124941117,
    "opened": "2026-12-09 19:58 UTC",
-   "mark": 0.44,
-   "value": 0.0221,
-   "upnl": -0.0033
+   "mark": 0.465,
+   "value": 0.0234,
+   "upnl": -0.002
   },
   "529807504135448924233966920800483323302313047984854604852537747837210853377": {
    "title": "Israel military action against Lebanon on December 6?",
@@ -283,26 +328,65 @@
    "mark": 0.395,
    "value": 0.0098,
    "upnl": -0.0003
+  },
+  "965315004198592078205055392026943842061526797159398540270804522803646171904": {
+   "title": "Will the next GPT Sol model (6.3+) be released on December 20, 2026?",
+   "outcome": "Yes",
+   "slug": "will-the-next-gpt-sol-model-6pt3-be-released-on-december-20-2026",
+   "condition_id": "0x02225953825dbb10c5f99c1091bd7323e0008000000000000000000000000b00",
+   "shares": 0.37666916652931304,
+   "cost": 0.015066766661172522,
+   "avg_price": 0.04,
+   "opened": "2026-12-09 20:20 UTC",
+   "mark": 0.0225,
+   "value": 0.0085,
+   "upnl": -0.0066
+  },
+  "11251734405614784583107109420082131424799150510285602245409553273569672096526": {
+   "title": "Arsenal FC vs. Real Madrid CF: 1st Half O/U 3.5",
+   "outcome": "Under",
+   "slug": "ucl-ars-rma-2026-12-09-first-half-total-3pt5",
+   "condition_id": "0x39f41cc253b9795151a0a4f52b792a48677068f2c1a864ef3991195a70f82442",
+   "shares": 3.8801400832087527,
+   "cost": 1.2804462264619245,
+   "avg_price": 0.3299999997430598,
+   "opened": "2026-12-09 20:20 UTC",
+   "mark": 0.0005,
+   "value": 0.0019,
+   "upnl": -1.2785
+  },
+  "684282323748526054511835617092947542511479954346502710811419278081139933184": {
+   "title": "Next Gen ATP Finals, Group A: Federico Cina vs Darwin Blanch",
+   "outcome": "Federico Cina",
+   "slug": "atp-cina-blanc-2026-12-09",
+   "condition_id": "0x01834a420a614c28c0aeb1a2da5d4d8a03000000000000000000000000000000",
+   "shares": 0.24731428305373807,
+   "cost": 0.05935542793289714,
+   "avg_price": 0.24,
+   "opened": "2026-12-09 20:18 UTC",
+   "mark": 0.0005,
+   "value": 0.0001,
+   "upnl": -0.0593
   }
  },
  "stats": {
-  "buys": 20,
+  "buys": 29,
   "sells": 0,
   "resolved": 1,
-  "bought_usd": 11.3347,
+  "bought_usd": 14.9212,
   "sold_usd": 0.0,
   "realized_pnl": 0.0082,
-  "slippage_sum_c": -12.7,
-  "delay_sum_min": 76.7,
-  "below_real_min": 16,
-  "avg_slippage_c": -0.635,
-  "avg_delay_min": 3.83
+  "slippage_sum_c": -20.7,
+  "delay_sum_min": 96.5,
+  "below_real_min": 23,
+  "avg_slippage_c": -0.714,
+  "avg_delay_min": 3.33
  },
  "daily": {
   "2026-12-09": {
-   "buys": 20,
+   "buys": 29,
    "sells": 0,
-   "bought_usd": 11.3347,
+   "bought_usd": 14.9212,
    "realized_pnl": 0.0082
   }
  },
@@ -655,6 +739,159 @@
    "our_usd": 0.7833,
    "shares": 1.9583,
    "fill": "taker (ask at or below his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 20:18 UTC",
+   "his_time": "2026-12-09 20:17 UTC",
+   "delay_min": 0.8,
+   "side": "BUY",
+   "title": "Next Gen ATP Finals, Group A: Federico Cina vs Darwin Blanch",
+   "outcome": "Federico Cina",
+   "his_price": 0.2999999987,
+   "our_price": 0.24,
+   "slippage_c": -6.0,
+   "his_usd": 23.77,
+   "pct_of_his_book": 0.0059,
+   "our_usd": 0.0594,
+   "shares": 0.2473,
+   "fill": "taker (ask at or below his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 20:18 UTC",
+   "his_time": "2026-12-09 20:17 UTC",
+   "delay_min": 0.5,
+   "side": "BUY",
+   "title": "Will Arsenal FC win on 2026-12-09?",
+   "outcome": "No",
+   "his_price": 0.75,
+   "our_price": 0.75,
+   "slippage_c": 0.0,
+   "his_usd": 405.0,
+   "pct_of_his_book": 0.101,
+   "our_usd": 1.0111,
+   "shares": 1.3482,
+   "fill": "taker (ask at or below his price)",
+   "below_real_min": false
+  },
+  {
+   "time": "2026-12-09 20:18 UTC",
+   "his_time": "2026-12-09 20:17 UTC",
+   "delay_min": 0.5,
+   "side": "BUY",
+   "title": "Will Arsenal FC win on 2026-12-09?",
+   "outcome": "No",
+   "his_price": 0.75,
+   "our_price": 0.75,
+   "slippage_c": 0.0,
+   "his_usd": 25.44,
+   "pct_of_his_book": 0.0063,
+   "our_usd": 0.0635,
+   "shares": 0.0847,
+   "fill": "taker (ask at or below his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 20:20 UTC",
+   "his_time": "2026-12-09 20:18 UTC",
+   "delay_min": 1.9,
+   "side": "BUY",
+   "title": "Will the next GPT Sol model (6.3+) be released on December 20, 2026?",
+   "outcome": "Yes",
+   "his_price": 0.06,
+   "our_price": 0.04,
+   "slippage_c": -2.0,
+   "his_usd": 6.0,
+   "pct_of_his_book": 0.0015,
+   "our_usd": 0.0151,
+   "shares": 0.3767,
+   "fill": "taker (ask at or below his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 20:20 UTC",
+   "his_time": "2026-12-09 20:14 UTC",
+   "delay_min": 5.7,
+   "side": "BUY",
+   "title": "Will Arsenal FC win on 2026-12-09?",
+   "outcome": "Yes",
+   "his_price": 0.2199999999,
+   "our_price": 0.22,
+   "slippage_c": 0.0,
+   "his_usd": 415.6,
+   "pct_of_his_book": 0.1024,
+   "our_usd": 1.0249,
+   "shares": 4.6588,
+   "fill": "maker (traded at his price)",
+   "below_real_min": false
+  },
+  {
+   "time": "2026-12-09 20:20 UTC",
+   "his_time": "2026-12-09 20:17 UTC",
+   "delay_min": 2.5,
+   "side": "BUY",
+   "title": "Arsenal FC vs. Real Madrid CF: 1st Half O/U 3.5",
+   "outcome": "Under",
+   "his_price": 0.3299999999,
+   "our_price": 0.33,
+   "slippage_c": 0.0,
+   "his_usd": 214.47,
+   "pct_of_his_book": 0.0535,
+   "our_usd": 0.5355,
+   "shares": 1.6226,
+   "fill": "maker (traded at his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 20:20 UTC",
+   "his_time": "2026-12-09 20:17 UTC",
+   "delay_min": 2.5,
+   "side": "BUY",
+   "title": "Arsenal FC vs. Real Madrid CF: 1st Half O/U 3.5",
+   "outcome": "Under",
+   "his_price": 0.3299999998,
+   "our_price": 0.33,
+   "slippage_c": 0.0,
+   "his_usd": 171.77,
+   "pct_of_his_book": 0.0428,
+   "our_usd": 0.4288,
+   "shares": 1.2995,
+   "fill": "maker (traded at his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 20:20 UTC",
+   "his_time": "2026-12-09 20:17 UTC",
+   "delay_min": 2.5,
+   "side": "BUY",
+   "title": "Arsenal FC vs. Real Madrid CF: 1st Half O/U 3.5",
+   "outcome": "Under",
+   "his_price": 0.3299999994,
+   "our_price": 0.33,
+   "slippage_c": 0.0,
+   "his_usd": 126.62,
+   "pct_of_his_book": 0.0316,
+   "our_usd": 0.3161,
+   "shares": 0.958,
+   "fill": "maker (traded at his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 20:22 UTC",
+   "his_time": "2026-12-09 20:19 UTC",
+   "delay_min": 2.9,
+   "side": "BUY",
+   "title": "Will an OpenAI AI model reach 1490 Overall Arena Score by March 31, 2027?",
+   "outcome": "No",
+   "his_price": 0.58,
+   "our_price": 0.58,
+   "slippage_c": 0.0,
+   "his_usd": 52.59,
+   "pct_of_his_book": 0.0132,
+   "our_usd": 0.1321,
+   "shares": 0.2277,
+   "fill": "maker (traded at his price)",
    "below_real_min": true
   }
  ],
@@ -1073,6 +1310,158 @@
    "title": "Will the Fed decrease interest rates by 25 bps after the June 2027 meeting?",
    "outcome": "Yes",
    "his_usd": 2.4,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 20:17 UTC",
+   "side": "BUY",
+   "title": "Will the Fed decrease interest rates by 50+ bps after the June 2027 meeting?",
+   "outcome": "Yes",
+   "his_usd": 0.25,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 20:17 UTC",
+   "side": "BUY",
+   "title": "Will the Fed decrease interest rates by 25 bps after the June 2027 meeting?",
+   "outcome": "Yes",
+   "his_usd": 2.0,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 20:18 UTC",
+   "side": "BUY",
+   "title": "Will the Fed decrease interest rates by 25 bps after the June 2027 meeting?",
+   "outcome": "Yes",
+   "his_usd": 1.8,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 20:18 UTC",
+   "side": "BUY",
+   "title": "Will the Fed increase interest rates by 50+ bps after the June 2027 meeting?",
+   "outcome": "Yes",
+   "his_usd": 0.2,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 20:18 UTC",
+   "side": "BUY",
+   "title": "Will the Fed decrease interest rates by 50+ bps after the June 2027 meeting?",
+   "outcome": "Yes",
+   "his_usd": 0.4,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 20:19 UTC",
+   "side": "BUY",
+   "title": "Will Brazil’s Annual Inflation in 2026 be between 4.50% and 4.99%?",
+   "outcome": "Yes",
+   "his_usd": 3.84,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 20:20 UTC",
+   "side": "BUY",
+   "title": "Will the official USD to ARS exchange rate be between 1700.00 and 1799.99 at the end of December 2026?",
+   "outcome": "Yes",
+   "his_usd": 0.27,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 20:22 UTC",
+   "side": "BUY",
+   "title": "Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?",
+   "outcome": "No",
+   "his_usd": 1.68,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 20:23 UTC",
+   "side": "BUY",
+   "title": "Will the next GPT Sol model (6.3+) be released on December 18, 2026?",
+   "outcome": "Yes",
+   "his_usd": 0.0,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 20:23 UTC",
+   "side": "BUY",
+   "title": "Ilhan Omar denaturalization case filed by December 31, 2026?",
+   "outcome": "Yes",
+   "his_usd": 3.08,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 20:23 UTC",
+   "side": "BUY",
+   "title": "Saturn FDV above $400M one day after launch",
+   "outcome": "Yes",
+   "his_usd": 3.38,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 20:25 UTC",
+   "side": "BUY",
+   "title": "Will Hegseth sign the Pentagon memo to halt Ukraine support by December 15, 2026?",
+   "outcome": "Yes",
+   "his_usd": 3.63,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 20:26 UTC",
+   "side": "BUY",
+   "title": "Will \"You, Me & Tuscany\" be the top global Netflix movie this week?",
+   "outcome": "Yes",
+   "his_usd": 0.02,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 20:26 UTC",
+   "side": "BUY",
+   "title": "Will \"You, Me & Tuscany\" be the top global Netflix movie this week?",
+   "outcome": "Yes",
+   "his_usd": 0.06,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 20:26 UTC",
+   "side": "BUY",
+   "title": "Will \"In a Holidaze\" be the top global Netflix movie this week?",
+   "outcome": "Yes",
+   "his_usd": 0.4,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 20:26 UTC",
+   "side": "BUY",
+   "title": "Will \"In a Holidaze\" be the top global Netflix movie this week?",
+   "outcome": "Yes",
+   "his_usd": 0.58,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 20:26 UTC",
+   "side": "BUY",
+   "title": "Will \"In a Holidaze\" be the top global Netflix movie this week?",
+   "outcome": "Yes",
+   "his_usd": 0.02,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 20:27 UTC",
+   "side": "BUY",
+   "title": "Will the next GPT Sol model (6.3+) be released on December 25, 2026?",
+   "outcome": "Yes",
+   "his_usd": 0.19,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 20:28 UTC",
+   "side": "BUY",
+   "title": "Will Inception Labs be acquired before 2028?",
+   "outcome": "No",
+   "his_usd": 0.43,
    "reason": "copy would be under $0.01 (his trade too small)"
   }
  ],
