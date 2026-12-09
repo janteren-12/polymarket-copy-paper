@@ -1,9 +1,9 @@
 {
  "started": 1796843178,
- "updated": "2026-12-09 23:02 UTC",
- "equity": 1017.77,
- "return_pct": 1.78,
- "cash": 980.88,
+ "updated": "2026-12-09 23:14 UTC",
+ "equity": 1017.89,
+ "return_pct": 1.79,
+ "cash": 977.9,
  "config": {
   "mode": "maker",
   "ai_model": null,
@@ -150,15 +150,34 @@
    "time": "2026-12-09 23:02 UTC",
    "equity": 1017.77,
    "cash": 980.88
+  },
+  {
+   "ts": 1796858062,
+   "time": "2026-12-09 23:14 UTC",
+   "equity": 1017.89,
+   "cash": 977.9
   }
  ],
  "errors": [],
  "grok_calls": null,
- "open_positions": 84,
+ "open_positions": 88,
  "open_orders": 143,
- "reserved_in_orders": 16.9866,
- "positions_value": 19.91,
+ "reserved_in_orders": 17.5745,
+ "positions_value": 22.42,
  "positions": {
+  "13887896800265966487014179943559375403384011039339488276489274832989862323735": {
+   "title": "Will Avigdor Lieberman be the next Prime Minister of Israel?",
+   "outcome": "No",
+   "slug": "will-avigdor-lieberman-be-the-next-prime-minister-of-israel",
+   "condition_id": "0xadffc96f54f350b3655f72fe2853c81bfd705e9703f62469e6a14782ad5d4ec0",
+   "shares": 4.042409477376682,
+   "cost": 4.029039613079688,
+   "avg_price": 0.9966926002,
+   "opened": "2026-12-09 23:04 UTC",
+   "mark": 0.986,
+   "value": 3.9858,
+   "upnl": -0.0432
+  },
   "13707761272063185033084273997321282553232999497653452620386294915179257041056": {
    "title": "Will there be no head of state of Venezuela end of 2026?",
    "outcome": "No",
@@ -211,19 +230,6 @@
    "value": 1.1883,
    "upnl": -0.0006
   },
-  "71951025579104697594526500671908114486005988192541277091187514460298869022470": {
-   "title": "Will a single person become TIME's 2026 Person of the Year?",
-   "outcome": "No",
-   "slug": "will-a-single-person-become-times-2026-person-of-the-year",
-   "condition_id": "0xad36b897b44da3eb7ac80196e25be685f45a91b439ba742bb676b56602f4bab0",
-   "shares": 1.401789254303187,
-   "cost": 0.6532871840533718,
-   "avg_price": 0.4660380881419392,
-   "opened": "2026-12-09 20:46 UTC",
-   "mark": 0.63,
-   "value": 0.8831,
-   "upnl": 0.2298
-  },
   "11336635539871747467148539685152593565839196415939703623965568848361386577805": {
    "title": "Will the Fed decrease interest rates by 25 bps after the March 2027 meeting?",
    "outcome": "No",
@@ -246,22 +252,9 @@
    "cost": 0.5012441058830563,
    "avg_price": 0.3,
    "opened": "2026-12-09 22:08 UTC",
-   "mark": 0.315,
-   "value": 0.5263,
-   "upnl": 0.0251
-  },
-  "50043015907549888723989156500989007872356775186098361739179953090770553467274": {
-   "title": "Will a single person become TIME's 2026 Person of the Year?",
-   "outcome": "Yes",
-   "slug": "will-a-single-person-become-times-2026-person-of-the-year",
-   "condition_id": "0xad36b897b44da3eb7ac80196e25be685f45a91b439ba742bb676b56602f4bab0",
-   "shares": 1.4122496465807017,
-   "cost": 0.5260928270863874,
-   "avg_price": 0.3725211249725912,
-   "opened": "2026-12-09 22:50 UTC",
-   "mark": 0.37,
-   "value": 0.5225,
-   "upnl": -0.0036
+   "mark": 0.305,
+   "value": 0.5096,
+   "upnl": 0.0084
   },
   "454574058852334340052935066107764742693849366728788880957325247845201084417": {
    "title": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
@@ -285,9 +278,9 @@
    "cost": 0.43893619081169033,
    "avg_price": 0.43,
    "opened": "2026-12-09 20:10 UTC",
-   "mark": 0.425,
-   "value": 0.4338,
-   "upnl": -0.0051
+   "mark": 0.37,
+   "value": 0.3777,
+   "upnl": -0.0612
   },
   "33475066008891314664733507812259907942817611038851943177086655732622317995291": {
    "title": "Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)?",
@@ -311,22 +304,9 @@
    "cost": 0.22331088192901002,
    "avg_price": 0.35,
    "opened": "2026-12-09 21:02 UTC",
-   "mark": 0.53,
-   "value": 0.3382,
-   "upnl": 0.1149
-  },
-  "111597729371760155208100172414381200777957149730404680620365117456232056799422": {
-   "title": "Will James Talarico be TIME Person of the Year 2026?",
-   "outcome": "No",
-   "slug": "will-james-talarico-be-time-person-of-the-year-2026",
-   "condition_id": "0xa55aba6f5c78f51112da71f57888efba75e85840a9afafe42ab9f3dedf8fc338",
-   "shares": 0.507720447803854,
-   "cost": 0.23609000822879214,
-   "avg_price": 0.46500000000000014,
-   "opened": "2026-12-09 22:48 UTC",
-   "mark": 0.5875,
-   "value": 0.2983,
-   "upnl": 0.0622
+   "mark": 0.535,
+   "value": 0.3413,
+   "upnl": 0.118
   },
   "8061610049760651183618395993083860537916681556929885049768328097843265113373": {
    "title": "Predict.fun FDV above $800M one day after launch?",
@@ -354,19 +334,6 @@
    "value": 0.2965,
    "upnl": -0.0449
   },
-  "75135575254948366050412768839761836314837150345025623188769366659536897588947": {
-   "title": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
-   "outcome": "Yes",
-   "slug": "will-abdul-el-sayed-be-time-person-of-the-year-2026",
-   "condition_id": "0xf08461cb076abdf86d096a5e4a45af8ca142f5eade2625d9f04528b42ad534b5",
-   "shares": 0.7011229687610668,
-   "cost": 0.03365390250053121,
-   "avg_price": 0.04800000000000001,
-   "opened": "2026-12-09 21:10 UTC",
-   "mark": 0.4135,
-   "value": 0.2899,
-   "upnl": 0.2562
-  },
   "10587050305380309563614519273541207626880842755623480027022923765789513371046": {
    "title": "Will the highest score achieved by an Anthropic Claude model on Humanity’s Last Exam in 2026 be 70% or higher?",
    "outcome": "No",
@@ -393,6 +360,19 @@
    "value": 0.2734,
    "upnl": 0.0086
   },
+  "111597729371760155208100172414381200777957149730404680620365117456232056799422": {
+   "title": "Will James Talarico be TIME Person of the Year 2026?",
+   "outcome": "No",
+   "slug": "will-james-talarico-be-time-person-of-the-year-2026",
+   "condition_id": "0xa55aba6f5c78f51112da71f57888efba75e85840a9afafe42ab9f3dedf8fc338",
+   "shares": 0.507720447803854,
+   "cost": 0.23609000822879214,
+   "avg_price": 0.46500000000000014,
+   "opened": "2026-12-09 22:48 UTC",
+   "mark": 0.5375,
+   "value": 0.2729,
+   "upnl": 0.0368
+  },
   "38112589392441916177044760730298731748462011113173074549857072032594838568376": {
    "title": "Will between 60 and 62 Knesset members vote “For” the new Israeli government?",
    "outcome": "No",
@@ -402,35 +382,9 @@
    "cost": 0.19656614830272337,
    "avg_price": 0.574,
    "opened": "2026-12-09 20:06 UTC",
-   "mark": 0.7435,
-   "value": 0.2546,
-   "upnl": 0.058
-  },
-  "81747774182387070203183259829399609124244566209586608220120322875320725561743": {
-   "title": "Will a dozen eggs cost between $2.30 and $2.40 in November?",
-   "outcome": "No",
-   "slug": "will-a-dozen-eggs-cost-between-2pt30-and-2pt40-in-november-2026",
-   "condition_id": "0x73dccad6af24e634566179a53626c72456e0b6d3ba48eed78d9d9a08f9f938f8",
-   "shares": 0.44033734252080686,
-   "cost": 0.20255517755957117,
-   "avg_price": 0.46,
-   "opened": "2026-12-09 22:36 UTC",
-   "mark": 0.525,
-   "value": 0.2312,
-   "upnl": 0.0286
-  },
-  "4430082062504798873042519247318379841883449262295536908673657711073378030107": {
-   "title": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
-   "outcome": "No",
-   "slug": "will-russia-and-ukraine-hold-any-diplomatic-meeting-by-december-15-2026-20261111",
-   "condition_id": "0xc7cef53a9e55b0dde56aa68e6004c6563992aed3a0cbe959635617c514619938",
-   "shares": 0.4277270795505491,
-   "cost": 0.22996548933728372,
-   "avg_price": 0.5376453826092304,
-   "opened": "2026-12-09 20:34 UTC",
-   "mark": 0.535,
-   "value": 0.2288,
-   "upnl": -0.0012
+   "mark": 0.729,
+   "value": 0.2496,
+   "upnl": 0.053
   },
   "51767413452760873943097081240904931730765433120097228377627853223841670178736": {
    "title": "Gwyneth Paltrow as Pepper Potts?",
@@ -441,22 +395,22 @@
    "cost": 0.23092966539495352,
    "avg_price": 0.6198090407705791,
    "opened": "2026-12-09 22:04 UTC",
-   "mark": 0.6,
-   "value": 0.2235,
-   "upnl": -0.0074
+   "mark": 0.62,
+   "value": 0.231,
+   "upnl": 0.0001
   },
-  "816283236803527336963565545980558946052545052271181120445075646787597893633": {
-   "title": "Will TIME's Person of the Year for 2026 be a woman?",
+  "4430082062504798873042519247318379841883449262295536908673657711073378030107": {
+   "title": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
    "outcome": "No",
-   "slug": "will-times-person-of-the-year-for-2026-be-a-woman",
-   "condition_id": "0x01cdfffc06cbc57b051936498acb4b1f88000000000000000000000000000000",
-   "shares": 0.35838388156458156,
-   "cost": 0.17955032466385537,
-   "avg_price": 0.501,
-   "opened": "2026-12-09 22:56 UTC",
-   "mark": 0.579,
-   "value": 0.2075,
-   "upnl": 0.0279
+   "slug": "will-russia-and-ukraine-hold-any-diplomatic-meeting-by-december-15-2026-20261111",
+   "condition_id": "0xc7cef53a9e55b0dde56aa68e6004c6563992aed3a0cbe959635617c514619938",
+   "shares": 0.4277270795505491,
+   "cost": 0.22996548933728372,
+   "avg_price": 0.5376453826092304,
+   "opened": "2026-12-09 20:34 UTC",
+   "mark": 0.53,
+   "value": 0.2267,
+   "upnl": -0.0033
   },
   "30329922364684464355834849079657514685759809348162294798960572243861858209516": {
    "title": "US x Iran effective ceasefire continues through December 31, 2026?",
@@ -467,9 +421,9 @@
    "cost": 0.19355435198786095,
    "avg_price": 0.52,
    "opened": "2026-12-09 20:46 UTC",
-   "mark": 0.525,
-   "value": 0.1954,
-   "upnl": 0.0018
+   "mark": 0.535,
+   "value": 0.1991,
+   "upnl": 0.0055
   },
   "663541656537289429434270864709756863242403724925774383101568979352363728897": {
    "title": "Israel military action against Syria by March 31, 2027?",
@@ -484,6 +438,32 @@
    "value": 0.1773,
    "upnl": 0.0329
   },
+  "18706932277513238989516512935018594620996688824193967097392411332376636560458": {
+   "title": "Washington State Cougars vs. Weber State Wildcats",
+   "outcome": "Washington State Cougars",
+   "slug": "cbb-washst-webst-2026-12-09",
+   "condition_id": "0x5b763e559068576d4b10bc806c569523a4b535998bb3d1e269c93afdebee7ebb",
+   "shares": 0.23639801983509132,
+   "cost": 0.17493453467796757,
+   "avg_price": 0.74,
+   "opened": "2026-12-09 20:38 UTC",
+   "mark": 0.74,
+   "value": 0.1749,
+   "upnl": -0.0
+  },
+  "81747774182387070203183259829399609124244566209586608220120322875320725561743": {
+   "title": "Will a dozen eggs cost between $2.30 and $2.40 in November?",
+   "outcome": "No",
+   "slug": "will-a-dozen-eggs-cost-between-2pt30-and-2pt40-in-november-2026",
+   "condition_id": "0x73dccad6af24e634566179a53626c72456e0b6d3ba48eed78d9d9a08f9f938f8",
+   "shares": 0.44033734252080686,
+   "cost": 0.20255517755957117,
+   "avg_price": 0.46,
+   "opened": "2026-12-09 22:36 UTC",
+   "mark": 0.395,
+   "value": 0.1739,
+   "upnl": -0.0287
+  },
   "47034705777262302248739812475828301403931945490961704621288249494369140063821": {
    "title": "Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?",
    "outcome": "No",
@@ -493,9 +473,9 @@
    "cost": 0.16628021341547822,
    "avg_price": 0.69,
    "opened": "2026-12-09 21:00 UTC",
-   "mark": 0.72,
-   "value": 0.1735,
-   "upnl": 0.0072
+   "mark": 0.705,
+   "value": 0.1699,
+   "upnl": 0.0036
   },
   "72044801929061800773090094324294945183845459534020875803036062256239762607710": {
    "title": "Will annual inflation be 3.8% in November?",
@@ -535,6 +515,19 @@
    "mark": 0.27,
    "value": 0.1549,
    "upnl": -0.0115
+  },
+  "816283236803527336963565545980558946052545052271181120445075646787597893633": {
+   "title": "Will TIME's Person of the Year for 2026 be a woman?",
+   "outcome": "No",
+   "slug": "will-times-person-of-the-year-for-2026-be-a-woman",
+   "condition_id": "0x01cdfffc06cbc57b051936498acb4b1f88000000000000000000000000000000",
+   "shares": 0.3143596863546657,
+   "cost": 0.15749420286368754,
+   "avg_price": 0.501,
+   "opened": "2026-12-09 22:56 UTC",
+   "mark": 0.4745,
+   "value": 0.1492,
+   "upnl": -0.0083
   },
   "66258781176728735412444403396164151177030156376223046630295391075859282225814": {
    "title": "Jensen Huang announced resignation or removal again by June 30, 2027?",
@@ -588,6 +581,32 @@
    "value": 0.1275,
    "upnl": -0.0046
   },
+  "11851956469848634980207520526898346338982459773540369636173629205859966642440": {
+   "title": "Will James Talarico be TIME Person of the Year 2026?",
+   "outcome": "Yes",
+   "slug": "will-james-talarico-be-time-person-of-the-year-2026",
+   "condition_id": "0xa55aba6f5c78f51112da71f57888efba75e85840a9afafe42ab9f3dedf8fc338",
+   "shares": 0.2658301450847824,
+   "cost": 0.04146950263322606,
+   "avg_price": 0.156,
+   "opened": "2026-12-09 20:46 UTC",
+   "mark": 0.4625,
+   "value": 0.1229,
+   "upnl": 0.0814
+  },
+  "1180903441547063864657881908193757077125185972110402534765919020329721660160": {
+   "title": "Will the Fed increase interest rates by 25 bps after the June 2027 meeting?",
+   "outcome": "Yes",
+   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-june-2027-meeting",
+   "condition_id": "0x029c5e1f16693a03d64c51c71707ed207c008000000000000000000000000300",
+   "shares": 0.4691423501455207,
+   "cost": 0.1718496085896237,
+   "avg_price": 0.36630589529237473,
+   "opened": "2026-12-09 20:14 UTC",
+   "mark": 0.255,
+   "value": 0.1196,
+   "upnl": -0.0522
+  },
   "80333938021230329314552027956823590136159539877362196792442288426235754054607": {
    "title": "Will Alibaba be the second-best Chinese AI company at the end of December 2026?",
    "outcome": "No",
@@ -600,32 +619,6 @@
    "mark": 0.445,
    "value": 0.1117,
    "upnl": 0.0013
-  },
-  "1180903441547063864657881908193757077125185972110402534765919020329721660160": {
-   "title": "Will the Fed increase interest rates by 25 bps after the June 2027 meeting?",
-   "outcome": "Yes",
-   "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-june-2027-meeting",
-   "condition_id": "0x029c5e1f16693a03d64c51c71707ed207c008000000000000000000000000300",
-   "shares": 0.4691423501455207,
-   "cost": 0.1718496085896237,
-   "avg_price": 0.36630589529237473,
-   "opened": "2026-12-09 20:14 UTC",
-   "mark": 0.235,
-   "value": 0.1102,
-   "upnl": -0.0616
-  },
-  "11851956469848634980207520526898346338982459773540369636173629205859966642440": {
-   "title": "Will James Talarico be TIME Person of the Year 2026?",
-   "outcome": "Yes",
-   "slug": "will-james-talarico-be-time-person-of-the-year-2026",
-   "condition_id": "0xa55aba6f5c78f51112da71f57888efba75e85840a9afafe42ab9f3dedf8fc338",
-   "shares": 0.2658301450847824,
-   "cost": 0.04146950263322606,
-   "avg_price": 0.156,
-   "opened": "2026-12-09 20:46 UTC",
-   "mark": 0.4125,
-   "value": 0.1097,
-   "upnl": 0.0682
   },
   "662536446876148137125880141261414530461658537345552746440771374758378864641": {
    "title": "Will Trump and Xi hug at the G20?",
@@ -653,19 +646,6 @@
    "value": 0.0856,
    "upnl": -0.0104
   },
-  "96862313029396467986911151807234456592671983289477095815835020100786366786929": {
-   "title": "Will the Bank of Japan make no change to the uncollateralized overnight call rate at the January meeting?",
-   "outcome": "No",
-   "slug": "will-the-bank-of-japan-make-no-change-to-the-uncollateralized-overnight-call-rate-at-the-january-2027-meeting",
-   "condition_id": "0xf4afdd908ce804fc50fc963e115ce7f61c9738ebea92bbec24c4fff7cbbd829b",
-   "shares": 0.5465771768220792,
-   "cost": 0.08198657652331187,
-   "avg_price": 0.15,
-   "opened": "2026-12-09 21:34 UTC",
-   "mark": 0.155,
-   "value": 0.0847,
-   "upnl": 0.0027
-  },
   "33824188058809549120240914700613455641313944727712843640671703357157954395781": {
    "title": "Will TIME’s 2026 Person of the Year fall under Democrats / Midterms?",
    "outcome": "No",
@@ -678,6 +658,32 @@
    "mark": 0.08,
    "value": 0.0831,
    "upnl": -0.1246
+  },
+  "96862313029396467986911151807234456592671983289477095815835020100786366786929": {
+   "title": "Will the Bank of Japan make no change to the uncollateralized overnight call rate at the January meeting?",
+   "outcome": "No",
+   "slug": "will-the-bank-of-japan-make-no-change-to-the-uncollateralized-overnight-call-rate-at-the-january-2027-meeting",
+   "condition_id": "0xf4afdd908ce804fc50fc963e115ce7f61c9738ebea92bbec24c4fff7cbbd829b",
+   "shares": 0.5465771768220792,
+   "cost": 0.08198657652331187,
+   "avg_price": 0.15,
+   "opened": "2026-12-09 21:34 UTC",
+   "mark": 0.15,
+   "value": 0.082,
+   "upnl": 0.0
+  },
+  "61081973986142420925580788901418302282389904159614605377577126810916448998489": {
+   "title": "Will Gina Hinojosa be TIME Person of the Year 2026?",
+   "outcome": "Yes",
+   "slug": "will-gina-hinojosa-be-time-person-of-the-year-2026",
+   "condition_id": "0xf3322e7334ffc5d4b5d76c1045c22e7ffb48da2c8f84f744885d2c074064abb4",
+   "shares": 0.21243830863693305,
+   "cost": 0.016995064690954645,
+   "avg_price": 0.08,
+   "opened": "2026-12-09 20:48 UTC",
+   "mark": 0.3425,
+   "value": 0.0728,
+   "upnl": 0.0558
   },
   "41666214677403778051250807641844283892151147063160254855200841003127582349494": {
    "title": "EU country blames Russia for new sabotage attack by December 31, 2026?",
@@ -692,18 +698,18 @@
    "value": 0.0718,
    "upnl": -0.0006
   },
-  "107833441846320458039871105431275424471509006384309306033130610788987436256102": {
-   "title": "Who leaves the Trump administration first: Rubio or Hegseth?",
-   "outcome": "Hegseth",
-   "slug": "who-leaves-the-trump-administration-first-rubio-or-hegseth",
-   "condition_id": "0x6d9757071033f308691f7e99a84c69716dd7a74aed4665dba76164f023f8197b",
-   "shares": 0.08637518699388329,
-   "cost": 0.06270838591376411,
-   "avg_price": 0.7260000018084458,
-   "opened": "2026-12-09 21:20 UTC",
-   "mark": 0.681,
-   "value": 0.0588,
-   "upnl": -0.0039
+  "75135575254948366050412768839761836314837150345025623188769366659536897588947": {
+   "title": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
+   "outcome": "Yes",
+   "slug": "will-abdul-el-sayed-be-time-person-of-the-year-2026",
+   "condition_id": "0xf08461cb076abdf86d096a5e4a45af8ca142f5eade2625d9f04528b42ad534b5",
+   "shares": 0.14552420960300583,
+   "cost": 0.0069851620609442805,
+   "avg_price": 0.04800000000000001,
+   "opened": "2026-12-09 21:10 UTC",
+   "mark": 0.4535,
+   "value": 0.066,
+   "upnl": 0.059
   },
   "46214978370318031766827947834300139085693848230768446519534595977293118012410": {
    "title": "Will Alibaba have the best Chinese AI model at the end of December 2026?",
@@ -714,9 +720,22 @@
    "cost": 0.06389555569729376,
    "avg_price": 0.25,
    "opened": "2026-12-09 22:24 UTC",
-   "mark": 0.22,
-   "value": 0.0562,
-   "upnl": -0.0077
+   "mark": 0.255,
+   "value": 0.0652,
+   "upnl": 0.0013
+  },
+  "107833441846320458039871105431275424471509006384309306033130610788987436256102": {
+   "title": "Who leaves the Trump administration first: Rubio or Hegseth?",
+   "outcome": "Hegseth",
+   "slug": "who-leaves-the-trump-administration-first-rubio-or-hegseth",
+   "condition_id": "0x6d9757071033f308691f7e99a84c69716dd7a74aed4665dba76164f023f8197b",
+   "shares": 0.08637518699388329,
+   "cost": 0.06270838591376411,
+   "avg_price": 0.7260000018084458,
+   "opened": "2026-12-09 21:20 UTC",
+   "mark": 0.68,
+   "value": 0.0587,
+   "upnl": -0.004
   },
   "79542946962718566095520525582696764180909317147885372226274003842338337345095": {
    "title": "Israeli airspace closed by January 31, 2027?",
@@ -740,9 +759,22 @@
    "cost": 0.05772686458737367,
    "avg_price": 0.51000000791368,
    "opened": "2026-12-09 22:44 UTC",
+   "mark": 0.465,
+   "value": 0.0526,
+   "upnl": -0.0051
+  },
+  "610980176923717884966180549934140446726134535988594726484979326878553735168": {
+   "title": "Will BN254 be broken by June 30, 2027?",
+   "outcome": "Yes",
+   "slug": "bn254-broken-by-june-30-2027",
+   "condition_id": "0x0159cd724d4ba3fa394f9460445afc22e1000000000000000000000000000000",
+   "shares": 0.1115484895519132,
+   "cost": 0.03458003176109309,
+   "avg_price": 0.31,
+   "opened": "2026-12-09 21:50 UTC",
    "mark": 0.47,
-   "value": 0.0532,
-   "upnl": -0.0045
+   "value": 0.0524,
+   "upnl": 0.0178
   },
   "1101782345055407540499460840668711528142747928067018389684690558677780791296": {
    "title": "Will Anthropic be the #3 AI Lab at the end of February 2027 (Style Control On)?",
@@ -757,31 +789,18 @@
    "value": 0.0522,
    "upnl": 0.0009
   },
-  "61081973986142420925580788901418302282389904159614605377577126810916448998489": {
-   "title": "Will Gina Hinojosa be TIME Person of the Year 2026?",
+  "56442412784812624072696207165665016888101165421210520339746392832461410630004": {
+   "title": "GTA VI Online released by June 30, 2027?",
    "outcome": "Yes",
-   "slug": "will-gina-hinojosa-be-time-person-of-the-year-2026",
-   "condition_id": "0xf3322e7334ffc5d4b5d76c1045c22e7ffb48da2c8f84f744885d2c074064abb4",
-   "shares": 0.21243830863693305,
-   "cost": 0.016995064690954645,
-   "avg_price": 0.08,
-   "opened": "2026-12-09 20:48 UTC",
-   "mark": 0.2415,
-   "value": 0.0513,
-   "upnl": 0.0343
-  },
-  "457245585130079920509006008813547536190662042586452812308417628698333675520": {
-   "title": "Will 320+ ships transit the Suez Canal week of December 7?",
-   "outcome": "Yes",
-   "slug": "will-320-ships-transit-the-suez-canal-week-of-december-7",
-   "condition_id": "0x0102cab55e0d60764e4ae3e3950403c905000000000000000000000000000000",
-   "shares": 0.19900527844523275,
-   "cost": 0.03980105568904655,
-   "avg_price": 0.2,
-   "opened": "2026-12-09 20:52 UTC",
-   "mark": 0.22,
-   "value": 0.0438,
-   "upnl": 0.004
+   "slug": "gta-vi-online-released-by-june-30-2027",
+   "condition_id": "0x1e33622e30370ce8378d5e87d6a50de57100c7c8420329fa54aefd521aa1f229",
+   "shares": 0.09408545574302846,
+   "cost": 0.04422016419922337,
+   "avg_price": 0.47,
+   "opened": "2026-12-09 23:10 UTC",
+   "mark": 0.47,
+   "value": 0.0442,
+   "upnl": -0.0
   },
   "59376351830513124466171474510777702957721217127361029684422883631810955768351": {
    "title": "Hike 25 bps or No change favored for January Fed on December 10?",
@@ -795,6 +814,19 @@
    "mark": 0.37,
    "value": 0.0411,
    "upnl": 0.0089
+  },
+  "19132271617788166964608938581952006883166290014688582054903237921074441296603": {
+   "title": "Will John Lee be the next Chief Executive of Hong Kong?",
+   "outcome": "No",
+   "slug": "will-john-lee-be-the-next-chief-executive-of-hong-kong",
+   "condition_id": "0xc93f444d34cd6666fe75d815c93c1128dd3a52079883ff0084d22bfdc6d49c73",
+   "shares": 0.14888610880008876,
+   "cost": 0.03871038828802308,
+   "avg_price": 0.26,
+   "opened": "2026-12-09 23:06 UTC",
+   "mark": 0.275,
+   "value": 0.0409,
+   "upnl": 0.0022
   },
   "63631965713575900090386364052273219699464779743853432086394151209605130209171": {
    "title": "Will Jon Ossoff win the 2028 presidential election?",
@@ -822,18 +854,44 @@
    "value": 0.0364,
    "upnl": 0.001
   },
-  "63761813117472824183973159134497625731564382588417455678826113771613819939601": {
-   "title": "Will Adam Hamilton be TIME Person of the Year 2026?",
+  "104577459727858148588031419345136695469581668346991690106772943675478705246168": {
+   "title": "Israel military action against Greater Beirut by December 31?",
    "outcome": "Yes",
-   "slug": "will-adam-hamilton-be-time-person-of-the-year-2026",
-   "condition_id": "0xefde544188b1879b51a6024f853862cf3ace79539996753657e55ee4c805cb2c",
-   "shares": 0.2343378697283888,
-   "cost": 0.030463923064690545,
-   "avg_price": 0.13,
-   "opened": "2026-12-09 20:44 UTC",
-   "mark": 0.141,
-   "value": 0.033,
-   "upnl": 0.0025
+   "slug": "israel-military-action-against-greater-beirut-by-december-31",
+   "condition_id": "0x5c9dfb48a275a99188bce4e1e3da56b33f742ece1d8c15054de625ad37acccf7",
+   "shares": 0.23839607194914353,
+   "cost": 0.03575941079237153,
+   "avg_price": 0.15,
+   "opened": "2026-12-09 23:12 UTC",
+   "mark": 0.14,
+   "value": 0.0334,
+   "upnl": -0.0024
+  },
+  "457245585130079920509006008813547536190662042586452812308417628698333675520": {
+   "title": "Will 320+ ships transit the Suez Canal week of December 7?",
+   "outcome": "Yes",
+   "slug": "will-320-ships-transit-the-suez-canal-week-of-december-7",
+   "condition_id": "0x0102cab55e0d60764e4ae3e3950403c905000000000000000000000000000000",
+   "shares": 0.19900527844523275,
+   "cost": 0.03980105568904655,
+   "avg_price": 0.2,
+   "opened": "2026-12-09 20:52 UTC",
+   "mark": 0.165,
+   "value": 0.0328,
+   "upnl": -0.007
+  },
+  "70691483084445300665320103676125588425449625197499427454419070682179364611743": {
+   "title": "Next Israeli election called by June 30, 2027?",
+   "outcome": "No",
+   "slug": "next-israeli-election-called-by-june-30-2027",
+   "condition_id": "0x53f7355b362032470d2ffe936d953ef90100fa6e7e8ba29c89b7803cf274e80c",
+   "shares": 0.049377033704883444,
+   "cost": 0.03308261258227191,
+   "avg_price": 0.67,
+   "opened": "2026-12-09 23:06 UTC",
+   "mark": 0.595,
+   "value": 0.0294,
+   "upnl": -0.0037
   },
   "24598662188658766412830229164283406662860502022421229811101034369399425981884": {
    "title": "Will Mina the Hollower win Best Independent Game at the 2026 Game Awards?",
@@ -870,9 +928,22 @@
    "cost": 0.024926490046519856,
    "avg_price": 0.503,
    "opened": "2026-12-09 22:00 UTC",
-   "mark": 0.504,
-   "value": 0.025,
-   "upnl": 0.0001
+   "mark": 0.5065,
+   "value": 0.0251,
+   "upnl": 0.0002
+  },
+  "68841043137419682742407917950323128757425564408860523030307999893432460743024": {
+   "title": "SpaceX Starship fully reusable before 2027?",
+   "outcome": "Yes",
+   "slug": "spacex-starship-fully-reusable-before-2027",
+   "condition_id": "0x0a1b551058f78174cf64ed9d61edb103a76c4df88232ee1188dbc9e390896e7d",
+   "shares": 0.05026832285032127,
+   "cost": 0.025387077065975497,
+   "avg_price": 0.5050313124941117,
+   "opened": "2026-12-09 19:58 UTC",
+   "mark": 0.47,
+   "value": 0.0236,
+   "upnl": -0.0018
   },
   "1206570793693015610400860493116824296341148509532835086013091617803675369473": {
    "title": "Will the total domestic gross for \"Avengers: Doomsday\" be less than $1B by January 31?",
@@ -896,22 +967,9 @@
    "cost": 0.02341320211099226,
    "avg_price": 0.9439999999999998,
    "opened": "2026-12-09 22:46 UTC",
-   "mark": 0.9485,
+   "mark": 0.9475,
    "value": 0.0235,
    "upnl": 0.0001
-  },
-  "610980176923717884966180549934140446726134535988594726484979326878553735168": {
-   "title": "Will BN254 be broken by June 30, 2027?",
-   "outcome": "Yes",
-   "slug": "bn254-broken-by-june-30-2027",
-   "condition_id": "0x0159cd724d4ba3fa394f9460445afc22e1000000000000000000000000000000",
-   "shares": 0.1115484895519132,
-   "cost": 0.03458003176109309,
-   "avg_price": 0.31,
-   "opened": "2026-12-09 21:50 UTC",
-   "mark": 0.21,
-   "value": 0.0234,
-   "upnl": -0.0112
   },
   "640704311276063515359652762897461262152600421669823167356962596938942775297": {
    "title": "Russia x Ukraine local ceasefire agreement by January 31, 2027?",
@@ -926,19 +984,6 @@
    "value": 0.0233,
    "upnl": -0.0028
   },
-  "1135925669988964375599535974866090158763370615873336891012659872367676228865": {
-   "title": "Will OpenAI be the best AI lab at the end of February 2027?",
-   "outcome": "No",
-   "slug": "will-openai-be-the-best-ai-lab-at-the-end-of-february-2027",
-   "condition_id": "0x0282e940d1871ddec18bb735c80e177c26008000000000000000000000000500",
-   "shares": 0.024672290751656514,
-   "cost": 0.021983011059725954,
-   "avg_price": 0.891,
-   "opened": "2026-12-09 20:42 UTC",
-   "mark": 0.9315,
-   "value": 0.023,
-   "upnl": 0.001
-  },
   "111481751847805384192597309215435329884811365994609357629578026422941929496916": {
    "title": "Will Philadelphia 76ers win the 2027 NBA Finals?",
    "outcome": "Yes",
@@ -948,48 +993,22 @@
    "cost": 0.02148861934894164,
    "avg_price": 0.094,
    "opened": "2026-12-09 22:52 UTC",
-   "mark": 0.0995,
-   "value": 0.0227,
-   "upnl": 0.0012
+   "mark": 0.1015,
+   "value": 0.0232,
+   "upnl": 0.0017
   },
-  "68841043137419682742407917950323128757425564408860523030307999893432460743024": {
-   "title": "SpaceX Starship fully reusable before 2027?",
-   "outcome": "Yes",
-   "slug": "spacex-starship-fully-reusable-before-2027",
-   "condition_id": "0x0a1b551058f78174cf64ed9d61edb103a76c4df88232ee1188dbc9e390896e7d",
-   "shares": 0.05026832285032127,
-   "cost": 0.025387077065975497,
-   "avg_price": 0.5050313124941117,
-   "opened": "2026-12-09 19:58 UTC",
-   "mark": 0.445,
-   "value": 0.0224,
-   "upnl": -0.003
-  },
-  "901103380788005838086853756946357904979802803771172718972028878159244951553": {
-   "title": "Trump impeached over Nvidia by June 30, 2027?",
+  "1135925669988964375599535974866090158763370615873336891012659872367676228865": {
+   "title": "Will OpenAI be the best AI lab at the end of February 2027?",
    "outcome": "No",
-   "slug": "trump-impeached-over-nvidia-by-june-30-2027",
-   "condition_id": "0x01fe01a60634a8a21c2dc8b59f88845911000000000000000000000000000000",
-   "shares": 0.025565577949847082,
-   "cost": 0.022242052816366962,
-   "avg_price": 0.87,
-   "opened": "2026-12-09 22:56 UTC",
-   "mark": 0.855,
-   "value": 0.0219,
-   "upnl": -0.0003
-  },
-  "1256001637705539491435685711442381306409326414780974236612964849274752860417": {
-   "title": "Will Partido Socialista Obrero Español (PSOE) win the Murcia regional election?",
-   "outcome": "No",
-   "slug": "will-partido-socialista-obrero-espanol-psoe-win-the-murcia-regional-election",
-   "condition_id": "0x02c6df29ff9e42b00e6bf23552326da0ba008000000000000000000000000100",
-   "shares": 0.02460044087921537,
-   "cost": 0.023542621921409105,
-   "avg_price": 0.9569999999999999,
-   "opened": "2026-12-09 20:58 UTC",
-   "mark": 0.888,
-   "value": 0.0218,
-   "upnl": -0.0017
+   "slug": "will-openai-be-the-best-ai-lab-at-the-end-of-february-2027",
+   "condition_id": "0x0282e940d1871ddec18bb735c80e177c26008000000000000000000000000500",
+   "shares": 0.024672290751656514,
+   "cost": 0.021983011059725954,
+   "avg_price": 0.891,
+   "opened": "2026-12-09 20:42 UTC",
+   "mark": 0.9285,
+   "value": 0.0229,
+   "upnl": 0.0009
   },
   "1336790321650000617095067980169748016963345837300421385207005774020662528000": {
    "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be at least 505m?",
@@ -1000,9 +1019,9 @@
    "cost": 0.02541349555375688,
    "avg_price": 0.138,
    "opened": "2026-12-09 23:02 UTC",
-   "mark": 0.1185,
-   "value": 0.0218,
-   "upnl": -0.0036
+   "mark": 0.119,
+   "value": 0.0219,
+   "upnl": -0.0035
   },
   "105087126908952882657520276495151754294125047599378659597209090233170647674182": {
    "title": "Claude 6 released by March 31, 2027?",
@@ -1026,9 +1045,9 @@
    "cost": 0.022854017700813623,
    "avg_price": 0.9210000000000002,
    "opened": "2026-12-09 22:18 UTC",
-   "mark": 0.847,
-   "value": 0.021,
-   "upnl": -0.0019
+   "mark": 0.857,
+   "value": 0.0213,
+   "upnl": -0.0016
   },
   "651820280328310618020228929865119093306132451222704604039485310162710822912": {
    "title": "Roman Gofman out as director of Mossad by March 31, 2027?",
@@ -1039,9 +1058,9 @@
    "cost": 0.01929699116630565,
    "avg_price": 0.26,
    "opened": "2026-12-09 22:50 UTC",
-   "mark": 0.28,
-   "value": 0.0208,
-   "upnl": 0.0015
+   "mark": 0.275,
+   "value": 0.0204,
+   "upnl": 0.0011
   },
   "80113052140797250202085753432470503186144251522137198351860802790435095945451": {
    "title": "Will Kira Freije win the Turner Prize 2026?",
@@ -1052,9 +1071,9 @@
    "cost": 0.02250176174825894,
    "avg_price": 0.88,
    "opened": "2026-12-09 22:26 UTC",
-   "mark": 0.78,
-   "value": 0.0199,
-   "upnl": -0.0026
+   "mark": 0.79,
+   "value": 0.0202,
+   "upnl": -0.0023
   },
   "60198816662663536713002023909179630611887807941586366594060238129372733376652": {
    "title": "Will Christopher Nolan win Best Director at the 99th Academy Awards?",
@@ -1082,18 +1101,57 @@
    "value": 0.019,
    "upnl": 0.0039
   },
-  "816283236803527336963565545980558946052545052271181120445075646787597893632": {
-   "title": "Will TIME's Person of the Year for 2026 be a woman?",
+  "901103380788005838086853756946357904979802803771172718972028878159244951553": {
+   "title": "Trump impeached over Nvidia by June 30, 2027?",
+   "outcome": "No",
+   "slug": "trump-impeached-over-nvidia-by-june-30-2027",
+   "condition_id": "0x01fe01a60634a8a21c2dc8b59f88845911000000000000000000000000000000",
+   "shares": 0.025565577949847082,
+   "cost": 0.022242052816366962,
+   "avg_price": 0.87,
+   "opened": "2026-12-09 22:56 UTC",
+   "mark": 0.73,
+   "value": 0.0187,
+   "upnl": -0.0035
+  },
+  "63761813117472824183973159134497625731564382588417455678826113771613819939601": {
+   "title": "Will Adam Hamilton be TIME Person of the Year 2026?",
    "outcome": "Yes",
-   "slug": "will-times-person-of-the-year-for-2026-be-a-woman",
-   "condition_id": "0x01cdfffc06cbc57b051936498acb4b1f88000000000000000000000000000000",
-   "shares": 0.04402419520991584,
-   "cost": 0.012326774658776435,
-   "avg_price": 0.28,
-   "opened": "2026-12-09 20:08 UTC",
-   "mark": 0.421,
-   "value": 0.0185,
-   "upnl": 0.0062
+   "slug": "will-adam-hamilton-be-time-person-of-the-year-2026",
+   "condition_id": "0xefde544188b1879b51a6024f853862cf3ace79539996753657e55ee4c805cb2c",
+   "shares": 0.08313971982787671,
+   "cost": 0.010808163577623972,
+   "avg_price": 0.13,
+   "opened": "2026-12-09 20:44 UTC",
+   "mark": 0.221,
+   "value": 0.0184,
+   "upnl": 0.0076
+  },
+  "503386153245567731795814855621749626087792116939959060550200257953044365312": {
+   "title": "Will Meta acquire or acquihire an AI lab before 2028?",
+   "outcome": "Yes",
+   "slug": "will-meta-acquire-or-acquihire-an-ai-lab-before-2028",
+   "condition_id": "0x011ce80e286bb3cb3c208918d8e16918f0000000000000000000000000000000",
+   "shares": 0.05177649742647622,
+   "cost": 0.018639539073531438,
+   "avg_price": 0.36,
+   "opened": "2026-12-09 23:14 UTC",
+   "mark": 0.355,
+   "value": 0.0184,
+   "upnl": -0.0002
+  },
+  "1256001637705539491435685711442381306409326414780974236612964849274752860417": {
+   "title": "Will Partido Socialista Obrero Español (PSOE) win the Murcia regional election?",
+   "outcome": "No",
+   "slug": "will-partido-socialista-obrero-espanol-psoe-win-the-murcia-regional-election",
+   "condition_id": "0x02c6df29ff9e42b00e6bf23552326da0ba008000000000000000000000000100",
+   "shares": 0.02460044087921537,
+   "cost": 0.023542621921409105,
+   "avg_price": 0.9569999999999999,
+   "opened": "2026-12-09 20:58 UTC",
+   "mark": 0.7395,
+   "value": 0.0182,
+   "upnl": -0.0053
   },
   "42730244115795586087016843421307326251862851339405061578833268259721410425665": {
    "title": "Next Astra Model (6.3+) released by December 11, 2026?",
@@ -1104,9 +1162,9 @@
    "cost": 0.017334099600935106,
    "avg_price": 0.2700000083,
    "opened": "2026-12-09 22:44 UTC",
-   "mark": 0.285,
-   "value": 0.0183,
-   "upnl": 0.001
+   "mark": 0.28,
+   "value": 0.018,
+   "upnl": 0.0007
   },
   "815793002174125086253676774339361322023152923395786060848544563912687747072": {
    "title": "Will Amazon acquire or acquihire an AI lab before 2028?",
@@ -1195,9 +1253,22 @@
    "cost": 0.010144982182865143,
    "avg_price": 0.41,
    "opened": "2026-12-09 19:10 UTC",
-   "mark": 0.38,
-   "value": 0.0094,
-   "upnl": -0.0007
+   "mark": 0.385,
+   "value": 0.0095,
+   "upnl": -0.0006
+  },
+  "50043015907549888723989156500989007872356775186098361739179953090770553467274": {
+   "title": "Will a single person become TIME's 2026 Person of the Year?",
+   "outcome": "Yes",
+   "slug": "will-a-single-person-become-times-2026-person-of-the-year",
+   "condition_id": "0xad36b897b44da3eb7ac80196e25be685f45a91b439ba742bb676b56602f4bab0",
+   "shares": 0.01046039227751483,
+   "cost": 0.0038967170988744027,
+   "avg_price": 0.3725211249725912,
+   "opened": "2026-12-09 22:50 UTC",
+   "mark": 0.23,
+   "value": 0.0024,
+   "upnl": -0.0015
   },
   "1074676923258188711043297742501931515323105783848056612207977618342651363841": {
    "title": "Will Portsmouth FC win on 2026-12-09?",
@@ -1211,19 +1282,6 @@
    "mark": 0.0005,
    "value": 0.0002,
    "upnl": -0.2404
-  },
-  "18706932277513238989516512935018594620996688824193967097392411332376636560458": {
-   "title": "Washington State Cougars vs. Weber State Wildcats",
-   "outcome": "Washington State Cougars",
-   "slug": "cbb-washst-webst-2026-12-09",
-   "condition_id": "0x5b763e559068576d4b10bc806c569523a4b535998bb3d1e269c93afdebee7ebb",
-   "shares": 0.23639801983509132,
-   "cost": 0.17493453467796757,
-   "avg_price": 0.74,
-   "opened": "2026-12-09 20:38 UTC",
-   "mark": 0.0005,
-   "value": 0.0001,
-   "upnl": -0.1748
   },
   "618564604837138173194093555895073249652737896278519539404873036493723009025": {
    "title": "W15 Lima: Anais Gabriel vs Maria Sofia Madrid Rocca",
@@ -1253,26 +1311,26 @@
   }
  },
  "stats": {
-  "buys": 147,
+  "buys": 155,
   "sells": 0,
   "resolved": 24,
-  "bought_usd": 44.3862,
+  "bought_usd": 48.9357,
   "sold_usd": 0.0,
-  "realized_pnl": 17.6205,
-  "slippage_sum_c": -145.4,
-  "delay_sum_min": 2743.5,
-  "below_real_min": 124,
-  "merges": 3,
-  "merged_usd": 3.7049,
-  "avg_slippage_c": -0.989,
-  "avg_delay_min": 18.66
+  "realized_pnl": 18.1668,
+  "slippage_sum_c": -148.4,
+  "delay_sum_min": 3225.3,
+  "below_real_min": 131,
+  "merges": 7,
+  "merged_usd": 5.8575,
+  "avg_slippage_c": -0.957,
+  "avg_delay_min": 20.81
  },
  "daily": {
   "2026-12-09": {
-   "buys": 147,
+   "buys": 155,
    "sells": 0,
-   "bought_usd": 44.3862,
-   "realized_pnl": 17.6205
+   "bought_usd": 48.9357,
+   "realized_pnl": 18.1668
   }
  },
  "trades": [
@@ -4047,6 +4105,186 @@
    "shares": 0.0364,
    "fill": "maker (traded at his price)",
    "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 23:04 UTC",
+   "his_time": "2026-12-09 22:43 UTC",
+   "delay_min": 20.8,
+   "side": "BUY",
+   "title": "Will Adam Hamilton be TIME Person of the Year 2026?",
+   "outcome": "No",
+   "his_price": 0.8489999985,
+   "our_price": 0.849,
+   "slippage_c": 0.0,
+   "his_usd": 50.08,
+   "pct_of_his_book": 0.0128,
+   "our_usd": 0.1284,
+   "shares": 0.1512,
+   "fill": "maker (traded at his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 23:04 UTC",
+   "his_time": "2026-12-09 23:02 UTC",
+   "delay_min": 2.0,
+   "side": "BUY",
+   "title": "Will Avigdor Lieberman be the next Prime Minister of Israel?",
+   "outcome": "No",
+   "his_price": 0.9966926002,
+   "our_price": 0.9967,
+   "slippage_c": 0.0,
+   "his_usd": 1556.32,
+   "pct_of_his_book": 0.3959,
+   "our_usd": 4.029,
+   "shares": 4.0424,
+   "fill": "maker (traded at his price)",
+   "below_real_min": false
+  },
+  {
+   "time": "2026-12-09 23:06 UTC",
+   "his_time": "2026-12-09 21:43 UTC",
+   "delay_min": 83.2,
+   "side": "BUY",
+   "title": "Next Israeli election called by June 30, 2027?",
+   "outcome": "No",
+   "his_price": 0.67,
+   "our_price": 0.67,
+   "slippage_c": 0.0,
+   "his_usd": 13.4,
+   "pct_of_his_book": 0.0033,
+   "our_usd": 0.0331,
+   "shares": 0.0494,
+   "fill": "maker (traded at his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 23:06 UTC",
+   "his_time": "2026-12-09 21:22 UTC",
+   "delay_min": 104.0,
+   "side": "BUY",
+   "title": "Will John Lee be the next Chief Executive of Hong Kong?",
+   "outcome": "No",
+   "his_price": 0.26,
+   "our_price": 0.26,
+   "slippage_c": 0.0,
+   "his_usd": 15.6,
+   "pct_of_his_book": 0.0039,
+   "our_usd": 0.0387,
+   "shares": 0.1489,
+   "fill": "maker (traded at his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 23:08 UTC",
+   "his_time": "2026-12-09 23:06 UTC",
+   "delay_min": 1.7,
+   "side": "BUY",
+   "title": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
+   "outcome": "No",
+   "his_price": 0.4290000009,
+   "our_price": 0.399,
+   "slippage_c": -3.0,
+   "his_usd": 85.95,
+   "pct_of_his_book": 0.0218,
+   "our_usd": 0.2217,
+   "shares": 0.5556,
+   "fill": "taker (ask at or below his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 23:10 UTC",
+   "his_time": "2026-12-09 23:08 UTC",
+   "side": "MERGE",
+   "title": "Will a single person become TIME's 2026 Person of the Year?",
+   "outcome": "YES+NO",
+   "our_price": 1.0,
+   "our_usd": 1.4018,
+   "pnl": 0.2263,
+   "shares": 1.4018
+  },
+  {
+   "time": "2026-12-09 23:10 UTC",
+   "his_time": "2026-12-09 23:08 UTC",
+   "side": "MERGE",
+   "title": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
+   "outcome": "YES+NO",
+   "our_price": 1.0,
+   "our_usd": 0.5556,
+   "pnl": 0.3072,
+   "shares": 0.5556
+  },
+  {
+   "time": "2026-12-09 23:10 UTC",
+   "his_time": "2026-12-09 23:08 UTC",
+   "side": "MERGE",
+   "title": "Will TIME's Person of the Year for 2026 be a woman?",
+   "outcome": "YES+NO",
+   "our_price": 1.0,
+   "our_usd": 0.044,
+   "pnl": 0.0096,
+   "shares": 0.044
+  },
+  {
+   "time": "2026-12-09 23:10 UTC",
+   "his_time": "2026-12-09 23:08 UTC",
+   "side": "MERGE",
+   "title": "Will Adam Hamilton be TIME Person of the Year 2026?",
+   "outcome": "YES+NO",
+   "our_price": 1.0,
+   "our_usd": 0.1512,
+   "pnl": 0.0032,
+   "shares": 0.1512
+  },
+  {
+   "time": "2026-12-09 23:10 UTC",
+   "his_time": "2026-12-09 19:14 UTC",
+   "delay_min": 235.9,
+   "side": "BUY",
+   "title": "GTA VI Online released by June 30, 2027?",
+   "outcome": "Yes",
+   "his_price": 0.47,
+   "our_price": 0.47,
+   "slippage_c": 0.0,
+   "his_usd": 17.86,
+   "pct_of_his_book": 0.0044,
+   "our_usd": 0.0442,
+   "shares": 0.0941,
+   "fill": "maker (traded at his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 23:12 UTC",
+   "his_time": "2026-12-09 22:50 UTC",
+   "delay_min": 22.2,
+   "side": "BUY",
+   "title": "Israel military action against Greater Beirut by December 31?",
+   "outcome": "Yes",
+   "his_price": 0.15,
+   "our_price": 0.15,
+   "slippage_c": 0.0,
+   "his_usd": 13.71,
+   "pct_of_his_book": 0.0035,
+   "our_usd": 0.0358,
+   "shares": 0.2384,
+   "fill": "maker (traded at his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 23:14 UTC",
+   "his_time": "2026-12-09 23:02 UTC",
+   "delay_min": 12.0,
+   "side": "BUY",
+   "title": "Will Meta acquire or acquihire an AI lab before 2028?",
+   "outcome": "Yes",
+   "his_price": 0.36,
+   "our_price": 0.36,
+   "slippage_c": 0.0,
+   "his_usd": 7.2,
+   "pct_of_his_book": 0.0018,
+   "our_usd": 0.0186,
+   "shares": 0.0518,
+   "fill": "maker (traded at his price)",
+   "below_real_min": true
   }
  ],
  "skipped": [
@@ -5561,6 +5799,22 @@
    "outcome": "No",
    "his_usd": 0.76,
    "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 23:02 UTC",
+   "side": "BUY",
+   "title": "Will the Bank of Brazil make no change to the target for the Selic rate at the January meeting?",
+   "outcome": "No",
+   "his_usd": 0.09,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 23:04 UTC",
+   "side": "BUY",
+   "title": "India military action against Pakistan by March 31, 2027?",
+   "outcome": "Yes",
+   "his_usd": 2.2,
+   "reason": "copy would be under $0.01 (his trade too small)"
   }
  ],
  "closed": [
@@ -5752,6 +6006,34 @@
    "opened": "2026-12-09 21:54 UTC",
    "closed": "2026-12-09 22:44 UTC",
    "reason": "market resolved"
+  },
+  {
+   "title": "Will a single person become TIME's 2026 Person of the Year?",
+   "outcome": "No",
+   "opened": "2026-12-09 20:46 UTC",
+   "closed": "2026-12-09 23:10 UTC",
+   "reason": "merged into $1 (mirrored his merge)"
+  },
+  {
+   "title": "Will Abdul El-Sayed be TIME Person of the Year 2026?",
+   "outcome": "No",
+   "opened": "2026-12-09 23:08 UTC",
+   "closed": "2026-12-09 23:10 UTC",
+   "reason": "merged into $1 (mirrored his merge)"
+  },
+  {
+   "title": "Will TIME's Person of the Year for 2026 be a woman?",
+   "outcome": "Yes",
+   "opened": "2026-12-09 20:08 UTC",
+   "closed": "2026-12-09 23:10 UTC",
+   "reason": "merged into $1 (mirrored his merge)"
+  },
+  {
+   "title": "Will Adam Hamilton be TIME Person of the Year 2026?",
+   "outcome": "No",
+   "opened": "2026-12-09 23:04 UTC",
+   "closed": "2026-12-09 23:10 UTC",
+   "reason": "merged into $1 (mirrored his merge)"
   }
  ]
 }
