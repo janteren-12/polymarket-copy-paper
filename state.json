@@ -1,7 +1,7 @@
 {
  "started": 1796568303,
- "updated": "2026-12-09 19:05 UTC",
- "equity": 975.66,
+ "updated": "2026-12-09 19:06 UTC",
+ "equity": 975.72,
  "return_pct": -2.43,
  "cash": 810.37,
  "config": {
@@ -1627,7 +1627,9 @@
  ],
  "grok_calls": null,
  "open_positions": 1453,
- "positions_value": 165.29,
+ "open_orders": 0,
+ "reserved_in_orders": 0,
+ "positions_value": 165.35,
  "positions": {
   "1195695978892971032160692726780872321918997877881937783318472479895610982401": {
    "title": "Will FK Livyi Bereh win on 2026-12-12?",
@@ -1785,19 +1787,6 @@
    "value": 1.0089,
    "upnl": 0.0151
   },
-  "20791037566150856691540366005000537576512083062253898159671172505826584415172": {
-   "title": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
-   "outcome": "Yes",
-   "slug": "will-russia-and-ukraine-hold-any-diplomatic-meeting-by-december-15-2026-20261111",
-   "condition_id": "0xc7cef53a9e55b0dde56aa68e6004c6563992aed3a0cbe959635617c514619938",
-   "shares": 2.3157759361713914,
-   "cost": 1.0140904449431807,
-   "avg_price": 0.4379052520166301,
-   "opened": "2026-12-07 23:38 UTC",
-   "mark": 0.41,
-   "value": 0.9495,
-   "upnl": -0.0646
-  },
   "83180716561083751536433539327848761722078978805048090898556364318388700286942": {
    "title": "Will Li Qiang be the next General Secretary of the Chinese Communist Party?",
    "outcome": "No",
@@ -1810,6 +1799,19 @@
    "mark": 0.8755,
    "value": 0.9407,
    "upnl": -0.0052
+  },
+  "20791037566150856691540366005000537576512083062253898159671172505826584415172": {
+   "title": "Will Russia and Ukraine hold any diplomatic meeting by December 15, 2026?",
+   "outcome": "Yes",
+   "slug": "will-russia-and-ukraine-hold-any-diplomatic-meeting-by-december-15-2026-20261111",
+   "condition_id": "0xc7cef53a9e55b0dde56aa68e6004c6563992aed3a0cbe959635617c514619938",
+   "shares": 2.3157759361713914,
+   "cost": 1.0140904449431807,
+   "avg_price": 0.4379052520166301,
+   "opened": "2026-12-07 23:38 UTC",
+   "mark": 0.405,
+   "value": 0.9379,
+   "upnl": -0.0762
   },
   "15750794806959892100033069652551749212082421775628022770194113267122297578768": {
    "title": "Russia x Ukraine major prisoner exchange by December 31, 2026?",
@@ -1859,9 +1861,9 @@
    "cost": 0.6265575919537736,
    "avg_price": 0.49452765897599293,
    "opened": "2026-12-08 10:11 UTC",
-   "mark": 0.59,
-   "value": 0.7475,
-   "upnl": 0.1209
+   "mark": 0.595,
+   "value": 0.7539,
+   "upnl": 0.1273
   },
   "90174833046765743799784518616305527998379914324157868693192028049029048731365": {
    "title": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
@@ -1924,9 +1926,9 @@
    "cost": 0.6516792309983759,
    "avg_price": 0.8599999999999999,
    "opened": "2026-12-09 13:56 UTC",
-   "mark": 0.918,
-   "value": 0.6956,
-   "upnl": 0.0439
+   "mark": 0.9175,
+   "value": 0.6953,
+   "upnl": 0.0436
   },
   "23665295109809971694504555454860431283104681327393218359474806922152289704854": {
    "title": "Ossoff's Democratic nomination odds hit 30% by December 31?",
@@ -2097,19 +2099,6 @@
    "value": 0.5533,
    "upnl": -0.1158
   },
-  "29091187744085799749470818846639163697168861562728516784276551461080054351569": {
-   "title": "Lecornu  out as French PM by December 31, 2026?",
-   "outcome": "No",
-   "slug": "lecornu-out-as-french-pm-by-december-31-2026",
-   "condition_id": "0x5008486648e1504fc35d468ab774f4e081b9f93f6879840519656af94bdf5cc8",
-   "shares": 0.5839021755707655,
-   "cost": 0.5500446275002092,
-   "avg_price": 0.942015033532868,
-   "opened": "2026-12-08 15:31 UTC",
-   "mark": 0.9475,
-   "value": 0.5532,
-   "upnl": 0.0032
-  },
   "1201266618743479751473756150164290735580495101962552289931075341625059241996": {
    "title": "Will Take-Two report 48 million or more GTA VI units sold before 2027?",
    "outcome": "No",
@@ -2122,6 +2111,19 @@
    "mark": 0.76,
    "value": 0.5531,
    "upnl": -0.0218
+  },
+  "29091187744085799749470818846639163697168861562728516784276551461080054351569": {
+   "title": "Lecornu  out as French PM by December 31, 2026?",
+   "outcome": "No",
+   "slug": "lecornu-out-as-french-pm-by-december-31-2026",
+   "condition_id": "0x5008486648e1504fc35d468ab774f4e081b9f93f6879840519656af94bdf5cc8",
+   "shares": 0.5839021755707655,
+   "cost": 0.5500446275002092,
+   "avg_price": 0.942015033532868,
+   "opened": "2026-12-08 15:31 UTC",
+   "mark": 0.9465,
+   "value": 0.5527,
+   "upnl": 0.0027
   },
   "45212207293868301862996718313520902274933555507320899525824022424016210323501": {
    "title": "David Lisnard French presidential odds leader on December 31?",
@@ -2227,6 +2229,19 @@
    "value": 0.4758,
    "upnl": 0.0212
   },
+  "19911149085355716665861085655822618253983780633577263822015476686923456611887": {
+   "title": "Will TIME’s 2026 Person of the Year fall under Democrats / Midterms?",
+   "outcome": "Yes",
+   "slug": "will-times-2026-person-of-the-year-fall-under-democrats-midterms",
+   "condition_id": "0x46375e6b364dd2226b5026e608e931c833f9533d6be62ec56c65df95df1799b5",
+   "shares": 1.173705821245518,
+   "cost": 0.43427115386084164,
+   "avg_price": 0.37,
+   "opened": "2026-12-08 14:15 UTC",
+   "mark": 0.4,
+   "value": 0.4695,
+   "upnl": 0.0352
+  },
   "12097403442561494989169124216221639178865583820137748582571432119105840675164": {
    "title": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 360m and 400m?",
    "outcome": "No",
@@ -2239,19 +2254,6 @@
    "mark": 0.885,
    "value": 0.4669,
    "upnl": 0.0079
-  },
-  "19911149085355716665861085655822618253983780633577263822015476686923456611887": {
-   "title": "Will TIME’s 2026 Person of the Year fall under Democrats / Midterms?",
-   "outcome": "Yes",
-   "slug": "will-times-2026-person-of-the-year-fall-under-democrats-midterms",
-   "condition_id": "0x46375e6b364dd2226b5026e608e931c833f9533d6be62ec56c65df95df1799b5",
-   "shares": 1.173705821245518,
-   "cost": 0.43427115386084164,
-   "avg_price": 0.37,
-   "opened": "2026-12-08 14:15 UTC",
-   "mark": 0.395,
-   "value": 0.4636,
-   "upnl": 0.0293
   },
   "1339036763370201678305884161984088798045047770326350661420051453491290308864": {
    "title": "Will NVIDIA be the 3rd largest company by market cap end of 2027?",
@@ -2526,6 +2528,19 @@
    "value": 0.4003,
    "upnl": 0.0163
   },
+  "843520314873995966446368461110890501071785915940887477895425371776474939392": {
+   "title": "Will NVIDIA (NVDA) file its Q3 FY27 10-Q by December 9, 2026?",
+   "outcome": "Yes",
+   "slug": "nvidia-nvda-files-q3-fy27-10-q-by-december-9-2026",
+   "condition_id": "0x01dd6a6366cf87c67b54128ff09984ae79000000000000000000000000000000",
+   "shares": 0.5298933240649555,
+   "cost": 0.39103022620273065,
+   "avg_price": 0.737941409042544,
+   "opened": "2026-12-08 12:47 UTC",
+   "mark": 0.755,
+   "value": 0.4001,
+   "upnl": 0.0091
+  },
   "113552433072519061845193011722683989369544170523211029227227006563094989268306": {
    "title": "Will the Central Bank of Chile make no change to the monetary policy rate at the December meeting?",
    "outcome": "Yes",
@@ -2564,19 +2579,6 @@
    "mark": 0.465,
    "value": 0.396,
    "upnl": -0.0042
-  },
-  "843520314873995966446368461110890501071785915940887477895425371776474939392": {
-   "title": "Will NVIDIA (NVDA) file its Q3 FY27 10-Q by December 9, 2026?",
-   "outcome": "Yes",
-   "slug": "nvidia-nvda-files-q3-fy27-10-q-by-december-9-2026",
-   "condition_id": "0x01dd6a6366cf87c67b54128ff09984ae79000000000000000000000000000000",
-   "shares": 0.5298933240649555,
-   "cost": 0.39103022620273065,
-   "avg_price": 0.737941409042544,
-   "opened": "2026-12-08 12:47 UTC",
-   "mark": 0.74,
-   "value": 0.3921,
-   "upnl": 0.0011
   },
   "94200238066885652386306629904460259850705892524611395975899909117401714163748": {
    "title": "Will the average Ornn H100 rental price in June 2027 be above $3.60?",
@@ -2734,6 +2736,19 @@
    "value": 0.3737,
    "upnl": 0.0236
   },
+  "1046653373589830680900309560272202874519930084049435075717448144214762193153": {
+   "title": "Will Hideo Higashikokubaru win the 2026 Miyazaki gubernatorial election?",
+   "outcome": "No",
+   "slug": "will-hideo-higashikokubaru-win-the-2026-miyazaki-gubernatorial-election",
+   "condition_id": "0x025062834f4012273829892ab8e6e9b3f5008000000000000000000000000100",
+   "shares": 0.604339678137856,
+   "cost": 0.40311507688744264,
+   "avg_price": 0.6670339404646669,
+   "opened": "2026-12-08 16:27 UTC",
+   "mark": 0.615,
+   "value": 0.3717,
+   "upnl": -0.0314
+  },
   "87050647456969435981154390762712029722422726301190777953815632656915902391677": {
    "title": "Will Doctor Doom die in Avengers: Doomsday?",
    "outcome": "No",
@@ -2746,6 +2761,19 @@
    "mark": 0.897,
    "value": 0.3709,
    "upnl": -0.0184
+  },
+  "114169068717289116554861249264824916099637224786297311464587351996474994462411": {
+   "title": "Will Zohran Mamdani be TIME Person of the Year 2026?",
+   "outcome": "No",
+   "slug": "will-zohran-mamdani-be-time-person-of-the-year-2026",
+   "condition_id": "0x9c08dd09883c33419b3dc35ee73720c0f69c33246c1c8370f9572279707a40d5",
+   "shares": 0.4912488678273679,
+   "cost": 0.39299909426189433,
+   "avg_price": 0.8,
+   "opened": "2026-12-09 17:55 UTC",
+   "mark": 0.755,
+   "value": 0.3709,
+   "upnl": -0.0221
   },
   "4490814605255437721834697885721415304560272885486538452196463752914904507037": {
    "title": "Predict.fun FDV above $600M one day after launch?",
@@ -2773,58 +2801,6 @@
    "value": 0.3661,
    "upnl": -0.015
   },
-  "114169068717289116554861249264824916099637224786297311464587351996474994462411": {
-   "title": "Will Zohran Mamdani be TIME Person of the Year 2026?",
-   "outcome": "No",
-   "slug": "will-zohran-mamdani-be-time-person-of-the-year-2026",
-   "condition_id": "0x9c08dd09883c33419b3dc35ee73720c0f69c33246c1c8370f9572279707a40d5",
-   "shares": 0.4912488678273679,
-   "cost": 0.39299909426189433,
-   "avg_price": 0.8,
-   "opened": "2026-12-09 17:55 UTC",
-   "mark": 0.745,
-   "value": 0.366,
-   "upnl": -0.027
-  },
-  "1046653373589830680900309560272202874519930084049435075717448144214762193153": {
-   "title": "Will Hideo Higashikokubaru win the 2026 Miyazaki gubernatorial election?",
-   "outcome": "No",
-   "slug": "will-hideo-higashikokubaru-win-the-2026-miyazaki-gubernatorial-election",
-   "condition_id": "0x025062834f4012273829892ab8e6e9b3f5008000000000000000000000000100",
-   "shares": 0.604339678137856,
-   "cost": 0.40311507688744264,
-   "avg_price": 0.6670339404646669,
-   "opened": "2026-12-08 16:27 UTC",
-   "mark": 0.605,
-   "value": 0.3656,
-   "upnl": -0.0375
-  },
-  "1350003706330785877577542588107538106107651142358788956744029316590518403072": {
-   "title": "Will Dario Amodei be TIME's CEO of the Year for 2026?",
-   "outcome": "Yes",
-   "slug": "will-dario-amodei-be-times-ceo-of-the-year-for-2026",
-   "condition_id": "0x02fc1334827da4a9ac9d59f69552566603008000000000000000000000000000",
-   "shares": 0.8785879692165747,
-   "cost": 0.44323280985361624,
-   "avg_price": 0.5044831313235955,
-   "opened": "2026-12-09 16:34 UTC",
-   "mark": 0.415,
-   "value": 0.3646,
-   "upnl": -0.0786
-  },
-  "2393802307267335739570335751034873657914138766606754268696146176164466957603": {
-   "title": "Will Ya'akov Asher be the next Israeli Minister of Interior?",
-   "outcome": "No",
-   "slug": "will-yaakov-asher-be-the-next-israeli-minister-of-interior",
-   "condition_id": "0xc10ed9f2908c77e21ee7e5674aa6476ec1819002a11e403bf589f20d3cafeaa7",
-   "shares": 0.40587663522456685,
-   "cost": 0.08604584666760817,
-   "avg_price": 0.212,
-   "opened": "2026-12-08 11:39 UTC",
-   "mark": 0.897,
-   "value": 0.3641,
-   "upnl": 0.2781
-  },
   "36291695148102958938970893749767965649079086685075188917501095722943221114642": {
    "title": "Will the average Ornn H100 rental price in June 2027 be above $2.00?",
    "outcome": "Yes",
@@ -2838,6 +2814,19 @@
    "value": 0.3639,
    "upnl": 0.0024
   },
+  "2393802307267335739570335751034873657914138766606754268696146176164466957603": {
+   "title": "Will Ya'akov Asher be the next Israeli Minister of Interior?",
+   "outcome": "No",
+   "slug": "will-yaakov-asher-be-the-next-israeli-minister-of-interior",
+   "condition_id": "0xc10ed9f2908c77e21ee7e5674aa6476ec1819002a11e403bf589f20d3cafeaa7",
+   "shares": 0.40587663522456685,
+   "cost": 0.08604584666760817,
+   "avg_price": 0.212,
+   "opened": "2026-12-08 11:39 UTC",
+   "mark": 0.896,
+   "value": 0.3637,
+   "upnl": 0.2777
+  },
   "61371441917995783761706990607573951646880237796683453244719301289670873215471": {
    "title": "Will there be at least 10000 measles cases in the U.S. in 2026?",
    "outcome": "No",
@@ -2850,6 +2839,19 @@
    "mark": 0.8165,
    "value": 0.3607,
    "upnl": -0.0106
+  },
+  "1350003706330785877577542588107538106107651142358788956744029316590518403072": {
+   "title": "Will Dario Amodei be TIME's CEO of the Year for 2026?",
+   "outcome": "Yes",
+   "slug": "will-dario-amodei-be-times-ceo-of-the-year-for-2026",
+   "condition_id": "0x02fc1334827da4a9ac9d59f69552566603008000000000000000000000000000",
+   "shares": 0.8785879692165747,
+   "cost": 0.44323280985361624,
+   "avg_price": 0.5044831313235955,
+   "opened": "2026-12-09 16:34 UTC",
+   "mark": 0.41,
+   "value": 0.3602,
+   "upnl": -0.083
   },
   "61112461522722523065415042821577406142554173161592369281533580780771589559592": {
    "title": "Will One Nation win the third-most seats in the next Victorian state election?",
