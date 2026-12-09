@@ -1,9 +1,9 @@
 {
  "started": 1796843178,
- "updated": "2026-12-09 19:18 UTC",
- "equity": 999.98,
+ "updated": "2026-12-09 19:30 UTC",
+ "equity": 999.97,
  "return_pct": -0.0,
- "cash": 995.61,
+ "cash": 990.07,
  "config": {
   "mode": "maker",
   "ai_model": null,
@@ -24,14 +24,20 @@
    "time": "2026-12-09 19:16 UTC",
    "equity": 999.99,
    "cash": 995.92
+  },
+  {
+   "ts": 1796844379,
+   "time": "2026-12-09 19:26 UTC",
+   "equity": 999.98,
+   "cash": 991.21
   }
  ],
  "errors": [],
  "grok_calls": null,
- "open_positions": 4,
- "open_orders": 6,
- "reserved_in_orders": 0.4866,
- "positions_value": 3.88,
+ "open_positions": 8,
+ "open_orders": 15,
+ "reserved_in_orders": 2.7639,
+ "positions_value": 7.13,
  "positions": {
   "13707761272063185033084273997321282553232999497653452620386294915179257041056": {
    "title": "Will there be no head of state of Venezuela end of 2026?",
@@ -46,6 +52,45 @@
    "value": 3.7771,
    "upnl": -0.0019
   },
+  "54892629532396715672060844552184409083592827625930470370999146720346626910259": {
+   "title": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+   "outcome": "No",
+   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
+   "condition_id": "0xfd0fb47daa40f79ed1bd8a0645d028c4583391b70860e4447f93b3b9fe797865",
+   "shares": 1.8789972418295502,
+   "cost": 1.8658442611367434,
+   "avg_price": 0.993,
+   "opened": "2026-12-09 19:22 UTC",
+   "mark": 0.9925,
+   "value": 1.8649,
+   "upnl": -0.0009
+  },
+  "57215896395961892590587881975134811480859693216952469706292999050590981348372": {
+   "title": "Will the Fed decrease interest rates by 50+ bps after the March 2027 meeting?",
+   "outcome": "No",
+   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-march-2027-meeting",
+   "condition_id": "0x7bb48add7156e9b385622245a0a6f6e816d34e746ca76a99b07e25b73b416aa6",
+   "shares": 1.2008927938226974,
+   "cost": 1.1888838658844705,
+   "avg_price": 0.99,
+   "opened": "2026-12-09 19:26 UTC",
+   "mark": 0.989,
+   "value": 1.1877,
+   "upnl": -0.0012
+  },
+  "902631441537228627174110371170577772229357024390785064370266331627615420416": {
+   "title": "Will Apple acquire or acquihire an AI lab before 2028?",
+   "outcome": "Yes",
+   "slug": "will-apple-acquire-or-acquihire-an-ai-lab-before-2028",
+   "condition_id": "0x01fedf0cf291cff81b16dde2cf45b18363000000000000000000000000000000",
+   "shares": 0.5736932201513919,
+   "cost": 0.16637103384390364,
+   "avg_price": 0.29,
+   "opened": "2026-12-09 19:30 UTC",
+   "mark": 0.265,
+   "value": 0.152,
+   "upnl": -0.0144
+  },
   "477689681663747926000919682584519395592002465948462647493097352387585114112": {
    "title": "Will Perplexity be acquired or acquihired before 2028?",
    "outcome": "Yes",
@@ -55,9 +100,22 @@
    "cost": 0.09604941156823649,
    "avg_price": 0.23,
    "opened": "2026-12-09 19:12 UTC",
-   "mark": 0.205,
-   "value": 0.0856,
-   "upnl": -0.0104
+   "mark": 0.2,
+   "value": 0.0835,
+   "upnl": -0.0125
+  },
+  "31782336319940481557173146270887558780338371354403901946661548944112479571733": {
+   "title": "Will Como 1907 win on 2026-12-09?",
+   "outcome": "No",
+   "slug": "ucl-bet-com-2026-12-09-com",
+   "condition_id": "0x6510b771f097fe8de5d1c864717c5345a266787bc36aac1b8d15dc290d36f4f1",
+   "shares": 0.05098779318827614,
+   "cost": 0.042829746278151955,
+   "avg_price": 0.84,
+   "opened": "2026-12-09 19:30 UTC",
+   "mark": 0.875,
+   "value": 0.0446,
+   "upnl": 0.0018
   },
   "8274100872376655442986236641319445198665645644608327236790990579918419075434": {
    "title": "Will Russia capture all of Dobropillia by March 31, 2027?",
@@ -87,23 +145,23 @@
   }
  },
  "stats": {
-  "buys": 4,
+  "buys": 8,
   "sells": 0,
   "resolved": 0,
-  "bought_usd": 3.9002,
+  "bought_usd": 7.1641,
   "sold_usd": 0.0,
   "realized_pnl": 0.0,
-  "slippage_sum_c": -3.0,
-  "delay_sum_min": 5.4,
-  "below_real_min": 3,
-  "avg_slippage_c": -0.75,
-  "avg_delay_min": 1.35
+  "slippage_sum_c": -7.0,
+  "delay_sum_min": 11.5,
+  "below_real_min": 5,
+  "avg_slippage_c": -0.875,
+  "avg_delay_min": 1.44
  },
  "daily": {
   "2026-12-09": {
-   "buys": 4,
+   "buys": 8,
    "sells": 0,
-   "bought_usd": 3.9002,
+   "bought_usd": 7.1641,
    "realized_pnl": 0.0
   }
  },
@@ -174,6 +232,74 @@
    "our_usd": 0.0151,
    "shares": 0.2518,
    "fill": "taker (ask at or below his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 19:22 UTC",
+   "his_time": "2026-12-09 19:22 UTC",
+   "delay_min": 0.3,
+   "side": "BUY",
+   "title": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+   "outcome": "No",
+   "his_price": 0.993,
+   "our_price": 0.993,
+   "slippage_c": 0.0,
+   "his_usd": 741.82,
+   "pct_of_his_book": 0.1866,
+   "our_usd": 1.8658,
+   "shares": 1.879,
+   "fill": "taker (ask at or below his price)",
+   "below_real_min": false
+  },
+  {
+   "time": "2026-12-09 19:26 UTC",
+   "his_time": "2026-12-09 19:24 UTC",
+   "delay_min": 2.1,
+   "side": "BUY",
+   "title": "Will the Fed decrease interest rates by 50+ bps after the March 2027 meeting?",
+   "outcome": "No",
+   "his_price": 0.99,
+   "our_price": 0.99,
+   "slippage_c": 0.0,
+   "his_usd": 474.26,
+   "pct_of_his_book": 0.1189,
+   "our_usd": 1.1889,
+   "shares": 1.2009,
+   "fill": "taker (ask at or below his price)",
+   "below_real_min": false
+  },
+  {
+   "time": "2026-12-09 19:30 UTC",
+   "his_time": "2026-12-09 19:28 UTC",
+   "delay_min": 1.4,
+   "side": "BUY",
+   "title": "Will Apple acquire or acquihire an AI lab before 2028?",
+   "outcome": "Yes",
+   "his_price": 0.33,
+   "our_price": 0.29,
+   "slippage_c": -4.0,
+   "his_usd": 66.0,
+   "pct_of_his_book": 0.0166,
+   "our_usd": 0.1664,
+   "shares": 0.5737,
+   "fill": "taker (ask at or below his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 19:30 UTC",
+   "his_time": "2026-12-09 19:28 UTC",
+   "delay_min": 2.3,
+   "side": "BUY",
+   "title": "Will Como 1907 win on 2026-12-09?",
+   "outcome": "No",
+   "his_price": 0.84,
+   "our_price": 0.84,
+   "slippage_c": 0.0,
+   "his_usd": 16.93,
+   "pct_of_his_book": 0.0043,
+   "our_usd": 0.0428,
+   "shares": 0.051,
+   "fill": "maker (traded at his price)",
    "below_real_min": true
   }
  ],
@@ -296,6 +422,70 @@
    "title": "Will the Fed increase interest rates by 50+ bps after the June 2027 meeting?",
    "outcome": "Yes",
    "his_usd": 0.41,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:21 UTC",
+   "side": "BUY",
+   "title": "Southampton FC vs. Burnley FC: O/U 2.5 AND Yeovil Town FC vs. Wealdstone FC: O/U 2.5 AND LASK Linz vs. Fenerbahçe SK: O/U 2.5 AND PSV vs. Club Atlético de Madrid: O/U 2.5",
+   "outcome": "No",
+   "his_usd": 1.0,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:21 UTC",
+   "side": "BUY",
+   "title": "Will the Fed decrease interest rates by 25 bps after the June 2027 meeting?",
+   "outcome": "Yes",
+   "his_usd": 0.61,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:21 UTC",
+   "side": "BUY",
+   "title": "Will the Fed decrease interest rates by 50+ bps after the June 2027 meeting?",
+   "outcome": "Yes",
+   "his_usd": 0.6,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:21 UTC",
+   "side": "BUY",
+   "title": "Will the Fed increase interest rates by 50+ bps after the June 2027 meeting?",
+   "outcome": "Yes",
+   "his_usd": 0.4,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:27 UTC",
+   "side": "BUY",
+   "title": "Will Kai Cenat finish his Marvel movie marathon by December 12?",
+   "outcome": "Yes",
+   "his_usd": 2.71,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:28 UTC",
+   "side": "BUY",
+   "title": "Will Team Liquid win DreamLeague Season 30?",
+   "outcome": "No",
+   "his_usd": 1.2,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:29 UTC",
+   "side": "BUY",
+   "title": "Will the next GPT Sol model (6.3+) be released on December 24, 2026?",
+   "outcome": "Yes",
+   "his_usd": 0.45,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:29 UTC",
+   "side": "BUY",
+   "title": "Will the next GPT Sol model (6.3+) be released on December 21, 2026?",
+   "outcome": "Yes",
+   "his_usd": 0.3,
    "reason": "copy would be under $0.01 (his trade too small)"
   }
  ],

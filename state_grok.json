@@ -1,9 +1,9 @@
 {
  "started": 1796568303,
- "updated": "2026-12-09 19:18 UTC",
- "equity": 1000.0,
+ "updated": "2026-12-09 19:30 UTC",
+ "equity": 1000.01,
  "return_pct": 0.0,
- "cash": 997.49,
+ "cash": 996.55,
  "config": {
   "mode": "grok",
   "ai_model": "",
@@ -1614,6 +1614,12 @@
    "time": "2026-12-09 19:16 UTC",
    "equity": 1000.0,
    "cash": 997.49
+  },
+  {
+   "ts": 1796844498,
+   "time": "2026-12-09 19:28 UTC",
+   "equity": 1000.01,
+   "cash": 996.55
   }
  ],
  "errors": [
@@ -1623,25 +1629,25 @@
  ],
  "grok_calls": {
   "2026-12-08": 6,
-  "2026-12-09": 3
+  "2026-12-09": 4
  },
  "open_positions": 2,
  "open_orders": 0,
  "reserved_in_orders": 0,
- "positions_value": 2.52,
+ "positions_value": 3.45,
  "positions": {
   "54892629532396715672060844552184409083592827625930470370999146720346626910259": {
    "title": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
    "outcome": "No",
    "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-january-2027-meeting-20260729233815503",
    "condition_id": "0xfd0fb47daa40f79ed1bd8a0645d028c4583391b70860e4447f93b3b9fe797865",
-   "shares": 1.706856917313867,
-   "cost": 1.693202061975356,
-   "avg_price": 0.992,
+   "shares": 2.6463777958886374,
+   "cost": 2.626146294400103,
+   "avg_price": 0.9923550214485756,
    "opened": "2026-12-08 06:07 UTC",
-   "mark": 0.9915,
-   "value": 1.6923,
-   "upnl": -0.0009
+   "mark": 0.9925,
+   "value": 2.6265,
+   "upnl": 0.0004
   },
   "17037715451587457598270390992151934195448806241696976473961259598235638233970": {
    "title": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
@@ -1658,23 +1664,29 @@
   }
  },
  "stats": {
-  "buys": 2,
+  "buys": 3,
   "sells": 0,
   "resolved": 0,
-  "bought_usd": 2.513,
+  "bought_usd": 3.4459,
   "sold_usd": 0.0,
   "realized_pnl": 0.0,
   "slippage_sum_c": 0.2,
-  "delay_sum_min": 3.2,
-  "below_real_min": 1,
-  "avg_slippage_c": 0.1,
-  "avg_delay_min": 1.6
+  "delay_sum_min": 3.4,
+  "below_real_min": 2,
+  "avg_slippage_c": 0.067,
+  "avg_delay_min": 1.13
  },
  "daily": {
   "2026-12-08": {
    "buys": 2,
    "sells": 0,
    "bought_usd": 2.513,
+   "realized_pnl": 0.0
+  },
+  "2026-12-09": {
+   "buys": 1,
+   "sells": 0,
+   "bought_usd": 0.9329,
    "realized_pnl": 0.0
   }
  },
@@ -1717,6 +1729,26 @@
    "grok_reason": "A 50+ bp Fed hike at the December meeting is very unlikely, and the ask is 99.3c, so upside is about 0.7c. I did not search, so this is based on priors. Small size.",
    "grok_conf": "medium",
    "grok_prob": 0.995,
+   "grok_mult": 0.5
+  },
+  {
+   "time": "2026-12-09 19:22 UTC",
+   "his_time": "2026-12-09 19:22 UTC",
+   "delay_min": 0.2,
+   "side": "BUY",
+   "title": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
+   "outcome": "No",
+   "his_price": 0.993,
+   "our_price": 0.993,
+   "slippage_c": 0.0,
+   "his_usd": 741.82,
+   "pct_of_his_book": 0.0933,
+   "our_usd": 0.9329,
+   "shares": 0.9395,
+   "below_real_min": true,
+   "grok_reason": "A 50+ bp Fed cut in January 2027 is very unlikely, but the 99.3c price leaves ~0.7c upside and the tail risk is real. I did no searches, so this is sized small.",
+   "grok_conf": "medium",
+   "grok_prob": 0.99,
    "grok_mult": 0.5
   }
  ],
