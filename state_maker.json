@@ -1,9 +1,9 @@
 {
  "started": 1796843178,
- "updated": "2026-12-09 19:06 UTC",
- "equity": 1000.0,
- "return_pct": 0.0,
- "cash": 1000.0,
+ "updated": "2026-12-09 19:18 UTC",
+ "equity": 999.98,
+ "return_pct": -0.0,
+ "cash": 995.61,
  "config": {
   "mode": "maker",
   "ai_model": null,
@@ -18,30 +18,286 @@
    "time": "2026-12-09 19:06 UTC",
    "equity": 1000.0,
    "cash": 1000.0
+  },
+  {
+   "ts": 1796843779,
+   "time": "2026-12-09 19:16 UTC",
+   "equity": 999.99,
+   "cash": 995.92
   }
  ],
  "errors": [],
  "grok_calls": null,
- "open_positions": 0,
- "open_orders": 0,
- "reserved_in_orders": 0,
- "positions_value": 0,
- "positions": {},
+ "open_positions": 4,
+ "open_orders": 6,
+ "reserved_in_orders": 0.4866,
+ "positions_value": 3.88,
+ "positions": {
+  "13707761272063185033084273997321282553232999497653452620386294915179257041056": {
+   "title": "Will there be no head of state of Venezuela end of 2026?",
+   "outcome": "No",
+   "slug": "will-there-be-no-head-of-state-of-venezuela-end-of-2026",
+   "condition_id": "0xf752269473fe416c87c8da63dd21c74581cbe3f3920cc904b0d59cbdfa173ef7",
+   "shares": 3.790363041855717,
+   "cost": 3.77899195273015,
+   "avg_price": 0.9970000000000001,
+   "opened": "2026-12-09 19:12 UTC",
+   "mark": 0.9965,
+   "value": 3.7771,
+   "upnl": -0.0019
+  },
+  "477689681663747926000919682584519395592002465948462647493097352387585114112": {
+   "title": "Will Perplexity be acquired or acquihired before 2028?",
+   "outcome": "Yes",
+   "slug": "will-perplexity-be-acquired-or-acquihired-before-2028",
+   "condition_id": "0x010e5cdf0db044dce3f58df8610cb1af9e000000000000000000000000000000",
+   "shares": 0.4176061372532021,
+   "cost": 0.09604941156823649,
+   "avg_price": 0.23,
+   "opened": "2026-12-09 19:12 UTC",
+   "mark": 0.205,
+   "value": 0.0856,
+   "upnl": -0.0104
+  },
+  "8274100872376655442986236641319445198665645644608327236790990579918419075434": {
+   "title": "Will Russia capture all of Dobropillia by March 31, 2027?",
+   "outcome": "Yes",
+   "slug": "will-russia-capture-all-of-dobropillia-by-march-31-2027",
+   "condition_id": "0xb323f6d6198f4c1c6122860e559d74f958bcc8a94c7fb9158eb4f0f1a202e7b5",
+   "shares": 0.25180416518864457,
+   "cost": 0.015108249911318674,
+   "avg_price": 0.06,
+   "opened": "2026-12-09 19:18 UTC",
+   "mark": 0.045,
+   "value": 0.0113,
+   "upnl": -0.0038
+  },
+  "2526724473459508700730317454449623492019754637050593555508792407796018051974": {
+   "title": "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?",
+   "outcome": "No",
+   "slug": "will-the-peak-roni-for-the-202627-el-nino-be-at-least-2pt25-but-below-2pt5",
+   "condition_id": "0x3a311da04811ff7c8e003f14cd0ea80a7b95b51812b604228866874e3cd002bd",
+   "shares": 0.024743858982597913,
+   "cost": 0.010144982182865143,
+   "avg_price": 0.41,
+   "opened": "2026-12-09 19:10 UTC",
+   "mark": 0.405,
+   "value": 0.01,
+   "upnl": -0.0001
+  }
+ },
  "stats": {
-  "buys": 0,
+  "buys": 4,
   "sells": 0,
   "resolved": 0,
-  "bought_usd": 0.0,
+  "bought_usd": 3.9002,
   "sold_usd": 0.0,
   "realized_pnl": 0.0,
-  "slippage_sum_c": 0.0,
-  "delay_sum_min": 0.0,
-  "below_real_min": 0,
-  "avg_slippage_c": null,
-  "avg_delay_min": null
+  "slippage_sum_c": -3.0,
+  "delay_sum_min": 5.4,
+  "below_real_min": 3,
+  "avg_slippage_c": -0.75,
+  "avg_delay_min": 1.35
  },
- "daily": {},
- "trades": [],
- "skipped": [],
+ "daily": {
+  "2026-12-09": {
+   "buys": 4,
+   "sells": 0,
+   "bought_usd": 3.9002,
+   "realized_pnl": 0.0
+  }
+ },
+ "trades": [
+  {
+   "time": "2026-12-09 19:10 UTC",
+   "his_time": "2026-12-09 19:08 UTC",
+   "delay_min": 1.7,
+   "side": "BUY",
+   "title": "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?",
+   "outcome": "No",
+   "his_price": 0.41,
+   "our_price": 0.41,
+   "slippage_c": 0.0,
+   "his_usd": 4.1,
+   "pct_of_his_book": 0.001,
+   "our_usd": 0.0101,
+   "shares": 0.0247,
+   "fill": "taker (ask at or below his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 19:12 UTC",
+   "his_time": "2026-12-09 19:11 UTC",
+   "delay_min": 1.2,
+   "side": "BUY",
+   "title": "Will Perplexity be acquired or acquihired before 2028?",
+   "outcome": "Yes",
+   "his_price": 0.26,
+   "our_price": 0.23,
+   "slippage_c": -3.0,
+   "his_usd": 39.0,
+   "pct_of_his_book": 0.0096,
+   "our_usd": 0.096,
+   "shares": 0.4176,
+   "fill": "taker (ask at or below his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 19:12 UTC",
+   "his_time": "2026-12-09 19:11 UTC",
+   "delay_min": 0.8,
+   "side": "BUY",
+   "title": "Will there be no head of state of Venezuela end of 2026?",
+   "outcome": "No",
+   "his_price": 0.997,
+   "our_price": 0.997,
+   "slippage_c": 0.0,
+   "his_usd": 1534.43,
+   "pct_of_his_book": 0.3779,
+   "our_usd": 3.779,
+   "shares": 3.7904,
+   "fill": "taker (ask at or below his price)",
+   "below_real_min": false
+  },
+  {
+   "time": "2026-12-09 19:18 UTC",
+   "his_time": "2026-12-09 19:16 UTC",
+   "delay_min": 1.7,
+   "side": "BUY",
+   "title": "Will Russia capture all of Dobropillia by March 31, 2027?",
+   "outcome": "Yes",
+   "his_price": 0.06,
+   "our_price": 0.06,
+   "slippage_c": 0.0,
+   "his_usd": 6.0,
+   "pct_of_his_book": 0.0015,
+   "our_usd": 0.0151,
+   "shares": 0.2518,
+   "fill": "taker (ask at or below his price)",
+   "below_real_min": true
+  }
+ ],
+ "skipped": [
+  {
+   "time": "2026-12-09 19:07 UTC",
+   "side": "BUY",
+   "title": "Will \"Salish's 12 Games of Christmas: Season 1\" be the top global Netflix show this week?",
+   "outcome": "Yes",
+   "his_usd": 0.99,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:07 UTC",
+   "side": "BUY",
+   "title": "Will \"George Michael: The Faith Tour\" Opening Weekend Box Office be between 4m and 5m?",
+   "outcome": "Yes",
+   "his_usd": 3.0,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:08 UTC",
+   "side": "BUY",
+   "title": "Will Xiaomi have the best Chinese AI model at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 3.78,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:08 UTC",
+   "side": "BUY",
+   "title": "Will there be exactly 0 confirmed VEI 4 or higher volcanic eruptions worldwide in 2027?",
+   "outcome": "Yes",
+   "his_usd": 0.09,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:10 UTC",
+   "side": "BUY",
+   "title": "Will DeepSeek be the third-best Chinese AI company at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 1.8,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:10 UTC",
+   "side": "BUY",
+   "title": "Will Xiaomi be the third-best Chinese AI company at the end of February 2027?",
+   "outcome": "Yes",
+   "his_usd": 2.2,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:11 UTC",
+   "side": "BUY",
+   "title": "Will Perplexity be acquired or acquihired before 2028?",
+   "outcome": "Yes",
+   "his_usd": 3.85,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:12 UTC",
+   "side": "BUY",
+   "title": "Will Manchester City finish in the top 6 of the 2026-27 English Premier League season?",
+   "outcome": "Yes",
+   "his_usd": 2.84,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:14 UTC",
+   "side": "BUY",
+   "title": "Will Marco Rubio replace Pete Hegseth as Secretary of Defense by December 31, 2027?",
+   "outcome": "Yes",
+   "his_usd": 1.52,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:15 UTC",
+   "side": "BUY",
+   "title": "Will Lewis Hamilton win the 2026 Action of the Year?",
+   "outcome": "Yes",
+   "his_usd": 0.1,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:17 UTC",
+   "side": "BUY",
+   "title": "Next Gemini Carbon (4.1+) released by December 31, 2026?",
+   "outcome": "Yes",
+   "his_usd": 0.66,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:17 UTC",
+   "side": "BUY",
+   "title": "Will Robert Aramayo be nominated for Best Actor at the 99th Academy Awards?",
+   "outcome": "Yes",
+   "his_usd": 0.34,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:18 UTC",
+   "side": "BUY",
+   "title": "Will the Fed decrease interest rates by 50+ bps after the June 2027 meeting?",
+   "outcome": "Yes",
+   "his_usd": 0.41,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:18 UTC",
+   "side": "BUY",
+   "title": "Will the Fed decrease interest rates by 25 bps after the June 2027 meeting?",
+   "outcome": "Yes",
+   "his_usd": 0.76,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:18 UTC",
+   "side": "BUY",
+   "title": "Will the Fed increase interest rates by 50+ bps after the June 2027 meeting?",
+   "outcome": "Yes",
+   "his_usd": 0.41,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  }
+ ],
  "closed": []
 }
