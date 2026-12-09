@@ -116,6 +116,9 @@ def record_trade(s, tr, log=True):
         st["sells"] += 1; day["sells"] += 1; st["sold_usd"] += usd
     elif side == "RESOLVED":
         st["resolved"] += 1
+    elif side == "MERGE":
+        st["merges"] = st.get("merges", 0) + 1
+        st["merged_usd"] = st.get("merged_usd", 0.0) + usd
     pnl = float(tr.get("pnl") or 0)
     st["realized_pnl"] += pnl
     day["realized_pnl"] = round(day["realized_pnl"] + pnl, 4)
@@ -179,7 +182,8 @@ def v1_row(t):
 
 def his_trades_since(ts):
     out, cursor = [], None
-    params = {"user": TARGET, "type": "TRADE", "limit": 1000, "start": ts,
+    # MERGE = he turns YES+NO pairs back into $1; mirrored so our cash is freed the same way
+    params = {"user": TARGET, "type": "TRADE,MERGE", "limit": 1000, "start": ts,
               "sort_by": "TIMESTAMP", "sort_direction": "ASC"}
     for _ in range(5):   # max 5,000 trades per run; the rest are picked up next run
         page = get(f"{DATA}/v2/activity", {**params, "cursor": cursor} if cursor else params)
@@ -278,7 +282,13 @@ def resolutions(assets, chunk=40):
     assets, out = [str(a) for a in assets], {}
     for i in range(0, len(assets), chunk):
         part = assets[i:i + chunk]
-        markets = get(f"{GAMMA}/markets", [("clob_token_ids", a) for a in part] + [("limit", 500)])
+        # Gamma leaves closed markets out unless closed=true is asked for explicitly.
+        # A failing batch is skipped; its positions are checked again next time.
+        try:
+            markets = get(f"{GAMMA}/markets", [("clob_token_ids", a) for a in part] +
+                          [("closed", "true"), ("limit", 500)])
+        except Exception:
+            continue
         for m in markets or []:
             if not m.get("closed"):
                 continue
@@ -293,10 +303,21 @@ def resolutions(assets, chunk=40):
 
 
 # ---------- grok ----------
+AI_LIMIT_PAUSE_S = 3600
+
+
 def grok_budget_ok(s):
     day = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     g = s.setdefault("grok_calls", {})
-    return g.get(day, 0) < MAX_GROK_CALLS_PER_DAY
+    return g.get(day, 0) < MAX_GROK_CALLS_PER_DAY and now_ts() >= s.get("ai_paused_until", 0)
+
+
+def note_ai_error(s, e):
+    """Plan usage limit hit -> stop calling Claude for an hour instead of failing every signal."""
+    if "limit" in str(e).lower():
+        s["ai_paused_until"] = now_ts() + AI_LIMIT_PAUSE_S
+        return True
+    return False
 
 
 def ask_grok(s, payload):
@@ -381,6 +402,8 @@ def grok_review(s, marks):
                         close(s, a, "Claude exit: " + str(d.get("reason")))
         except Exception as e:
             s["errors"].append(f"{iso(now_ts())} claude review {p['title']}: {e}")
+            if note_ai_error(s, e):
+                break
 
 
 # ---------- logic ----------
@@ -414,11 +437,14 @@ def handle_buy(s, t, his_value, marks):
         if not AI_KEY:
             return skip(s, t, "Claude: no CLAUDE_CODE_OAUTH_TOKEN set")
         if not grok_budget_ok(s):
-            return skip(s, t, "Claude: daily call budget used")
+            return skip(s, t, "Claude: paused after plan usage limit"
+                        if now_ts() < s.get("ai_paused_until", 0) else "Claude: daily call budget used")
         try:
             grok = grok_signal(s, t, pct, eq)
         except Exception as e:
             s["errors"].append(f"{iso(now_ts())} claude {t.get('title')}: {e}")
+            if note_ai_error(s, e):
+                return skip(s, t, "Claude: plan usage limit reached (paused 1h)")
             return skip(s, t, "Claude: API error")
         if grok.get("action") != "COPY":
             return skip(s, t, f"Claude SKIP ({grok.get('confidence')}): {grok.get('reason')}")
@@ -484,6 +510,30 @@ def handle_sell(s, t):
         close(s, asset, "mirrored his exit")
 
 
+def handle_merge(s, t):
+    """He merged YES+NO pairs of a market into $1 each: merge all complete pairs we hold there."""
+    cond = t.get("conditionId")
+    held = [(a, p) for a, p in s["positions"].items() if p.get("condition_id") == cond]
+    if len({a for a, _ in held}) < 2:
+        return                       # we hold only one side: nothing to merge
+    n = min(p["shares"] for _, p in held)
+    if n <= 0:
+        return
+    cost_part = 0.0
+    for a, p in held:
+        c = p["avg_price"] * n
+        cost_part += c
+        p["shares"] -= n
+        p["cost"] -= c
+    s["cash"] += n
+    record_trade(s, {"time": iso(now_ts()), "his_time": iso(int(t["timestamp"])), "side": "MERGE",
+                     "title": t.get("title"), "outcome": "YES+NO", "our_price": 1.0,
+                     "our_usd": round(n, 4), "pnl": round(n - cost_part, 4), "shares": round(n, 4)})
+    for a, p in held:
+        if p["shares"] < 1e-6:
+            close(s, a, "merged into $1 (mirrored his merge)")
+
+
 def close(s, asset, reason, payout=None):
     p = s["positions"].pop(asset)
     if payout is not None and p["shares"] > 0:
@@ -509,7 +559,9 @@ def run():
                 continue
             s["seen"].append(key)
             try:
-                if t.get("side") == "BUY":
+                if t.get("type") == "MERGE":
+                    handle_merge(s, t)
+                elif t.get("side") == "BUY":
                     handle_buy(s, t, his_value, marks)
                 elif t.get("side") == "SELL":
                     handle_sell(s, t)
