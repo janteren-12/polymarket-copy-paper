@@ -23,11 +23,12 @@ MAX_MARKET_PCT = 0.15
 # "copy" = blind copy, "grok" = the AI-decided portfolio. It now runs on Claude, not Grok.
 # The mode name and the *_grok.json file names stay so the external 2-day report keeps working.
 MODE = os.environ.get("MODE", "copy")
-MIN_HIS_TRADE_USD = float(os.environ.get("MIN_HIS_TRADE_USD") or ("0" if MODE == "copy" else "500"))
+# "maker" = limit orders at his price, filled only when real trades reach that price.
+MIN_HIS_TRADE_USD = float(os.environ.get("MIN_HIS_TRADE_USD") or ("500" if MODE == "grok" else "0"))
 MIN_ORDER_USD = float(os.environ.get("MIN_ORDER_USD") or "0.01")
 REAL_MIN_ORDER_USD = 1.0
 HERE = os.path.dirname(os.path.abspath(__file__))
-SUFFIX = "" if MODE == "copy" else "_grok"
+SUFFIX = {"copy": "", "grok": "_grok", "maker": "_maker"}[MODE]
 # book = full internal ledger (changes only on trades); state = compact summary for the
 # dashboard and the 2-day report; logs = complete trade history, one JSON line per trade.
 BOOK_FILE = os.environ.get("BOOK_FILE", os.path.join(HERE, f"book{SUFFIX}.json"))
@@ -38,6 +39,7 @@ KEEP_RECENT = 300                 # trades / skips / closes kept in book + summa
 TOP_POSITIONS = 100               # positions shown in the summary
 RESOLUTION_CHECK_S = 1800         # how often open positions are checked for resolution
 EQUITY_POINT_S = 600              # at most one equity-history point per 10 minutes
+ORDER_TTL_S = 6 * 3600            # maker mode: unfilled limit orders expire after 6 hours
 # Claude runs through the Claude Code CLI (`claude -p`) on the user's Claude plan.
 # Credential: CLAUDE_CODE_OAUTH_TOKEN from `claude setup-token` (no paid API key needed).
 AI_KEY = os.environ.get("CLAUDE_CODE_OAUTH_TOKEN") or os.environ.get("ANTHROPIC_API_KEY", "")
@@ -137,6 +139,8 @@ def summary(s):
                                   "equity_history", "errors", "grok_calls")} | {
         "cash": round(s["cash"], 2),
         "open_positions": len(pos),
+        "open_orders": len(s.get("orders", [])),
+        "reserved_in_orders": round(reserved(s), 4),
         "positions_value": round(sum(p.get("value") or 0 for _, p in pos), 2),
         "positions": dict(pos[:TOP_POSITIONS]),
         "stats": {**{k: round(v, 4) if isinstance(v, float) else v for k, v in st.items()},
@@ -407,12 +411,18 @@ def grok_review(s, marks):
 
 
 # ---------- logic ----------
+def reserved(s, condition_id=None):
+    return sum(o["usd_left"] for o in s.get("orders", [])
+               if condition_id is None or o["condition_id"] == condition_id)
+
+
 def equity(s, marks):
-    return s["cash"] + sum(p["shares"] * marks.get(a, p["avg_price"]) for a, p in s["positions"].items())
+    return (s["cash"] + reserved(s) +
+            sum(p["shares"] * marks.get(a, p["avg_price"]) for a, p in s["positions"].items()))
 
 
 def market_exposure(s, condition_id, marks):
-    return sum(p["shares"] * marks.get(a, p["avg_price"])
+    return reserved(s, condition_id) + sum(p["shares"] * marks.get(a, p["avg_price"])
                for a, p in s["positions"].items() if p["condition_id"] == condition_id)
 
 
@@ -456,18 +466,14 @@ def handle_buy(s, t, his_value, marks):
                   "15% market cap reached" if room < MIN_ORDER_USD else
                   f"copy would be under ${MIN_ORDER_USD} (his trade too small)")
         return skip(s, t, reason)
+    if MODE == "maker":
+        return place_order(s, t, usd, pct, his_usd)
     shares, avg = fill_buy(asset, usd)
     if not shares:
         return skip(s, t, "no liquidity in orderbook")
     cost = shares * avg
     s["cash"] -= cost
-    p = s["positions"].setdefault(asset, {"title": t.get("title"), "outcome": t.get("outcome"),
-                                          "slug": t.get("slug"), "condition_id": cond,
-                                          "shares": 0.0, "cost": 0.0, "avg_price": 0.0,
-                                          "opened": iso(now_ts())})
-    p["shares"] += shares
-    p["cost"] += cost
-    p["avg_price"] = p["cost"] / p["shares"]
+    add_position(s, asset, t.get("title"), t.get("outcome"), t.get("slug"), cond, shares, cost)
     tr = {"time": iso(now_ts()), "his_time": iso(int(t["timestamp"])),
           "delay_min": round((now_ts() - int(t["timestamp"])) / 60, 1),
           "side": "BUY", "title": t.get("title"), "outcome": t.get("outcome"),
@@ -480,6 +486,110 @@ def handle_buy(s, t, his_value, marks):
         tr.update({"grok_reason": grok.get("reason"), "grok_conf": grok.get("confidence"),
                    "grok_prob": grok.get("probability"), "grok_mult": grok.get("size_multiplier")})
     record_trade(s, tr)
+
+
+def add_position(s, asset, title, outcome, slug, cond, shares, cost):
+    p = s["positions"].setdefault(asset, {"title": title, "outcome": outcome, "slug": slug,
+                                          "condition_id": cond, "shares": 0.0, "cost": 0.0,
+                                          "avg_price": 0.0, "opened": iso(now_ts())})
+    p["shares"] += shares
+    p["cost"] += cost
+    p["avg_price"] = p["cost"] / p["shares"]
+
+
+def maker_fill(s, o, shares, price, how):
+    """Fill part of a resting order: shares at `price`, paid from the order's reserved cash."""
+    shares = min(shares, o["usd_left"] / price)
+    if shares <= 0:
+        return
+    cost = shares * price
+    o["usd_left"] -= cost
+    add_position(s, o["asset"], o["title"], o["outcome"], o["slug"], o["condition_id"], shares, cost)
+    record_trade(s, {"time": iso(now_ts()), "his_time": iso(o["his_ts"]),
+                     "delay_min": round((now_ts() - o["his_ts"]) / 60, 1),
+                     "side": "BUY", "title": o["title"], "outcome": o["outcome"],
+                     "his_price": o["limit"], "our_price": round(price, 4),
+                     "slippage_c": round((price - o["limit"]) * 100, 2),
+                     "his_usd": o["his_usd"], "pct_of_his_book": o["pct"],
+                     "our_usd": round(cost, 4), "shares": round(shares, 4), "fill": how,
+                     "below_real_min": cost < REAL_MIN_ORDER_USD})
+
+
+def place_order(s, t, usd, pct, his_usd):
+    """Limit buy at his price. Fills now against asks at or below it; the rest rests."""
+    o = {"asset": str(t["asset"]), "condition_id": t.get("conditionId"), "title": t.get("title"),
+         "outcome": t.get("outcome"), "slug": t.get("slug"), "limit": float(t.get("price", 0)),
+         "usd_left": usd, "placed": now_ts(), "checked": now_ts(), "his_ts": int(t["timestamp"]),
+         "his_usd": round(his_usd, 2), "pct": round(pct * 100, 4)}
+    if o["limit"] <= 0:
+        return skip(s, t, "no price")
+    s["cash"] -= usd
+    asks = sorted(book(o["asset"]).get("asks", []), key=lambda a: float(a["price"]))
+    for a in asks:
+        price = float(a["price"])
+        if price > o["limit"] + 1e-9 or o["usd_left"] < 1e-6:
+            break
+        maker_fill(s, o, float(a["size"]), price, "taker (ask at or below his price)")
+    if o["usd_left"] >= 1e-6:
+        s.setdefault("orders", []).append(o)
+
+
+def process_orders(s):
+    """Fill resting orders from real trades since they were placed; expire old ones."""
+    orders = s.get("orders", [])
+    if not orders:
+        return
+    by_cond = {}
+    for o in orders:
+        by_cond.setdefault(o["condition_id"], []).append(o)
+    conds = list(by_cond)
+    for i in range(0, len(conds), 20):
+        part = conds[i:i + 20]
+        since = min(o["checked"] for c in part for o in by_cond[c])
+        trades, cursor = [], None
+        try:
+            for _ in range(5):
+                params = {"condition": ",".join(part), "start": since, "limit": 1000}
+                if cursor:
+                    params["cursor"] = cursor
+                r = get(f"{DATA}/v2/trades", params)
+                page = r.get("data") or []
+                trades += page
+                cursor = (r.get("pagination") or {}).get("next_cursor")
+                # newest first; stop once we reach trades older than the last check
+                if not cursor or not page or min(x["timestamp"] for x in page) < since:
+                    break
+        except Exception as e:
+            s["errors"].append(f"{iso(now_ts())} order fills: {e}")
+            continue
+        for tr in sorted(trades, key=lambda x: x["timestamp"]):
+            for o in sorted(by_cond.get(tr["condition_id"], []), key=lambda x: x["placed"]):
+                if o["usd_left"] < 1e-6 or tr["timestamp"] <= o["checked"] or tr["proxy_wallet"] == TARGET:
+                    continue
+                price, size = float(tr["price"]), float(tr["size"])
+                same = str(tr["token_id"]) == o["asset"]
+                # seller hits bids at <= our price, or a buyer of the other side pays >= 1 - our price
+                if (same and tr["side"] == "SELL" and price <= o["limit"] + 1e-9) or \
+                   (not same and tr["side"] == "BUY" and price >= 1 - o["limit"] - 1e-9):
+                    before = o["usd_left"]
+                    maker_fill(s, o, size, o["limit"], "maker (traded at his price)")
+                    size -= (before - o["usd_left"]) / o["limit"]
+                    if size <= 1e-9:
+                        break
+        for c in part:
+            for o in by_cond[c]:
+                o["checked"] = max(o["checked"], now_ts() - 5)
+    keep = []
+    for o in orders:
+        if o["usd_left"] < 1e-6:
+            continue
+        if now_ts() - o["placed"] >= ORDER_TTL_S:
+            s["cash"] += o["usd_left"]
+            st = s["stats"]
+            st["expired_orders"] = st.get("expired_orders", 0) + 1
+            continue
+        keep.append(o)
+    s["orders"] = keep
 
 
 def handle_sell(s, t):
@@ -568,6 +678,8 @@ def run():
             except Exception as e:
                 s["errors"].append(f"{iso(now_ts())} trade {t.get('title')}: {e}")
             s["last_ts"] = max(s["last_ts"], int(t["timestamp"]))
+        if MODE == "maker":
+            process_orders(s)
         # resolutions (batched, every RESOLUTION_CHECK_S)
         if s["positions"] and now_ts() - s.get("last_resolution_check", 0) >= RESOLUTION_CHECK_S:
             try:

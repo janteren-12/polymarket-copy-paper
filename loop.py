@@ -17,7 +17,7 @@ COMMIT_EVERY_S = int(os.environ.get("COMMIT_EVERY_S", "1800"))
 MIN_COMMIT_GAP_S = int(os.environ.get("MIN_COMMIT_GAP_S", "600"))
 MIN_MINUTES_TO_CHAIN = 30          # don't restart ourselves if we crashed early
 BOT_TIMEOUT_S = 25 * 60
-MODES = (("copy", "state.json"), ("grok", "state_grok.json"))
+MODES = (("copy", "state.json"), ("grok", "state_grok.json"), ("maker", "state_maker.json"))
 
 
 def sh(*cmd):
@@ -49,8 +49,9 @@ def run_bot(mode):
 
 
 def commit():
-    sh("git", "add", "book.json", "book_grok.json", "state.json", "state_grok.json",
-       "docs/data.json", "docs/data_grok.json", "logs")
+    sh("git", "add", "book.json", "book_grok.json", "book_maker.json",
+       "state.json", "state_grok.json", "state_maker.json",
+       "docs/data.json", "docs/data_grok.json", "docs/data_maker.json", "logs")
     if sh("git", "diff", "--cached", "--quiet").returncode == 0:
         return
     sh("git", "commit", "-m", "bot run " + time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()))
