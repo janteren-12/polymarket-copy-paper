@@ -1,9 +1,9 @@
 {
  "started": 1796843178,
- "updated": "2026-12-09 19:54 UTC",
- "equity": 1000.12,
+ "updated": "2026-12-09 20:04 UTC",
+ "equity": 1000.13,
  "return_pct": 0.01,
- "cash": 989.8,
+ "cash": 988.97,
  "config": {
   "mode": "maker",
   "ai_model": null,
@@ -42,14 +42,20 @@
    "time": "2026-12-09 19:48 UTC",
    "equity": 1000.09,
    "cash": 990.07
+  },
+  {
+   "ts": 1796846298,
+   "time": "2026-12-09 19:58 UTC",
+   "equity": 1000.15,
+   "cash": 989.69
   }
  ],
  "errors": [],
  "grok_calls": null,
- "open_positions": 9,
- "open_orders": 19,
- "reserved_in_orders": 2.1555,
- "positions_value": 8.16,
+ "open_positions": 12,
+ "open_orders": 22,
+ "reserved_in_orders": 2.3173,
+ "positions_value": 8.85,
  "positions": {
   "13707761272063185033084273997321282553232999497653452620386294915179257041056": {
    "title": "Will there be no head of state of Venezuela end of 2026?",
@@ -73,9 +79,9 @@
    "cost": 1.8658442611367434,
    "avg_price": 0.993,
    "opened": "2026-12-09 19:22 UTC",
-   "mark": 0.9925,
-   "value": 1.8649,
-   "upnl": -0.0009
+   "mark": 0.992,
+   "value": 1.864,
+   "upnl": -0.0018
   },
   "57215896395961892590587881975134811480859693216952469706292999050590981348372": {
    "title": "Will the Fed decrease interest rates by 50+ bps after the March 2027 meeting?",
@@ -86,9 +92,9 @@
    "cost": 1.1888838658844705,
    "avg_price": 0.99,
    "opened": "2026-12-09 19:26 UTC",
-   "mark": 0.99,
-   "value": 1.1889,
-   "upnl": 0.0
+   "mark": 0.9895,
+   "value": 1.1883,
+   "upnl": -0.0006
   },
   "919519105683663171649932106447606949216912894572873302545859215560991048193": {
    "title": "Will El Qanah SC win on 2026-12-09?",
@@ -99,9 +105,22 @@
    "cost": 0.8796011351594786,
    "avg_price": 0.8299999998,
    "opened": "2026-12-09 19:32 UTC",
-   "mark": 0.96,
-   "value": 1.0174,
-   "upnl": 0.1378
+   "mark": 0.9995,
+   "value": 1.0592,
+   "upnl": 0.1796
+  },
+  "11336635539871747467148539685152593565839196415939703623965568848361386577805": {
+   "title": "Will the Fed decrease interest rates by 25 bps after the March 2027 meeting?",
+   "outcome": "No",
+   "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-march-2027-meeting",
+   "condition_id": "0x8139036a2e0b369bc65e1f85c7857e22b0b9345964f1fa225b772a82f555c0b5",
+   "shares": 0.6395781563071473,
+   "cost": 0.6216699679305472,
+   "avg_price": 0.972,
+   "opened": "2026-12-09 20:00 UTC",
+   "mark": 0.969,
+   "value": 0.6198,
+   "upnl": -0.0019
   },
   "902631441537228627174110371170577772229357024390785064370266331627615420416": {
    "title": "Will Apple acquire or acquihire an AI lab before 2028?",
@@ -138,9 +157,22 @@
    "cost": 0.042829746278151955,
    "avg_price": 0.84,
    "opened": "2026-12-09 19:30 UTC",
-   "mark": 0.9995,
-   "value": 0.051,
-   "upnl": 0.0082
+   "mark": 0.84,
+   "value": 0.0428,
+   "upnl": -0.0
+  },
+  "68841043137419682742407917950323128757425564408860523030307999893432460743024": {
+   "title": "SpaceX Starship fully reusable before 2027?",
+   "outcome": "Yes",
+   "slug": "spacex-starship-fully-reusable-before-2027",
+   "condition_id": "0x0a1b551058f78174cf64ed9d61edb103a76c4df88232ee1188dbc9e390896e7d",
+   "shares": 0.05026832285032127,
+   "cost": 0.025387077065975497,
+   "avg_price": 0.5050313124941117,
+   "opened": "2026-12-09 19:58 UTC",
+   "mark": 0.45,
+   "value": 0.0226,
+   "upnl": -0.0028
   },
   "8274100872376655442986236641319445198665645644608327236790990579918419075434": {
    "title": "Will Russia capture all of Dobropillia by March 31, 2027?",
@@ -154,6 +186,19 @@
    "mark": 0.05,
    "value": 0.0126,
    "upnl": -0.0025
+  },
+  "529807504135448924233966920800483323302313047984854604852537747837210853377": {
+   "title": "Israel military action against Lebanon on December 6?",
+   "outcome": "No",
+   "slug": "israel-military-action-against-lebanon-on-december-6",
+   "condition_id": "0x012bdc4487bae5ddfc6ddb3aac787959c6000000000000000000000000000000",
+   "shares": 2.491243814891439,
+   "cost": 0.02491243814891439,
+   "avg_price": 0.01,
+   "opened": "2026-12-09 20:02 UTC",
+   "mark": 0.005,
+   "value": 0.0125,
+   "upnl": -0.0124
   },
   "2526724473459508700730317454449623492019754637050593555508792407796018051974": {
    "title": "Will the peak RONI for the 2026–27 El Niño be at least 2.25 but below 2.5?",
@@ -170,23 +215,23 @@
   }
  },
  "stats": {
-  "buys": 9,
+  "buys": 14,
   "sells": 0,
   "resolved": 0,
-  "bought_usd": 8.0437,
+  "bought_usd": 8.7158,
   "sold_usd": 0.0,
   "realized_pnl": 0.0,
   "slippage_sum_c": -7.0,
-  "delay_sum_min": 14.1,
-  "below_real_min": 6,
-  "avg_slippage_c": -0.778,
-  "avg_delay_min": 1.57
+  "delay_sum_min": 52.3,
+  "below_real_min": 11,
+  "avg_slippage_c": -0.5,
+  "avg_delay_min": 3.74
  },
  "daily": {
   "2026-12-09": {
-   "buys": 9,
+   "buys": 14,
    "sells": 0,
-   "bought_usd": 8.0437,
+   "bought_usd": 8.7158,
    "realized_pnl": 0.0
   }
  },
@@ -342,6 +387,91 @@
    "our_usd": 0.8796,
    "shares": 1.0598,
    "fill": "maker (traded at his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 19:58 UTC",
+   "his_time": "2026-12-09 19:26 UTC",
+   "delay_min": 32.0,
+   "side": "BUY",
+   "title": "SpaceX Starship fully reusable before 2027?",
+   "outcome": "Yes",
+   "his_price": 0.51,
+   "our_price": 0.51,
+   "slippage_c": 0.0,
+   "his_usd": 5.1,
+   "pct_of_his_book": 0.0013,
+   "our_usd": 0.0129,
+   "shares": 0.0253,
+   "fill": "maker (traded at his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 20:00 UTC",
+   "his_time": "2026-12-09 19:58 UTC",
+   "delay_min": 2.1,
+   "side": "BUY",
+   "title": "SpaceX Starship fully reusable before 2027?",
+   "outcome": "Yes",
+   "his_price": 0.5,
+   "our_price": 0.5,
+   "slippage_c": 0.0,
+   "his_usd": 5.0,
+   "pct_of_his_book": 0.0012,
+   "our_usd": 0.0125,
+   "shares": 0.025,
+   "fill": "taker (ask at or below his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 20:00 UTC",
+   "his_time": "2026-12-09 19:59 UTC",
+   "delay_min": 0.4,
+   "side": "BUY",
+   "title": "Will the Fed decrease interest rates by 25 bps after the March 2027 meeting?",
+   "outcome": "No",
+   "his_price": 0.9719999999,
+   "our_price": 0.972,
+   "slippage_c": 0.0,
+   "his_usd": 248.9,
+   "pct_of_his_book": 0.0622,
+   "our_usd": 0.6217,
+   "shares": 0.6396,
+   "fill": "taker (ask at or below his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 20:02 UTC",
+   "his_time": "2026-12-09 20:00 UTC",
+   "delay_min": 1.9,
+   "side": "BUY",
+   "title": "Israel military action against Lebanon on December 6?",
+   "outcome": "No",
+   "his_price": 0.01,
+   "our_price": 0.01,
+   "slippage_c": 0.0,
+   "his_usd": 5.0,
+   "pct_of_his_book": 0.0012,
+   "our_usd": 0.0125,
+   "shares": 1.2456,
+   "fill": "taker (ask at or below his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-09 20:02 UTC",
+   "his_time": "2026-12-09 20:00 UTC",
+   "delay_min": 1.8,
+   "side": "BUY",
+   "title": "Israel military action against Lebanon on December 6?",
+   "outcome": "No",
+   "his_price": 0.01,
+   "our_price": 0.01,
+   "slippage_c": 0.0,
+   "his_usd": 5.0,
+   "pct_of_his_book": 0.0012,
+   "our_usd": 0.0125,
+   "shares": 1.2456,
+   "fill": "taker (ask at or below his price)",
    "below_real_min": true
   }
  ],
@@ -664,6 +794,62 @@
    "title": "Will Canaletto's pair of Venice views sell for less than £4m at auction?",
    "outcome": "Yes",
    "his_usd": 0.08,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:56 UTC",
+   "side": "BUY",
+   "title": "Will Lyndsey Brunette win the 2027 Wisconsin Supreme Court election?",
+   "outcome": "Yes",
+   "his_usd": 3.59,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:56 UTC",
+   "side": "BUY",
+   "title": "Will Lyndsey Brunette win the 2027 Wisconsin Supreme Court election?",
+   "outcome": "Yes",
+   "his_usd": 0.05,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:56 UTC",
+   "side": "BUY",
+   "title": "Will Lyndsey Brunette win the 2027 Wisconsin Supreme Court election?",
+   "outcome": "Yes",
+   "his_usd": 0.0,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:56 UTC",
+   "side": "BUY",
+   "title": "Will Lyndsey Brunette win the 2027 Wisconsin Supreme Court election?",
+   "outcome": "Yes",
+   "his_usd": 0.6,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:56 UTC",
+   "side": "BUY",
+   "title": "Israel military action against Lebanon on December 9?",
+   "outcome": "Yes",
+   "his_usd": 2.49,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 19:58 UTC",
+   "side": "BUY",
+   "title": "Will XRP reach $1.00 by December 31, 2026?",
+   "outcome": "Yes",
+   "his_usd": 4.0,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-09 20:03 UTC",
+   "side": "BUY",
+   "title": "Will GPT Astra 6.3+ be released on December 31, 2026?",
+   "outcome": "Yes",
+   "his_usd": 0.06,
    "reason": "copy would be under $0.01 (his trade too small)"
   }
  ],
