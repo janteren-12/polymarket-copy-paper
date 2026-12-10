@@ -1,9 +1,9 @@
 {
  "started": 1796843178,
- "updated": "2026-12-10 22:35 UTC",
+ "updated": "2026-12-10 22:38 UTC",
  "equity": 1009.55,
  "return_pct": 0.96,
- "cash": 927.05,
+ "cash": 925.75,
  "config": {
   "mode": "maker",
   "ai_model": null,
@@ -936,14 +936,20 @@
    "time": "2026-12-10 22:27 UTC",
    "equity": 1009.67,
    "cash": 927.25
+  },
+  {
+   "ts": 1796942295,
+   "time": "2026-12-10 22:38 UTC",
+   "equity": 1009.55,
+   "cash": 925.75
   }
  ],
  "errors": [],
  "grok_calls": null,
- "open_positions": 399,
- "open_orders": 119,
- "reserved_in_orders": 8.8858,
- "positions_value": 73.62,
+ "open_positions": 396,
+ "open_orders": 121,
+ "reserved_in_orders": 10.5193,
+ "positions_value": 73.29,
  "positions": {
   "13887896800265966487014179943559375403384011039339488276489274832989862323735": {
    "title": "Will Avigdor Lieberman be the next Prime Minister of Israel?",
@@ -993,9 +999,9 @@
    "cost": 2.0146308178887686,
    "avg_price": 0.992,
    "opened": "2026-12-10 13:23 UTC",
-   "mark": 0.9935,
-   "value": 2.0177,
-   "upnl": 0.0031
+   "mark": 0.993,
+   "value": 2.0167,
+   "upnl": 0.0021
   },
   "54892629532396715672060844552184409083592827625930470370999146720346626910259": {
    "title": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
@@ -1045,9 +1051,22 @@
    "cost": 0.7394833509281837,
    "avg_price": 0.33128987375028507,
    "opened": "2026-12-10 03:10 UTC",
-   "mark": 0.362,
-   "value": 0.808,
-   "upnl": 0.0685
+   "mark": 0.3625,
+   "value": 0.8091,
+   "upnl": 0.0696
+  },
+  "95143949049440805515065120245245136072200903084986833252741074455111459269340": {
+   "title": "AI bubble burst in 2026?",
+   "outcome": "Yes",
+   "slug": "ai-industry-downturn-by-december-31-2026-857",
+   "condition_id": "0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168",
+   "shares": 1.2002274293428647,
+   "cost": 0.3374586148158454,
+   "avg_price": 0.28116222522976914,
+   "opened": "2026-12-09 22:48 UTC",
+   "mark": 0.631,
+   "value": 0.7573,
+   "upnl": 0.4198
   },
   "68824290388674385176467771482523926661374466006709550624998958447771606894467": {
    "title": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
@@ -1061,19 +1080,6 @@
    "mark": 0.58,
    "value": 0.7568,
    "upnl": 0.274
-  },
-  "95143949049440805515065120245245136072200903084986833252741074455111459269340": {
-   "title": "AI bubble burst in 2026?",
-   "outcome": "Yes",
-   "slug": "ai-industry-downturn-by-december-31-2026-857",
-   "condition_id": "0x857398c4502bc725fef7efb3cd503a30d3e18e486ab8173fdf505a76cf83b168",
-   "shares": 1.2002274293428647,
-   "cost": 0.3374586148158454,
-   "avg_price": 0.28116222522976914,
-   "opened": "2026-12-09 22:48 UTC",
-   "mark": 0.6265,
-   "value": 0.7519,
-   "upnl": 0.4144
   },
   "47079627474308693496697859753954750724173575134815366802696782970934247507441": {
    "title": "Will the 10-year Treasury yield dip below 4.7% before 2027?",
@@ -1192,19 +1198,6 @@
    "value": 0.5969,
    "upnl": 0.0165
   },
-  "14713701597531785363285242921554802863766458248624928982584330718530596245654": {
-   "title": "Will Resident Evil Requiem win Best Audio Design at the 2026 Game Awards?",
-   "outcome": "No",
-   "slug": "will-resident-evil-requiem-win-best-audio-design-at-the-2026-game-awards-1785857786740",
-   "condition_id": "0x0931c81483e0759af61320dacbab6df2129f9c341397fde1b30a9a82b909002e",
-   "shares": 0.6467700644254526,
-   "cost": 0.5735952672788364,
-   "avg_price": 0.8868611873500672,
-   "opened": "2026-12-10 05:56 UTC",
-   "mark": 0.9205,
-   "value": 0.5954,
-   "upnl": 0.0218
-  },
   "89336049972429862344053373334772190519624220966506218200611550587548734314222": {
    "title": "Will DeepSeek IPO by June 30, 2027?",
    "outcome": "No",
@@ -1217,6 +1210,19 @@
    "mark": 0.625,
    "value": 0.5934,
    "upnl": 0.1843
+  },
+  "14713701597531785363285242921554802863766458248624928982584330718530596245654": {
+   "title": "Will Resident Evil Requiem win Best Audio Design at the 2026 Game Awards?",
+   "outcome": "No",
+   "slug": "will-resident-evil-requiem-win-best-audio-design-at-the-2026-game-awards-1785857786740",
+   "condition_id": "0x0931c81483e0759af61320dacbab6df2129f9c341397fde1b30a9a82b909002e",
+   "shares": 0.6467700644254526,
+   "cost": 0.5735952672788364,
+   "avg_price": 0.8868611873500672,
+   "opened": "2026-12-10 05:56 UTC",
+   "mark": 0.9155,
+   "value": 0.5921,
+   "upnl": 0.0185
   },
   "63563009510989471204377539732457086916124654411092982704760023438039220215330": {
    "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
@@ -1387,6 +1393,19 @@
    "value": 0.4849,
    "upnl": 0.3301
   },
+  "42730244115795586087016843421307326251862851339405061578833268259721410425665": {
+   "title": "Next Astra Model (6.3+) released by December 11, 2026?",
+   "outcome": "No",
+   "slug": "next-astra-model-6pt3-released-by-december-11-2026",
+   "condition_id": "0x1602794236049466c88c8ef169b45fc0af93994e0800eaaf78d6bf095e84f672",
+   "shares": 0.7136032295861289,
+   "cost": 0.09943188581968715,
+   "avg_price": 0.13933777440631123,
+   "opened": "2026-12-09 22:44 UTC",
+   "mark": 0.635,
+   "value": 0.4531,
+   "upnl": 0.3537
+  },
   "79103157239196104747073990413594931391239297146300357721258809255619597918109": {
    "title": "Will China's annual inflation in 2026 be between 0.6% and 1.0%?",
    "outcome": "No",
@@ -1409,9 +1428,9 @@
    "cost": 0.3558850256327645,
    "avg_price": 0.5020000011017257,
    "opened": "2026-12-10 03:44 UTC",
-   "mark": 0.606,
-   "value": 0.4296,
-   "upnl": 0.0737
+   "mark": 0.6055,
+   "value": 0.4293,
+   "upnl": 0.0734
   },
   "815701420502518320531675680537367380019155546977403411869686117366285467649": {
    "title": "Cho Jung-tai announced resignation or removal by June 30, 2027?",
@@ -1435,9 +1454,9 @@
    "cost": 0.40905778272711335,
    "avg_price": 0.8691654494241637,
    "opened": "2026-12-10 05:28 UTC",
-   "mark": 0.8635,
-   "value": 0.4064,
-   "upnl": -0.0027
+   "mark": 0.863,
+   "value": 0.4062,
+   "upnl": -0.0029
   },
   "109908943868518517769769128093077793120118307533099757345521386717922443901168": {
    "title": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
@@ -1474,9 +1493,9 @@
    "cost": 0.3899093682181618,
    "avg_price": 0.5527270792302147,
    "opened": "2026-12-10 02:08 UTC",
-   "mark": 0.55,
-   "value": 0.388,
-   "upnl": -0.0019
+   "mark": 0.545,
+   "value": 0.3845,
+   "upnl": -0.0054
   },
   "7089918148835535177786277654467316864461482714587495612529942006449294994593": {
    "title": "Will the 30-year Treasury yield dip below 5.20% before 2027?",
@@ -1490,19 +1509,6 @@
    "mark": 0.65,
    "value": 0.3759,
    "upnl": -0.0338
-  },
-  "42730244115795586087016843421307326251862851339405061578833268259721410425665": {
-   "title": "Next Astra Model (6.3+) released by December 11, 2026?",
-   "outcome": "No",
-   "slug": "next-astra-model-6pt3-released-by-december-11-2026",
-   "condition_id": "0x1602794236049466c88c8ef169b45fc0af93994e0800eaaf78d6bf095e84f672",
-   "shares": 0.7136032295861289,
-   "cost": 0.09943188581968715,
-   "avg_price": 0.13933777440631123,
-   "opened": "2026-12-09 22:44 UTC",
-   "mark": 0.525,
-   "value": 0.3746,
-   "upnl": 0.2752
   },
   "76052457852091869136325192211884703478177186209986763352980746298426850882439": {
    "title": "AFC Bournemouth vs. FC Viktoria Plzeň: O/U 5.5",
@@ -1569,19 +1575,6 @@
    "value": 0.3633,
    "upnl": 0.0355
   },
-  "111541555478295663779436979769417461196771133482890082701639382407172401109229": {
-   "title": "Will Iran target an Arab country by December 31, 2026?",
-   "outcome": "Yes",
-   "slug": "will-iran-target-an-arab-country-by-december-31-2026-20261127",
-   "condition_id": "0x682cb7e80ccb337f7c965ac448b29009bbb0147f933c666d73d6bf1c86fa0d21",
-   "shares": 0.5460689468686812,
-   "cost": 0.29425557361196897,
-   "avg_price": 0.5388615765450797,
-   "opened": "2026-12-10 11:59 UTC",
-   "mark": 0.655,
-   "value": 0.3577,
-   "upnl": 0.0634
-  },
   "781971208529515947545323666994167724499687129519723283153326820191560007680": {
    "title": "Will Anthropic have a #1 AI model by December 31, 2027?",
    "outcome": "Yes",
@@ -1594,6 +1587,19 @@
    "mark": 0.67,
    "value": 0.3575,
    "upnl": -0.0266
+  },
+  "111541555478295663779436979769417461196771133482890082701639382407172401109229": {
+   "title": "Will Iran target an Arab country by December 31, 2026?",
+   "outcome": "Yes",
+   "slug": "will-iran-target-an-arab-country-by-december-31-2026-20261127",
+   "condition_id": "0x682cb7e80ccb337f7c965ac448b29009bbb0147f933c666d73d6bf1c86fa0d21",
+   "shares": 0.5460689468686812,
+   "cost": 0.29425557361196897,
+   "avg_price": 0.5388615765450797,
+   "opened": "2026-12-10 11:59 UTC",
+   "mark": 0.635,
+   "value": 0.3468,
+   "upnl": 0.0525
   },
   "51469726278552005145104611186434281663906110938133208322911624694050931829692": {
    "title": "Jensen Huang announced resignation or removal again by March 31, 2027?",
@@ -1608,19 +1614,6 @@
    "value": 0.331,
    "upnl": 0.0714
   },
-  "107849691282771179774670395377886428959395701057517427523483166749074541492231": {
-   "title": "Will the Reserve Bank of New Zealand increase the official cash rate by 25 bps at the March meeting?",
-   "outcome": "No",
-   "slug": "will-the-reserve-bank-of-new-zealand-increase-the-official-cash-rate-by-25-bps-at-the-march-2027-meeting",
-   "condition_id": "0x2157bd4fe2db116ed36de997aa816b5623af66f55bf0233b6926e2cb28660326",
-   "shares": 0.6398383419785673,
-   "cost": 0.31991917098928363,
-   "avg_price": 0.5,
-   "opened": "2026-12-10 19:09 UTC",
-   "mark": 0.51,
-   "value": 0.3263,
-   "upnl": 0.0064
-  },
   "108689064823386411333700988133980128083230645278202264887605628619078969782940": {
    "title": "Israel military action against Syria by December 31, 2026?",
    "outcome": "No",
@@ -1633,6 +1626,19 @@
    "mark": 0.51,
    "value": 0.3254,
    "upnl": 0.1021
+  },
+  "107849691282771179774670395377886428959395701057517427523483166749074541492231": {
+   "title": "Will the Reserve Bank of New Zealand increase the official cash rate by 25 bps at the March meeting?",
+   "outcome": "No",
+   "slug": "will-the-reserve-bank-of-new-zealand-increase-the-official-cash-rate-by-25-bps-at-the-march-2027-meeting",
+   "condition_id": "0x2157bd4fe2db116ed36de997aa816b5623af66f55bf0233b6926e2cb28660326",
+   "shares": 0.6398383419785673,
+   "cost": 0.31991917098928363,
+   "avg_price": 0.5,
+   "opened": "2026-12-10 19:09 UTC",
+   "mark": 0.505,
+   "value": 0.3231,
+   "upnl": 0.0032
   },
   "30581823868281565048729485297412968782743637908735485415541567619139253568202": {
    "title": "Israel military action against Syria by December 31, 2026?",
@@ -1877,9 +1883,9 @@
    "cost": 0.24847903018823642,
    "avg_price": 0.7404444444444443,
    "opened": "2026-12-10 22:03 UTC",
-   "mark": 0.744,
-   "value": 0.2497,
-   "upnl": 0.0012
+   "mark": 0.743,
+   "value": 0.2493,
+   "upnl": 0.0008
   },
   "113325210292736581957865980930416344902572794104289887224553842076084110194929": {
    "title": "Sport Lisboa e Benfica vs. OFI: 1st Half O/U 4.5",
@@ -1894,19 +1900,6 @@
    "value": 0.2481,
    "upnl": 0.0122
   },
-  "43918142880982627024408935055779003539836805159166971570915149322555480383885": {
-   "title": "Will NVIDIA close below its pre-Jensen return closing low by December 18, 2026?",
-   "outcome": "Yes",
-   "slug": "will-nvidia-close-below-its-pre-jensen-return-closing-low-by-december-18-2026",
-   "condition_id": "0xb5137a3634c230353b74ddc146f8c433f13925c05024a9795d132dc400e0494f",
-   "shares": 0.3209507190817424,
-   "cost": 0.14442782358678408,
-   "avg_price": 0.45,
-   "opened": "2026-12-09 21:46 UTC",
-   "mark": 0.77,
-   "value": 0.2471,
-   "upnl": 0.1027
-  },
   "91971728418715134256105153378183216597842097275678228086527425173492905342110": {
    "title": "Will at least 15 ships transit the Strait of Hormuz on any day by December 31, 2026?",
    "outcome": "No",
@@ -1916,9 +1909,22 @@
    "cost": 0.25485097544244756,
    "avg_price": 0.899101049941228,
    "opened": "2026-12-09 22:18 UTC",
-   "mark": 0.8675,
-   "value": 0.2459,
-   "upnl": -0.009
+   "mark": 0.867,
+   "value": 0.2458,
+   "upnl": -0.0091
+  },
+  "43918142880982627024408935055779003539836805159166971570915149322555480383885": {
+   "title": "Will NVIDIA close below its pre-Jensen return closing low by December 18, 2026?",
+   "outcome": "Yes",
+   "slug": "will-nvidia-close-below-its-pre-jensen-return-closing-low-by-december-18-2026",
+   "condition_id": "0xb5137a3634c230353b74ddc146f8c433f13925c05024a9795d132dc400e0494f",
+   "shares": 0.3209507190817424,
+   "cost": 0.14442782358678408,
+   "avg_price": 0.45,
+   "opened": "2026-12-09 21:46 UTC",
+   "mark": 0.76,
+   "value": 0.2439,
+   "upnl": 0.0995
   },
   "53169650308038485717188635841492001216014955438959398613809895984048644588704": {
    "title": "Will OpenAI be the best AI lab at the end of January 2027?",
@@ -1933,6 +1939,19 @@
    "value": 0.2436,
    "upnl": 0.0215
   },
+  "851630790810088093365425349179512511083196725894496576981671436022420865025": {
+   "title": "Will Kai Cenat finish his Marvel movie marathon by December 11, 11:59 PM ET?",
+   "outcome": "No",
+   "slug": "will-kai-cenat-finish-his-marvel-movie-marathon-by-december-11",
+   "condition_id": "0x01e20185ac831e6b9dea5e200b13ee6bba000000000000000000000000000000",
+   "shares": 0.6600836104182716,
+   "cost": 0.3214840912457762,
+   "avg_price": 0.4870354091083448,
+   "opened": "2026-12-10 04:50 UTC",
+   "mark": 0.365,
+   "value": 0.2409,
+   "upnl": -0.0806
+  },
   "35853736452232573913309752355835276043135456172618871019950349052167371733332": {
    "title": "Will Trump meet with Flávio Bolsonaro in 2026?",
    "outcome": "No",
@@ -1942,9 +1961,9 @@
    "cost": 0.25947889144327524,
    "avg_price": 0.9240000003,
    "opened": "2026-12-10 19:41 UTC",
-   "mark": 0.863,
-   "value": 0.2423,
-   "upnl": -0.0172
+   "mark": 0.854,
+   "value": 0.2398,
+   "upnl": -0.0197
   },
   "59070453975259762811809790754253232822368278417080671645430203111823886369366": {
    "title": "Will the Swiss National Bank increase the SNB policy rate by 25 bps at the March meeting?",
@@ -1972,19 +1991,6 @@
    "value": 0.2341,
    "upnl": -0.0104
   },
-  "851630790810088093365425349179512511083196725894496576981671436022420865025": {
-   "title": "Will Kai Cenat finish his Marvel movie marathon by December 11, 11:59 PM ET?",
-   "outcome": "No",
-   "slug": "will-kai-cenat-finish-his-marvel-movie-marathon-by-december-11",
-   "condition_id": "0x01e20185ac831e6b9dea5e200b13ee6bba000000000000000000000000000000",
-   "shares": 0.6600836104182716,
-   "cost": 0.3214840912457762,
-   "avg_price": 0.4870354091083448,
-   "opened": "2026-12-10 04:50 UTC",
-   "mark": 0.35,
-   "value": 0.231,
-   "upnl": -0.0905
-  },
   "980456961931646158283836299989701771706481564122182252153605523706998080377": {
    "title": "Will Nvidia run an Ad during Super Bowl LXI?",
    "outcome": "Yes",
@@ -1994,9 +2000,9 @@
    "cost": 0.07565692425161882,
    "avg_price": 0.14929761361909105,
    "opened": "2026-12-10 06:55 UTC",
-   "mark": 0.455,
-   "value": 0.2306,
-   "upnl": 0.1549
+   "mark": 0.456,
+   "value": 0.2311,
+   "upnl": 0.1554
   },
   "8420830431580358505716617581505023537898698846400131137905702409573339993368": {
    "title": "Will Chen Min’er be the next member of China’s Politburo Standing Committee?",
@@ -2050,19 +2056,6 @@
    "value": 0.214,
    "upnl": 0.0204
   },
-  "75492534069192029251630518187669112895923401622627863657401931622908249792427": {
-   "title": "Will between 57 and 59 Knesset members vote “For” the new Israeli government?",
-   "outcome": "No",
-   "slug": "will-57-59-knesset-members-vote-for-new-israeli-government",
-   "condition_id": "0xb39fd813a67abf686c5e78a2cbc7f32a1b099925a86dec95a9301af5066c9e4e",
-   "shares": 0.5581617871201037,
-   "cost": 0.21078150786904765,
-   "avg_price": 0.377635145817842,
-   "opened": "2026-12-10 00:16 UTC",
-   "mark": 0.377635145817842,
-   "value": 0.2108,
-   "upnl": 0.0
-  },
   "69941244166394628680354602351607477410122396317456494813867243964872517847540": {
    "title": "Will Guadalajara win the 2026 Liga MX Apertura?",
    "outcome": "No",
@@ -2072,9 +2065,9 @@
    "cost": 0.2059376560331102,
    "avg_price": 0.4525688273085562,
    "opened": "2026-12-10 07:11 UTC",
-   "mark": 0.46,
-   "value": 0.2093,
-   "upnl": 0.0034
+   "mark": 0.465,
+   "value": 0.2116,
+   "upnl": 0.0057
   },
   "90366116446213411229207532988919855718802084346359841621213224798618743485522": {
    "title": "Will Natus Vincere Win the PGL Major Singapore 2026?",
@@ -2114,19 +2107,6 @@
    "mark": 0.345,
    "value": 0.2003,
    "upnl": -0.0087
-  },
-  "38112589392441916177044760730298731748462011113173074549857072032594838568376": {
-   "title": "Will between 60 and 62 Knesset members vote “For” the new Israeli government?",
-   "outcome": "No",
-   "slug": "will-60-62-knesset-members-vote-for-new-israeli-government",
-   "condition_id": "0xf82367d38dfff25a7c481c464578bbaa48a13bc7ea12445d050f46dc0fcec858",
-   "shares": 0.3424497357190303,
-   "cost": 0.19656614830272337,
-   "avg_price": 0.574,
-   "opened": "2026-12-09 20:06 UTC",
-   "mark": 0.574,
-   "value": 0.1966,
-   "upnl": 0.0
   },
   "1202811554601978293410890661434974277172785943998439602350242771447368908800": {
    "title": "Will Chen Chi-mai be the next Premier of Taiwan?",
@@ -2206,6 +2186,19 @@
    "value": 0.1841,
    "upnl": 0.0533
   },
+  "53149665194070446407833304145664781695479385214259873276872384060144761430371": {
+   "title": "Twin Prime Conjecture solved by end of 2027?",
+   "outcome": "Yes",
+   "slug": "twin-prime-conjecture-solved-by-end-of-2027",
+   "condition_id": "0x74bf823d65bc750e7452cd976389c917746e999aca6d8fea4b823d432fe09484",
+   "shares": 0.422425764790019,
+   "cost": 0.17319456356390778,
+   "avg_price": 0.41,
+   "opened": "2026-12-10 06:41 UTC",
+   "mark": 0.435,
+   "value": 0.1838,
+   "upnl": 0.0106
+  },
   "57131616928997065185789107124345594736758602449111541049900076322076354146219": {
    "title": "Will Big Walk win Best Multiplayer at the 2026 Game Awards?",
    "outcome": "Yes",
@@ -2232,35 +2225,48 @@
    "value": 0.1818,
    "upnl": 0.0214
   },
-  "53149665194070446407833304145664781695479385214259873276872384060144761430371": {
-   "title": "Twin Prime Conjecture solved by end of 2027?",
+  "16700498699674413544831103141549161255271415256488280513740808610292399682260": {
+   "title": "Will Zhang Guoqing be a member of China’s 21st Politburo Standing Committee?",
    "outcome": "Yes",
-   "slug": "twin-prime-conjecture-solved-by-end-of-2027",
-   "condition_id": "0x74bf823d65bc750e7452cd976389c917746e999aca6d8fea4b823d432fe09484",
-   "shares": 0.422425764790019,
-   "cost": 0.17319456356390778,
-   "avg_price": 0.41,
-   "opened": "2026-12-10 06:41 UTC",
-   "mark": 0.43,
-   "value": 0.1816,
-   "upnl": 0.0084
+   "slug": "will-zhang-guoqing-be-a-member-of-chinas-21st-politburo-standing-committee",
+   "condition_id": "0x24e7e3edbbd36f17fdf9dcae6c4ccdecbb671235e731bc8a59f861dce6258234",
+   "shares": 0.20746049187852722,
+   "cost": 0.1723996687510561,
+   "avg_price": 0.831,
+   "opened": "2026-12-10 03:26 UTC",
+   "mark": 0.8655,
+   "value": 0.1796,
+   "upnl": 0.0072
+  },
+  "27528561868445378989432624090707250528692424402632507527929305353733574893558": {
+   "title": "Next Israeli election called by June 30, 2027?",
+   "outcome": "Yes",
+   "slug": "next-israeli-election-called-by-june-30-2027",
+   "condition_id": "0x53f7355b362032470d2ffe936d953ef90100fa6e7e8ba29c89b7803cf274e80c",
+   "shares": 0.4165837974147617,
+   "cost": 0.1666335189659047,
+   "avg_price": 0.4,
+   "opened": "2026-12-10 02:20 UTC",
+   "mark": 0.425,
+   "value": 0.177,
+   "upnl": 0.0104
   }
  },
  "stats": {
-  "buys": 814,
+  "buys": 815,
   "sells": 0,
-  "resolved": 83,
-  "bought_usd": 134.0305,
+  "resolved": 86,
+  "bought_usd": 134.0662,
   "sold_usd": 0.0,
-  "realized_pnl": 12.8345,
+  "realized_pnl": 12.7696,
   "slippage_sum_c": -524.86,
-  "delay_sum_min": 44572.9,
-  "below_real_min": 778,
+  "delay_sum_min": 44579.9,
+  "below_real_min": 779,
   "merges": 38,
   "merged_usd": 13.6917,
-  "expired_orders": 451,
-  "avg_slippage_c": -0.645,
-  "avg_delay_min": 54.76
+  "expired_orders": 452,
+  "avg_slippage_c": -0.644,
+  "avg_delay_min": 54.7
  },
  "daily": {
   "2026-12-09": {
@@ -2270,81 +2276,13 @@
    "realized_pnl": 15.1613
   },
   "2026-12-10": {
-   "buys": 642,
+   "buys": 643,
    "sells": 0,
-   "bought_usd": 83.5421,
-   "realized_pnl": -2.3268
+   "bought_usd": 83.5778,
+   "realized_pnl": -2.3917
   }
  },
  "trades": [
-  {
-   "time": "2026-12-10 14:05 UTC",
-   "his_time": "2026-12-10 13:34 UTC",
-   "delay_min": 30.8,
-   "side": "BUY",
-   "title": "Will Elvira Nabiullina be the next Governor of the Bank of Russia?",
-   "outcome": "Yes",
-   "his_price": 0.71,
-   "our_price": 0.71,
-   "slippage_c": 0.0,
-   "his_usd": 14.2,
-   "pct_of_his_book": 0.0036,
-   "our_usd": 0.037,
-   "shares": 0.0521,
-   "fill": "maker (traded at his price)",
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-10 14:05 UTC",
-   "his_time": "2026-12-10 13:59 UTC",
-   "delay_min": 5.9,
-   "side": "BUY",
-   "title": "Next Gen ATP Finals, Group B: Rei Sakamoto vs Pierluigi Basile",
-   "outcome": "Rei Sakamoto",
-   "his_price": 0.9399999796,
-   "our_price": 0.94,
-   "slippage_c": 0.0,
-   "his_usd": 14.8,
-   "pct_of_his_book": 0.0038,
-   "our_usd": 0.0385,
-   "shares": 0.041,
-   "fill": "maker (traded at his price)",
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-10 14:07 UTC",
-   "his_time": "2026-12-10 14:06 UTC",
-   "delay_min": 1.5,
-   "side": "BUY",
-   "title": "Will Alibaba be the second-best Chinese AI company at the end of February 2027?",
-   "outcome": "No",
-   "his_price": 0.7071727178,
-   "our_price": 0.7,
-   "slippage_c": -0.72,
-   "his_usd": 50.93,
-   "pct_of_his_book": 0.0131,
-   "our_usd": 0.1328,
-   "shares": 0.1897,
-   "fill": "taker (ask at or below his price)",
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-10 14:09 UTC",
-   "his_time": "2026-12-10 14:00 UTC",
-   "delay_min": 8.9,
-   "side": "BUY",
-   "title": "Will Guadalajara win the 2026 Liga MX Apertura?",
-   "outcome": "No",
-   "his_price": 0.47,
-   "our_price": 0.47,
-   "slippage_c": 0.0,
-   "his_usd": 11.04,
-   "pct_of_his_book": 0.0028,
-   "our_usd": 0.0287,
-   "shares": 0.0611,
-   "fill": "maker (traded at his price)",
-   "below_real_min": true
-  },
   {
    "time": "2026-12-10 14:15 UTC",
    "his_time": "2026-12-10 14:12 UTC",
@@ -6940,6 +6878,53 @@
    "shares": 0.1478,
    "fill": "maker (traded at his price)",
    "below_real_min": true
+  },
+  {
+   "time": "2026-12-10 22:38 UTC",
+   "his_time": "2026-12-10 22:31 UTC",
+   "delay_min": 7.0,
+   "side": "BUY",
+   "title": "Will \"Artificial\" score at least 82 on the Rotten Tomatoes Tomatometer?",
+   "outcome": "Yes",
+   "his_price": 0.902,
+   "our_price": 0.902,
+   "slippage_c": 0.0,
+   "his_usd": 13.53,
+   "pct_of_his_book": 0.0035,
+   "our_usd": 0.0357,
+   "shares": 0.0396,
+   "fill": "maker (traded at his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-10 22:38 UTC",
+   "side": "RESOLVED",
+   "title": "Will between 60 and 62 Knesset members vote “For” the new Israeli government?",
+   "outcome": "No",
+   "our_price": 1,
+   "our_usd": 0.3424,
+   "pnl": 0.1459,
+   "shares": 0.3424
+  },
+  {
+   "time": "2026-12-10 22:38 UTC",
+   "side": "RESOLVED",
+   "title": "Will between 57 and 59 Knesset members vote “For” the new Israeli government?",
+   "outcome": "No",
+   "our_price": 0,
+   "our_usd": 0.0,
+   "pnl": -0.2108,
+   "shares": 0.5582
+  },
+  {
+   "time": "2026-12-10 22:38 UTC",
+   "side": "RESOLVED",
+   "title": "Will at least 5 Israeli legislative elections occur before a government is formed?",
+   "outcome": "No",
+   "our_price": 1,
+   "our_usd": 0.0262,
+   "pnl": 0.0,
+   "shares": 0.0262
   }
  ],
  "skipped": [
@@ -10191,6 +10176,27 @@
    "opened": "2026-12-10 16:13 UTC",
    "closed": "2026-12-10 22:09 UTC",
    "reason": "merged into $1 (mirrored his merge)"
+  },
+  {
+   "title": "Will between 60 and 62 Knesset members vote “For” the new Israeli government?",
+   "outcome": "No",
+   "opened": "2026-12-09 20:06 UTC",
+   "closed": "2026-12-10 22:38 UTC",
+   "reason": "market resolved"
+  },
+  {
+   "title": "Will between 57 and 59 Knesset members vote “For” the new Israeli government?",
+   "outcome": "No",
+   "opened": "2026-12-10 00:16 UTC",
+   "closed": "2026-12-10 22:38 UTC",
+   "reason": "market resolved"
+  },
+  {
+   "title": "Will at least 5 Israeli legislative elections occur before a government is formed?",
+   "outcome": "No",
+   "opened": "2026-12-10 20:21 UTC",
+   "closed": "2026-12-10 22:38 UTC",
+   "reason": "market resolved"
   }
  ]
 }
