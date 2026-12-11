@@ -1,9 +1,9 @@
 {
  "started": 1796843178,
- "updated": "2026-12-11 10:38 UTC",
- "equity": 1009.29,
- "return_pct": 0.93,
- "cash": 932.38,
+ "updated": "2026-12-11 10:50 UTC",
+ "equity": 1009.17,
+ "return_pct": 0.92,
+ "cash": 931.39,
  "config": {
   "mode": "maker",
   "ai_model": null,
@@ -1344,14 +1344,26 @@
    "time": "2026-12-11 10:30 UTC",
    "equity": 1009.31,
    "cash": 932.44
+  },
+  {
+   "ts": 1796985636,
+   "time": "2026-12-11 10:40 UTC",
+   "equity": 1009.28,
+   "cash": 932.31
+  },
+  {
+   "ts": 1796986243,
+   "time": "2026-12-11 10:50 UTC",
+   "equity": 1009.17,
+   "cash": 931.39
   }
  ],
  "errors": [],
  "grok_calls": null,
- "open_positions": 430,
- "open_orders": 88,
- "reserved_in_orders": 6.5448,
- "positions_value": 70.37,
+ "open_positions": 433,
+ "open_orders": 85,
+ "reserved_in_orders": 7.1523,
+ "positions_value": 70.63,
  "positions": {
   "13707761272063185033084273997321282553232999497653452620386294915179257041056": {
    "title": "Will there be no head of state of Venezuela end of 2026?",
@@ -1375,9 +1387,9 @@
    "cost": 1.884145933180244,
    "avg_price": 0.9930097038335752,
    "opened": "2026-12-09 19:22 UTC",
-   "mark": 0.9915,
-   "value": 1.8813,
-   "upnl": -0.0028
+   "mark": 0.992,
+   "value": 1.8822,
+   "upnl": -0.0019
   },
   "87206275881950801751122410470560311960536818733464484009658685674492390368918": {
    "title": "Will Russia enter Stavky by December 31, 2026?",
@@ -1414,9 +1426,9 @@
    "cost": 1.3650842001789585,
    "avg_price": 0.9929614652999998,
    "opened": "2026-12-10 22:48 UTC",
-   "mark": 0.993,
-   "value": 1.3651,
-   "upnl": 0.0
+   "mark": 0.9935,
+   "value": 1.3658,
+   "upnl": 0.0007
   },
   "101270945685763741464524570528684871117580155150064807182112809760994454921395": {
    "title": "Predict.fun FDV above $500M one day after launch?",
@@ -1427,9 +1439,9 @@
    "cost": 1.1963081535217905,
    "avg_price": 0.7943128275884552,
    "opened": "2026-12-10 16:45 UTC",
-   "mark": 0.858,
-   "value": 1.2922,
-   "upnl": 0.0959
+   "mark": 0.9,
+   "value": 1.3555,
+   "upnl": 0.1592
   },
   "57215896395961892590587881975134811480859693216952469706292999050590981348372": {
    "title": "Will the Fed decrease interest rates by 50+ bps after the March 2027 meeting?",
@@ -1466,9 +1478,9 @@
    "cost": 0.48278360892713973,
    "avg_price": 0.37,
    "opened": "2026-12-10 15:27 UTC",
-   "mark": 0.64,
-   "value": 0.8351,
-   "upnl": 0.3523
+   "mark": 0.63,
+   "value": 0.822,
+   "upnl": 0.3392
   },
   "95143949049440805515065120245245136072200903084986833252741074455111459269340": {
    "title": "AI bubble burst in 2026?",
@@ -1479,22 +1491,9 @@
    "cost": 0.3374586148158454,
    "avg_price": 0.28116222522976914,
    "opened": "2026-12-09 22:48 UTC",
-   "mark": 0.6595,
-   "value": 0.7915,
-   "upnl": 0.454
-  },
-  "10381465574082879859679108940430966385201309404220195562179703235305068873601": {
-   "title": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
-   "outcome": "Yes",
-   "slug": "bank-of-england-increases-interest-rates-by-25-bps-after-december-2026-meeting",
-   "condition_id": "0xd5175b9e717fb4cf4de5fe69ed13465c831917782f2224ac330e260ee35b02a8",
-   "shares": 1.0012506593993105,
-   "cost": 0.8292448473788732,
-   "avg_price": 0.8282090399584552,
-   "opened": "2026-12-11 09:42 UTC",
-   "mark": 0.755,
-   "value": 0.7559,
-   "upnl": -0.0733
+   "mark": 0.659,
+   "value": 0.7909,
+   "upnl": 0.4534
   },
   "106057295382974202358141048391050941766738175597064571181888145514694305384091": {
    "title": "Will the Fed Pause-Hike-Hike in the next three decisions (Oct-Dec-Jan)?",
@@ -1509,6 +1508,19 @@
    "value": 0.7422,
    "upnl": 0.0027
   },
+  "10381465574082879859679108940430966385201309404220195562179703235305068873601": {
+   "title": "Bank of England increases interest rates by 25 bps after December 2026 meeting?",
+   "outcome": "Yes",
+   "slug": "bank-of-england-increases-interest-rates-by-25-bps-after-december-2026-meeting",
+   "condition_id": "0xd5175b9e717fb4cf4de5fe69ed13465c831917782f2224ac330e260ee35b02a8",
+   "shares": 1.0012506593993105,
+   "cost": 0.8292448473788732,
+   "avg_price": 0.8282090399584552,
+   "opened": "2026-12-11 09:42 UTC",
+   "mark": 0.71,
+   "value": 0.7109,
+   "upnl": -0.1183
+  },
   "90677287078009026197177833178605147422092429513598847743369879618742934815259": {
    "title": "Will the Swiss National Bank make no change to the SNB policy rate at the March meeting?",
    "outcome": "No",
@@ -1522,19 +1534,6 @@
    "value": 0.7005,
    "upnl": -0.0646
   },
-  "47079627474308693496697859753954750724173575134815366802696782970934247507441": {
-   "title": "Will the 10-year Treasury yield dip below 4.7% before 2027?",
-   "outcome": "No",
-   "slug": "will-the-10-year-treasury-yield-dip-below-4pt7-before-2027",
-   "condition_id": "0x2e752b255c47874ce91a6c7aa4ecde625d19b6314cb7b65fd8560b4434dbf0e9",
-   "shares": 0.8363783459614912,
-   "cost": 0.7384532985845629,
-   "avg_price": 0.8829177634144093,
-   "opened": "2026-12-10 07:39 UTC",
-   "mark": 0.79,
-   "value": 0.6607,
-   "upnl": -0.0778
-  },
   "5163924734283136450503105107692495428695528874032989897391073752715040785969": {
    "title": "Will the Fed hike-hike-pause in the next three decisions (Dec-Jan-Mar)?",
    "outcome": "No",
@@ -1547,6 +1546,19 @@
    "mark": 0.66,
    "value": 0.6577,
    "upnl": -0.0281
+  },
+  "47079627474308693496697859753954750724173575134815366802696782970934247507441": {
+   "title": "Will the 10-year Treasury yield dip below 4.7% before 2027?",
+   "outcome": "No",
+   "slug": "will-the-10-year-treasury-yield-dip-below-4pt7-before-2027",
+   "condition_id": "0x2e752b255c47874ce91a6c7aa4ecde625d19b6314cb7b65fd8560b4434dbf0e9",
+   "shares": 0.8363783459614912,
+   "cost": 0.7384532985845629,
+   "avg_price": 0.8829177634144093,
+   "opened": "2026-12-10 07:39 UTC",
+   "mark": 0.785,
+   "value": 0.6566,
+   "upnl": -0.0819
   },
   "11336635539871747467148539685152593565839196415939703623965568848361386577805": {
    "title": "Will the Fed decrease interest rates by 25 bps after the March 2027 meeting?",
@@ -1635,9 +1647,9 @@
    "cost": 0.4090818764355278,
    "avg_price": 0.430867802108678,
    "opened": "2026-12-10 14:33 UTC",
-   "mark": 0.615,
-   "value": 0.5839,
-   "upnl": 0.1748
+   "mark": 0.59,
+   "value": 0.5602,
+   "upnl": 0.1511
   },
   "454574058852334340052935066107764742693849366728788880957325247845201084417": {
    "title": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
@@ -1674,9 +1686,9 @@
    "cost": 0.5525190068441275,
    "avg_price": 0.8657560550849537,
    "opened": "2026-12-10 08:09 UTC",
-   "mark": 0.8685,
-   "value": 0.5543,
-   "upnl": 0.0018
+   "mark": 0.868,
+   "value": 0.554,
+   "upnl": 0.0015
   },
   "7089918148835535177786277654467316864461482714587495612529942006449294994593": {
    "title": "Will the 30-year Treasury yield dip below 5.20% before 2027?",
@@ -1700,9 +1712,9 @@
    "cost": 0.508781300769295,
    "avg_price": 0.539,
    "opened": "2026-12-11 00:44 UTC",
-   "mark": 0.5725,
-   "value": 0.5404,
-   "upnl": 0.0316
+   "mark": 0.5755,
+   "value": 0.5432,
+   "upnl": 0.0344
   },
   "58421987972100586826330616250690474504359298033602990223828098109695719571344": {
    "title": "Will the Fed increase interest rates by 25 bps after the January 2027 meeting?",
@@ -1726,9 +1738,22 @@
    "cost": 0.5553957134926275,
    "avg_price": 0.6962692104176708,
    "opened": "2026-12-10 23:16 UTC",
-   "mark": 0.661,
-   "value": 0.5273,
-   "upnl": -0.0281
+   "mark": 0.6675,
+   "value": 0.5324,
+   "upnl": -0.023
+  },
+  "79103157239196104747073990413594931391239297146300357721258809255619597918109": {
+   "title": "Will China's annual inflation in 2026 be between 0.6% and 1.0%?",
+   "outcome": "No",
+   "slug": "will-chinas-annual-inflation-in-2026-be-between-0pt6-and-1pt0",
+   "condition_id": "0xf2b7f54d9b88d9baeddb2a541d503cafd7bbe35fdf0ebd3bdf9adb44432dcfe1",
+   "shares": 0.8858187457387888,
+   "cost": 0.32775293592335186,
+   "avg_price": 0.37,
+   "opened": "2026-12-10 04:10 UTC",
+   "mark": 0.6,
+   "value": 0.5315,
+   "upnl": 0.2037
   },
   "63563009510989471204377539732457086916124654411092982704760023438039220215330": {
    "title": "Will there be no change in Fed interest rates after the January 2027 meeting?",
@@ -1742,19 +1767,6 @@
    "mark": 0.315,
    "value": 0.5263,
    "upnl": 0.0251
-  },
-  "79103157239196104747073990413594931391239297146300357721258809255619597918109": {
-   "title": "Will China's annual inflation in 2026 be between 0.6% and 1.0%?",
-   "outcome": "No",
-   "slug": "will-chinas-annual-inflation-in-2026-be-between-0pt6-and-1pt0",
-   "condition_id": "0xf2b7f54d9b88d9baeddb2a541d503cafd7bbe35fdf0ebd3bdf9adb44432dcfe1",
-   "shares": 0.8858187457387888,
-   "cost": 0.32775293592335186,
-   "avg_price": 0.37,
-   "opened": "2026-12-10 04:10 UTC",
-   "mark": 0.585,
-   "value": 0.5182,
-   "upnl": 0.1904
   },
   "66258781176728735412444403396164151177030156376223046630295391075859282225814": {
    "title": "Jensen Huang announced resignation or removal again by June 30, 2027?",
@@ -1778,9 +1790,22 @@
    "cost": 0.47320789719720047,
    "avg_price": 0.9024324526098698,
    "opened": "2026-12-10 01:40 UTC",
-   "mark": 0.937,
-   "value": 0.4913,
-   "upnl": 0.0181
+   "mark": 0.9395,
+   "value": 0.4926,
+   "upnl": 0.0194
+  },
+  "1199347462411297708554261536383728106465549157776408995359587839035010188289": {
+   "title": "Will \"Zero A.D.\" Opening Weekend Box Office be between 14m and 16m?",
+   "outcome": "No",
+   "slug": "will-zero-ad-opening-weekend-box-office-be-between-14m-and-16m",
+   "condition_id": "0x02a6ce7dd80815b3af8245b84183a4c120008000000000000000000000000400",
+   "shares": 0.7054283802436281,
+   "cost": 0.3899093682181618,
+   "avg_price": 0.5527270792302147,
+   "opened": "2026-12-10 02:08 UTC",
+   "mark": 0.675,
+   "value": 0.4762,
+   "upnl": 0.0863
   },
   "65591119597855586746854068159162449437322640266792353834719520015235292276019": {
    "title": "Will the average Ornn H200 rental price in January 2027 be above $6.00?",
@@ -1794,19 +1819,6 @@
    "mark": 0.365,
    "value": 0.4753,
    "upnl": -0.0326
-  },
-  "1199347462411297708554261536383728106465549157776408995359587839035010188289": {
-   "title": "Will \"Zero A.D.\" Opening Weekend Box Office be between 14m and 16m?",
-   "outcome": "No",
-   "slug": "will-zero-ad-opening-weekend-box-office-be-between-14m-and-16m",
-   "condition_id": "0x02a6ce7dd80815b3af8245b84183a4c120008000000000000000000000000400",
-   "shares": 0.7054283802436281,
-   "cost": 0.3899093682181618,
-   "avg_price": 0.5527270792302147,
-   "opened": "2026-12-10 02:08 UTC",
-   "mark": 0.665,
-   "value": 0.4691,
-   "upnl": 0.0792
   },
   "33475066008891314664733507812259907942817611038851943177086655732622317995291": {
    "title": "Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)?",
@@ -1830,9 +1842,9 @@
    "cost": 0.44001085467033985,
    "avg_price": 0.8505063839213657,
    "opened": "2026-12-11 06:08 UTC",
-   "mark": 0.8425,
-   "value": 0.4359,
-   "upnl": -0.0041
+   "mark": 0.842,
+   "value": 0.4356,
+   "upnl": -0.0044
   },
   "110886177208887422065343567692189614534501207086967839884810725570463658508033": {
    "title": "Will Nscale IPO by December 31, 2027?",
@@ -1873,19 +1885,6 @@
    "value": 0.4186,
    "upnl": 0.0627
   },
-  "44825112363851172847030972963897959231819034701442317803808120944832501987949": {
-   "title": "No AI lab announces a solution by Dec 31, 2027?",
-   "outcome": "No",
-   "slug": "will-no-millennium-prize-problem-be-solved-by-ai-by-december-31-2027",
-   "condition_id": "0xd56c7fef87fef04dea3cc6f1e4085b92c649fb55949fe8a607e03dc58d6e17a3",
-   "shares": 0.47063281564875914,
-   "cost": 0.40905778272711335,
-   "avg_price": 0.8691654494241637,
-   "opened": "2026-12-10 05:28 UTC",
-   "mark": 0.8775,
-   "value": 0.413,
-   "upnl": 0.0039
-  },
   "815701420502518320531675680537367380019155546977403411869686117366285467649": {
    "title": "Cho Jung-tai announced resignation or removal by June 30, 2027?",
    "outcome": "No",
@@ -1895,9 +1894,35 @@
    "cost": 0.33191751028665345,
    "avg_price": 0.4600000008412627,
    "opened": "2026-12-10 13:45 UTC",
-   "mark": 0.57,
+   "mark": 0.575,
+   "value": 0.4149,
+   "upnl": 0.083
+  },
+  "44825112363851172847030972963897959231819034701442317803808120944832501987949": {
+   "title": "No AI lab announces a solution by Dec 31, 2027?",
+   "outcome": "No",
+   "slug": "will-no-millennium-prize-problem-be-solved-by-ai-by-december-31-2027",
+   "condition_id": "0xd56c7fef87fef04dea3cc6f1e4085b92c649fb55949fe8a607e03dc58d6e17a3",
+   "shares": 0.47063281564875914,
+   "cost": 0.40905778272711335,
+   "avg_price": 0.8691654494241637,
+   "opened": "2026-12-10 05:28 UTC",
+   "mark": 0.874,
    "value": 0.4113,
-   "upnl": 0.0794
+   "upnl": 0.0022
+  },
+  "8061610049760651183618395993083860537916681556929885049768328097843265113373": {
+   "title": "Predict.fun FDV above $800M one day after launch?",
+   "outcome": "Yes",
+   "slug": "predictfun-fdv-above-800m-one-day-after-launch",
+   "condition_id": "0x4a5969c9ea3edaca58bce54c2d2bda9208802ce4672dd71bdab22a46b66753c3",
+   "shares": 0.6598692821974075,
+   "cost": 0.30353986981080744,
+   "avg_price": 0.46,
+   "opened": "2026-12-09 22:02 UTC",
+   "mark": 0.62,
+   "value": 0.4091,
+   "upnl": 0.1056
   },
   "1267755275455357925251744697106996834410635761578566328531217537458723881217": {
    "title": "Will Yukari Yoshida win the 2026 Saga gubernatorial election?",
@@ -1921,9 +1946,22 @@
    "cost": 0.6491361962987472,
    "avg_price": 0.5866980924457318,
    "opened": "2026-12-11 00:12 UTC",
-   "mark": 0.3485,
-   "value": 0.3856,
-   "upnl": -0.2635
+   "mark": 0.3495,
+   "value": 0.3867,
+   "upnl": -0.2624
+  },
+  "11482877978723617575077165406355986189932189465441381048552836449438529571667": {
+   "title": "Trump declassifies new UFO files by December 15?",
+   "outcome": "No",
+   "slug": "trump-declassifies-new-ufo-files-by-december-15-20261120",
+   "condition_id": "0xdf534da8c97a6b652a03140e40b621508d409ad95de50249d94a3c410b1b7621",
+   "shares": 5.069894528530281,
+   "cost": 0.7615644496552832,
+   "avg_price": 0.15021307551264862,
+   "opened": "2026-12-10 22:35 UTC",
+   "mark": 0.076,
+   "value": 0.3853,
+   "upnl": -0.3763
   },
   "108689064823386411333700988133980128083230645278202264887605628619078969782940": {
    "title": "Israel military action against Syria by December 31, 2026?",
@@ -1938,32 +1976,6 @@
    "value": 0.3828,
    "upnl": 0.1595
   },
-  "11482877978723617575077165406355986189932189465441381048552836449438529571667": {
-   "title": "Trump declassifies new UFO files by December 15?",
-   "outcome": "No",
-   "slug": "trump-declassifies-new-ufo-files-by-december-15-20261120",
-   "condition_id": "0xdf534da8c97a6b652a03140e40b621508d409ad95de50249d94a3c410b1b7621",
-   "shares": 5.069894528530281,
-   "cost": 0.7615644496552832,
-   "avg_price": 0.15021307551264862,
-   "opened": "2026-12-10 22:35 UTC",
-   "mark": 0.0755,
-   "value": 0.3828,
-   "upnl": -0.3788
-  },
-  "472470494600526303585110026851302332905066910257116152333431797104284532736": {
-   "title": "Will Gustavo Petro be charged in the US by December 31, 2027?",
-   "outcome": "Yes",
-   "slug": "will-gustavo-petro-be-charged-in-the-us-by-december-31-2027",
-   "condition_id": "0x010b68a8a55a188657a0c6ee0c89948984000000000000000000000000000000",
-   "shares": 0.6405985960149633,
-   "cost": 0.18300132622951973,
-   "avg_price": 0.28567238106348447,
-   "opened": "2026-12-10 04:42 UTC",
-   "mark": 0.595,
-   "value": 0.3812,
-   "upnl": 0.1982
-  },
   "77318226166976895194743607844423408266066125159080968969835364699499153926663": {
    "title": "Will the total domestic gross for \"The Hunger Games: Sunrise on the Reaping\" be less than $300M by December 31?",
    "outcome": "No",
@@ -1973,9 +1985,9 @@
    "cost": 0.37395218716200795,
    "avg_price": 0.935,
    "opened": "2026-12-11 00:02 UTC",
-   "mark": 0.943,
-   "value": 0.3772,
-   "upnl": 0.0032
+   "mark": 0.9455,
+   "value": 0.3782,
+   "upnl": 0.0042
   },
   "94150236679851047249606433239778112061307418731608038336914052029825330734447": {
    "title": "Will the UK’s 2026 inflation be between 3.0% and 3.4%?",
@@ -2016,6 +2028,19 @@
    "value": 0.3717,
    "upnl": 0.0206
   },
+  "472470494600526303585110026851302332905066910257116152333431797104284532736": {
+   "title": "Will Gustavo Petro be charged in the US by December 31, 2027?",
+   "outcome": "Yes",
+   "slug": "will-gustavo-petro-be-charged-in-the-us-by-december-31-2027",
+   "condition_id": "0x010b68a8a55a188657a0c6ee0c89948984000000000000000000000000000000",
+   "shares": 0.6405985960149633,
+   "cost": 0.18300132622951973,
+   "avg_price": 0.28567238106348447,
+   "opened": "2026-12-10 04:42 UTC",
+   "mark": 0.58,
+   "value": 0.3715,
+   "upnl": 0.1885
+  },
   "51469726278552005145104611186434281663906110938133208322911624694050931829692": {
    "title": "Jensen Huang announced resignation or removal again by March 31, 2027?",
    "outcome": "Yes",
@@ -2042,19 +2067,6 @@
    "value": 0.3615,
    "upnl": -0.0344
   },
-  "8061610049760651183618395993083860537916681556929885049768328097843265113373": {
-   "title": "Predict.fun FDV above $800M one day after launch?",
-   "outcome": "Yes",
-   "slug": "predictfun-fdv-above-800m-one-day-after-launch",
-   "condition_id": "0x4a5969c9ea3edaca58bce54c2d2bda9208802ce4672dd71bdab22a46b66753c3",
-   "shares": 0.6598692821974075,
-   "cost": 0.30353986981080744,
-   "avg_price": 0.46,
-   "opened": "2026-12-09 22:02 UTC",
-   "mark": 0.54,
-   "value": 0.3563,
-   "upnl": 0.0528
-  },
   "1124371594349614620492075962075352612646564935841337765026519052604026126336": {
    "title": "Will Dario Amodei be the Financial Times Person of the Year for 2026?",
    "outcome": "Yes",
@@ -2064,9 +2076,9 @@
    "cost": 0.32081697813816756,
    "avg_price": 0.5100000021943312,
    "opened": "2026-12-10 23:48 UTC",
-   "mark": 0.565,
-   "value": 0.3554,
-   "upnl": 0.0346
+   "mark": 0.56,
+   "value": 0.3523,
+   "upnl": 0.0315
   },
   "986446577666607476431678776615968879831118622043887864009931583321865716225": {
    "title": "Will \"The Hunger Games: Sunrise on the Reaping\" 4th Weekend Box Office be between 11m and 14m?",
@@ -2090,9 +2102,22 @@
    "cost": 0.1547641862660248,
    "avg_price": 0.15,
    "opened": "2026-12-10 21:11 UTC",
-   "mark": 0.33,
-   "value": 0.3405,
-   "upnl": 0.1857
+   "mark": 0.325,
+   "value": 0.3353,
+   "upnl": 0.1805
+  },
+  "1148196057440033937694714940201302581879177243682053141421094555152247947776": {
+   "title": "Will the Central Bank of Colombia make no change to the monetary policy interest rate at the April meeting?",
+   "outcome": "Yes",
+   "slug": "will-the-central-bank-of-colombia-make-no-change-to-the-monetary-policy-interest-rate-at-the-april-2027-meeting",
+   "condition_id": "0x0289db1ec8d60e05995af94c5fd6889bc8000500000000000000000000000200",
+   "shares": 0.6834923591363944,
+   "cost": 0.299788339152291,
+   "avg_price": 0.438612568443456,
+   "opened": "2026-12-11 08:54 UTC",
+   "mark": 0.49,
+   "value": 0.3349,
+   "upnl": 0.0351
   },
   "8922243073763946714753733012254036627544719293433676806176764387232339287254": {
    "title": "Will Tampa Bay Buccaneers win the 2026 NFC South?",
@@ -2107,44 +2132,18 @@
    "value": 0.3287,
    "upnl": -0.0
   },
-  "890225219699738187874209123984754607958083093812993465165498247160616976385": {
-   "title": "David Zini out as head of Shin Bet by March 31, 2027?",
+  "109908943868518517769769128093077793120118307533099757345521386717922443901168": {
+   "title": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
    "outcome": "No",
-   "slug": "david-zini-out-as-head-of-shin-bet-by-march-31-2027",
-   "condition_id": "0x01f7d9809aa48c375573b2761b4e41b51a000000000000000000000000000000",
-   "shares": 0.5291965250629198,
-   "cost": 0.30161544479975866,
-   "avg_price": 0.5699497833321894,
-   "opened": "2026-12-10 14:39 UTC",
-   "mark": 0.62,
-   "value": 0.3281,
-   "upnl": 0.0265
-  },
-  "1148196057440033937694714940201302581879177243682053141421094555152247947776": {
-   "title": "Will the Central Bank of Colombia make no change to the monetary policy interest rate at the April meeting?",
-   "outcome": "Yes",
-   "slug": "will-the-central-bank-of-colombia-make-no-change-to-the-monetary-policy-interest-rate-at-the-april-2027-meeting",
-   "condition_id": "0x0289db1ec8d60e05995af94c5fd6889bc8000500000000000000000000000200",
-   "shares": 0.6834923591363944,
-   "cost": 0.299788339152291,
-   "avg_price": 0.438612568443456,
-   "opened": "2026-12-11 08:54 UTC",
-   "mark": 0.48,
-   "value": 0.3281,
-   "upnl": 0.0283
-  },
-  "47079654661500227690974842443637963596838221884835697972149702427402315640638": {
-   "title": "Will Liu Guozhong be the next member of China’s Politburo Standing Committee?",
-   "outcome": "No",
-   "slug": "will-liu-guozhong-be-the-next-member-of-chinas-politburo-standing-committee",
-   "condition_id": "0x1f8530f834f02033705669d162bbdcf6a70c477f76657d977884936e893c9851",
-   "shares": 0.3769620619611094,
-   "cost": 0.32091810228531203,
-   "avg_price": 0.8513273208867917,
-   "opened": "2026-12-11 07:08 UTC",
-   "mark": 0.8665,
-   "value": 0.3266,
-   "upnl": 0.0057
+   "slug": "h200-average-rental-price-in-december-2026-above-6pt25",
+   "condition_id": "0xcb2e074d28ebe46a5320b49e0f61f4983e5d95b29cd89a9279d61f0591c1d90d",
+   "shares": 1.0207818390969543,
+   "cost": 0.43893619081169033,
+   "avg_price": 0.43,
+   "opened": "2026-12-09 20:10 UTC",
+   "mark": 0.32,
+   "value": 0.3267,
+   "upnl": -0.1122
   },
   "781971208529515947545323666994167724499687129519723283153326820191560007680": {
    "title": "Will Anthropic have a #1 AI model by December 31, 2027?",
@@ -2159,18 +2158,18 @@
    "value": 0.3228,
    "upnl": -0.0613
   },
-  "109908943868518517769769128093077793120118307533099757345521386717922443901168": {
-   "title": "Will the average Ornn H200 rental price in December 2026 be above $6.25?",
+  "47079654661500227690974842443637963596838221884835697972149702427402315640638": {
+   "title": "Will Liu Guozhong be the next member of China’s Politburo Standing Committee?",
    "outcome": "No",
-   "slug": "h200-average-rental-price-in-december-2026-above-6pt25",
-   "condition_id": "0xcb2e074d28ebe46a5320b49e0f61f4983e5d95b29cd89a9279d61f0591c1d90d",
-   "shares": 1.0207818390969543,
-   "cost": 0.43893619081169033,
-   "avg_price": 0.43,
-   "opened": "2026-12-09 20:10 UTC",
-   "mark": 0.315,
-   "value": 0.3215,
-   "upnl": -0.1174
+   "slug": "will-liu-guozhong-be-the-next-member-of-chinas-politburo-standing-committee",
+   "condition_id": "0x1f8530f834f02033705669d162bbdcf6a70c477f76657d977884936e893c9851",
+   "shares": 0.3769620619611094,
+   "cost": 0.32091810228531203,
+   "avg_price": 0.8513273208867917,
+   "opened": "2026-12-11 07:08 UTC",
+   "mark": 0.8475,
+   "value": 0.3195,
+   "upnl": -0.0014
   },
   "609562780983681404079342953268289777443373996552646616342872058694574538752": {
    "title": "Haley Stevens joins Trump administration by June 30, 2027?",
@@ -2197,19 +2196,6 @@
    "mark": 0.9515,
    "value": 0.3097,
    "upnl": 0.0126
-  },
-  "69941244166394628680354602351607477410122396317456494813867243964872517847540": {
-   "title": "Will Guadalajara win the 2026 Liga MX Apertura?",
-   "outcome": "No",
-   "slug": "will-guadalajara-win-the-2026-liga-mx-apertura-20260713222753210",
-   "condition_id": "0x2f0ab5afd376cc099a70b81f7952ae64776811010f9311cac2fc190acf56d0f7",
-   "shares": 0.45504162816036,
-   "cost": 0.2059376560331102,
-   "avg_price": 0.4525688273085562,
-   "opened": "2026-12-10 07:11 UTC",
-   "mark": 0.655,
-   "value": 0.2981,
-   "upnl": 0.0922
   },
   "12916221742014310012732619965216316870142729001285781797359115346549142141025": {
    "title": "Will John Lee be the next Chief Executive of Hong Kong?",
@@ -2250,6 +2236,19 @@
    "value": 0.2941,
    "upnl": -0.0041
   },
+  "890225219699738187874209123984754607958083093812993465165498247160616976385": {
+   "title": "David Zini out as head of Shin Bet by March 31, 2027?",
+   "outcome": "No",
+   "slug": "david-zini-out-as-head-of-shin-bet-by-march-31-2027",
+   "condition_id": "0x01f7d9809aa48c375573b2761b4e41b51a000000000000000000000000000000",
+   "shares": 0.5291965250629198,
+   "cost": 0.30161544479975866,
+   "avg_price": 0.5699497833321894,
+   "opened": "2026-12-10 14:39 UTC",
+   "mark": 0.555,
+   "value": 0.2937,
+   "upnl": -0.0079
+  },
   "70691483084445300665320103676125588425449625197499427454419070682179364611743": {
    "title": "Next Israeli election called by June 30, 2027?",
    "outcome": "No",
@@ -2262,6 +2261,19 @@
    "mark": 0.6,
    "value": 0.2936,
    "upnl": 0.044
+  },
+  "69941244166394628680354602351607477410122396317456494813867243964872517847540": {
+   "title": "Will Guadalajara win the 2026 Liga MX Apertura?",
+   "outcome": "No",
+   "slug": "will-guadalajara-win-the-2026-liga-mx-apertura-20260713222753210",
+   "condition_id": "0x2f0ab5afd376cc099a70b81f7952ae64776811010f9311cac2fc190acf56d0f7",
+   "shares": 0.45504162816036,
+   "cost": 0.2059376560331102,
+   "avg_price": 0.4525688273085562,
+   "opened": "2026-12-10 07:11 UTC",
+   "mark": 0.645,
+   "value": 0.2935,
+   "upnl": 0.0876
   },
   "31024672339375872057221321211085622849871862665157230984474981479959954849183": {
    "title": "Will Manchester City be relegated from the Premier League in 2026-27?",
@@ -2276,6 +2288,19 @@
    "value": 0.2894,
    "upnl": -0.0031
   },
+  "107284318603127824141296897317338592741299671696589656327590665033388481497376": {
+   "title": "Will FURIA Win the PGL Major Singapore 2026?",
+   "outcome": "No",
+   "slug": "will-furia-win-the-pgl-major-singapore-2026-1793811600000",
+   "condition_id": "0x6e5b18328f3cabd4346eaa6be8beaed29ab8964824b8658443ae4e6b7999222b",
+   "shares": 0.3618753592419498,
+   "cost": 0.28447801253412125,
+   "avg_price": 0.7861215340277404,
+   "opened": "2026-12-10 13:41 UTC",
+   "mark": 0.785,
+   "value": 0.2841,
+   "upnl": -0.0004
+  },
   "44991195699316243719993203640122008234451471953717291185699673723888479341417": {
    "title": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election?",
    "outcome": "No",
@@ -2285,9 +2310,9 @@
    "cost": 0.2752021093878039,
    "avg_price": 0.8259125784398855,
    "opened": "2026-12-10 00:34 UTC",
-   "mark": 0.83,
-   "value": 0.2766,
-   "upnl": 0.0014
+   "mark": 0.8305,
+   "value": 0.2767,
+   "upnl": 0.0015
   },
   "10587050305380309563614519273541207626880842755623480027022923765789513371046": {
    "title": "Will the highest score achieved by an Anthropic Claude model on Humanity’s Last Exam in 2026 be 70% or higher?",
@@ -2311,9 +2336,9 @@
    "cost": 0.24847903018823642,
    "avg_price": 0.7404444444444443,
    "opened": "2026-12-10 22:03 UTC",
-   "mark": 0.799,
-   "value": 0.2681,
-   "upnl": 0.0196
+   "mark": 0.797,
+   "value": 0.2675,
+   "upnl": 0.019
   },
   "628832493712955663976512627675418425530644538295011208963465805853460791297": {
    "title": "Will Microsoft default before 2028?",
@@ -2337,9 +2362,9 @@
    "cost": 0.28913395127331626,
    "avg_price": 0.345,
    "opened": "2026-12-11 08:08 UTC",
-   "mark": 0.318,
-   "value": 0.2665,
-   "upnl": -0.0226
+   "mark": 0.3175,
+   "value": 0.2661,
+   "upnl": -0.023
   },
   "7372974787747703468363173511100619071382102470973414293127030322668458888034": {
    "title": "Will OpenAI have a #1 AI model by December 31, 2026?",
@@ -2350,9 +2375,9 @@
    "cost": 0.2618960395227956,
    "avg_price": 0.955,
    "opened": "2026-12-11 10:02 UTC",
-   "mark": 0.967,
-   "value": 0.2652,
-   "upnl": 0.0033
+   "mark": 0.968,
+   "value": 0.2655,
+   "upnl": 0.0036
   },
   "30581823868281565048729485297412968782743637908735485415541567619139253568202": {
    "title": "Israel military action against Syria by December 31, 2026?",
@@ -2380,19 +2405,6 @@
    "value": 0.2605,
    "upnl": -0.0089
   },
-  "662536446876148137125880141261414530461658537345552746440771374758378864641": {
-   "title": "Will Trump and Xi hug at the G20?",
-   "outcome": "No",
-   "slug": "will-trump-and-xi-hug-at-the-g20",
-   "condition_id": "0x0176fb7aa358f2a7b5aa7ef5d98643e432000000000000000000000000000000",
-   "shares": 0.3131838911295257,
-   "cost": 0.26098803596626363,
-   "avg_price": 0.8333379952110146,
-   "opened": "2026-12-09 21:22 UTC",
-   "mark": 0.825,
-   "value": 0.2584,
-   "upnl": -0.0026
-  },
   "1159779363551772625584499345185763184380175578325364908176498211796876788225": {
    "title": "Will David Lisnard win the most votes in the first round of the 2027 French presidential election from Provence-Alpes-Côte d'Azur?",
    "outcome": "No",
@@ -2418,6 +2430,19 @@
    "mark": 0.9045,
    "value": 0.254,
    "upnl": -0.0055
+  },
+  "662536446876148137125880141261414530461658537345552746440771374758378864641": {
+   "title": "Will Trump and Xi hug at the G20?",
+   "outcome": "No",
+   "slug": "will-trump-and-xi-hug-at-the-g20",
+   "condition_id": "0x0176fb7aa358f2a7b5aa7ef5d98643e432000000000000000000000000000000",
+   "shares": 0.3131838911295257,
+   "cost": 0.26098803596626363,
+   "avg_price": 0.8333379952110146,
+   "opened": "2026-12-09 21:22 UTC",
+   "mark": 0.81,
+   "value": 0.2537,
+   "upnl": -0.0073
   },
   "91971728418715134256105153378183216597842097275678228086527425173492905342110": {
    "title": "Will at least 15 ships transit the Strait of Hormuz on any day by December 31, 2026?",
@@ -2445,19 +2470,6 @@
    "value": 0.2488,
    "upnl": 0.002
   },
-  "980456961931646158283836299989701771706481564122182252153605523706998080377": {
-   "title": "Will Nvidia run an Ad during Super Bowl LXI?",
-   "outcome": "Yes",
-   "slug": "will-nvidia-run-an-ad-during-super-bowl-lxi",
-   "condition_id": "0x1f47225021e5116effdf647ae8119c906ef79127ff63149d2143f1a20294aa65",
-   "shares": 0.5067524015798762,
-   "cost": 0.07565692425161882,
-   "avg_price": 0.14929761361909105,
-   "opened": "2026-12-10 06:55 UTC",
-   "mark": 0.482,
-   "value": 0.2443,
-   "upnl": 0.1686
-  },
   "59070453975259762811809790754253232822368278417080671645430203111823886369366": {
    "title": "Will the Swiss National Bank increase the SNB policy rate by 25 bps at the March meeting?",
    "outcome": "No",
@@ -2467,9 +2479,9 @@
    "cost": 0.19691102869730043,
    "avg_price": 0.48,
    "opened": "2026-12-10 02:44 UTC",
-   "mark": 0.595,
-   "value": 0.2441,
-   "upnl": 0.0472
+   "mark": 0.6,
+   "value": 0.2461,
+   "upnl": 0.0492
   },
   "53169650308038485717188635841492001216014955438959398613809895984048644588704": {
    "title": "Will OpenAI be the best AI lab at the end of January 2027?",
@@ -2480,9 +2492,22 @@
    "cost": 0.2221479666713074,
    "avg_price": 0.876,
    "opened": "2026-12-10 11:13 UTC",
-   "mark": 0.958,
-   "value": 0.2429,
-   "upnl": 0.0208
+   "mark": 0.959,
+   "value": 0.2432,
+   "upnl": 0.0211
+  },
+  "980456961931646158283836299989701771706481564122182252153605523706998080377": {
+   "title": "Will Nvidia run an Ad during Super Bowl LXI?",
+   "outcome": "Yes",
+   "slug": "will-nvidia-run-an-ad-during-super-bowl-lxi",
+   "condition_id": "0x1f47225021e5116effdf647ae8119c906ef79127ff63149d2143f1a20294aa65",
+   "shares": 0.5067524015798762,
+   "cost": 0.07565692425161882,
+   "avg_price": 0.14929761361909105,
+   "opened": "2026-12-10 06:55 UTC",
+   "mark": 0.477,
+   "value": 0.2417,
+   "upnl": 0.166
   },
   "43918142880982627024408935055779003539836805159166971570915149322555480383885": {
    "title": "Will NVIDIA close below its pre-Jensen return closing low by December 18, 2026?",
@@ -2493,9 +2518,22 @@
    "cost": 0.14442782358678408,
    "avg_price": 0.45,
    "opened": "2026-12-09 21:46 UTC",
-   "mark": 0.745,
-   "value": 0.2391,
-   "upnl": 0.0947
+   "mark": 0.74,
+   "value": 0.2375,
+   "upnl": 0.0931
+  },
+  "728216586583950350595456691683815304273782155955165475051000415901399908353": {
+   "title": "Will GPT Astra 6.3+ debut in the top 20 of the Text Arena leaderboard by June 30, 2027?",
+   "outcome": "No",
+   "slug": "will-gpt-astra-6pt3-debut-in-the-top-20-of-the-text-arena-leaderboard-by-june-30-2027",
+   "condition_id": "0x019c27ee6b7e6d651a2ceb5aa45e088f1f000000000000000000000000000000",
+   "shares": 0.4128961482387458,
+   "cost": 0.3277853362170454,
+   "avg_price": 0.7938687188418928,
+   "opened": "2026-12-10 03:14 UTC",
+   "mark": 0.57,
+   "value": 0.2354,
+   "upnl": -0.0924
   },
   "108568031246353523959856917477506013727627823872397081210166948659242005921941": {
    "title": "Will the highest score achieved by a Google Gemini model on Humanity’s Last Exam in 2026 be 60% or higher?",
@@ -2509,19 +2547,6 @@
    "mark": 0.47,
    "value": 0.2351,
    "upnl": -0.065
-  },
-  "728216586583950350595456691683815304273782155955165475051000415901399908353": {
-   "title": "Will GPT Astra 6.3+ debut in the top 20 of the Text Arena leaderboard by June 30, 2027?",
-   "outcome": "No",
-   "slug": "will-gpt-astra-6pt3-debut-in-the-top-20-of-the-text-arena-leaderboard-by-june-30-2027",
-   "condition_id": "0x019c27ee6b7e6d651a2ceb5aa45e088f1f000000000000000000000000000000",
-   "shares": 0.4128961482387458,
-   "cost": 0.3277853362170454,
-   "avg_price": 0.7938687188418928,
-   "opened": "2026-12-10 03:14 UTC",
-   "mark": 0.555,
-   "value": 0.2292,
-   "upnl": -0.0986
   },
   "56442412784812624072696207165665016888101165421210520339746392832461410630004": {
    "title": "GTA VI Online released by June 30, 2027?",
@@ -2575,19 +2600,6 @@
    "value": 0.2202,
    "upnl": 0.0038
   },
-  "88922749738851827380558996111059612056057561519343608094293469765132530772389": {
-   "title": "Houthis capture Taiz city by January 31, 2027?",
-   "outcome": "No",
-   "slug": "houthis-capture-taiz-city-by-january-31-2027",
-   "condition_id": "0xbe942473b2f7300cd456ccc94fe4876c3d12e69b4420ff25f16d8e625410b5e2",
-   "shares": 0.32931497273644755,
-   "cost": 0.22393418146078437,
-   "avg_price": 0.68,
-   "opened": "2026-12-11 05:42 UTC",
-   "mark": 0.65,
-   "value": 0.2141,
-   "upnl": -0.0098
-  },
   "4490814605255437721834697885721415304560272885486538452196463752914904507037": {
    "title": "Predict.fun FDV above $600M one day after launch?",
    "outcome": "Yes",
@@ -2597,9 +2609,22 @@
    "cost": 0.17520016719789133,
    "avg_price": 0.692,
    "opened": "2026-12-11 07:08 UTC",
-   "mark": 0.82,
-   "value": 0.2076,
-   "upnl": 0.0324
+   "mark": 0.864,
+   "value": 0.2187,
+   "upnl": 0.0435
+  },
+  "88922749738851827380558996111059612056057561519343608094293469765132530772389": {
+   "title": "Houthis capture Taiz city by January 31, 2027?",
+   "outcome": "No",
+   "slug": "houthis-capture-taiz-city-by-january-31-2027",
+   "condition_id": "0xbe942473b2f7300cd456ccc94fe4876c3d12e69b4420ff25f16d8e625410b5e2",
+   "shares": 0.32931497273644755,
+   "cost": 0.22393418146078437,
+   "avg_price": 0.68,
+   "opened": "2026-12-11 05:42 UTC",
+   "mark": 0.645,
+   "value": 0.2124,
+   "upnl": -0.0115
   },
   "111541555478295663779436979769417461196771133482890082701639382407172401109229": {
    "title": "Will Iran target an Arab country by December 31, 2026?",
@@ -2610,22 +2635,9 @@
    "cost": 0.29425557361196897,
    "avg_price": 0.5388615765450797,
    "opened": "2026-12-10 11:59 UTC",
-   "mark": 0.38,
-   "value": 0.2075,
-   "upnl": -0.0868
-  },
-  "525896991778287135705882675625056740524883407931866141273487648159162171392": {
-   "title": "Senate passes bill to block AI model releases by December 31, 2027?",
-   "outcome": "Yes",
-   "slug": "senate-passes-bill-to-block-ai-model-releases-by-december-31-2027",
-   "condition_id": "0x0129a5ab90b8d59b89866bbb3b21d38151000000000000000000000000000000",
-   "shares": 0.4412916751116735,
-   "cost": 0.18092958679578613,
-   "avg_price": 0.41,
-   "opened": "2026-12-10 01:22 UTC",
-   "mark": 0.47,
-   "value": 0.2074,
-   "upnl": 0.0265
+   "mark": 0.385,
+   "value": 0.2102,
+   "upnl": -0.0841
   },
   "788249388331821618570755320574645098313491813324156689278954130683054784513": {
    "title": "Cho Jung-tai announced resignation or removal by December 31, 2027?",
@@ -2640,35 +2652,35 @@
    "value": 0.2061,
    "upnl": -0.0029
   },
-  "96486880374061956275087799183117793589275559212182469204796083162703380733999": {
-   "title": "Predict.fun FDV above $600M one day after launch?",
-   "outcome": "No",
-   "slug": "predictfun-fdv-above-600m-one-day-after-launch",
-   "condition_id": "0xa94cb7859bc740f711ff5770705b60db07c606d785eda205c7623b854ad943bd",
-   "shares": 1.122299633487653,
-   "cost": 0.25311019785658956,
-   "avg_price": 0.22552818365450725,
-   "opened": "2026-12-11 05:16 UTC",
-   "mark": 0.18,
-   "value": 0.202,
-   "upnl": -0.0511
+  "525896991778287135705882675625056740524883407931866141273487648159162171392": {
+   "title": "Senate passes bill to block AI model releases by December 31, 2027?",
+   "outcome": "Yes",
+   "slug": "senate-passes-bill-to-block-ai-model-releases-by-december-31-2027",
+   "condition_id": "0x0129a5ab90b8d59b89866bbb3b21d38151000000000000000000000000000000",
+   "shares": 0.4412916751116735,
+   "cost": 0.18092958679578613,
+   "avg_price": 0.41,
+   "opened": "2026-12-10 01:22 UTC",
+   "mark": 0.455,
+   "value": 0.2008,
+   "upnl": 0.0199
   }
  },
  "stats": {
-  "buys": 1050,
+  "buys": 1057,
   "sells": 0,
   "resolved": 144,
-  "bought_usd": 156.7075,
+  "bought_usd": 157.0836,
   "sold_usd": 0.0,
   "realized_pnl": 7.9025,
   "slippage_sum_c": -681.46,
-  "delay_sum_min": 57441.1,
-  "below_real_min": 1013,
+  "delay_sum_min": 57705.7,
+  "below_real_min": 1020,
   "merges": 56,
   "merged_usd": 17.0775,
-  "expired_orders": 620,
-  "avg_slippage_c": -0.649,
-  "avg_delay_min": 54.71
+  "expired_orders": 622,
+  "avg_slippage_c": -0.645,
+  "avg_delay_min": 54.59
  },
  "daily": {
   "2026-12-09": {
@@ -2684,125 +2696,13 @@
    "realized_pnl": -2.6364
   },
   "2026-12-11": {
-   "buys": 208,
+   "buys": 215,
    "sells": 0,
-   "bought_usd": 19.3585,
+   "bought_usd": 19.7346,
    "realized_pnl": -4.6224
   }
  },
  "trades": [
-  {
-   "time": "2026-12-10 23:10 UTC",
-   "his_time": "2026-12-10 22:30 UTC",
-   "delay_min": 39.6,
-   "side": "BUY",
-   "title": "Trump declassifies new UFO files by December 31?",
-   "outcome": "No",
-   "his_price": 0.19,
-   "our_price": 0.19,
-   "slippage_c": 0.0,
-   "his_usd": 15.2,
-   "pct_of_his_book": 0.004,
-   "our_usd": 0.0401,
-   "shares": 0.2111,
-   "fill": "maker (traded at his price)",
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-10 23:10 UTC",
-   "side": "RESOLVED",
-   "title": "Dota 2: Natus Vincere vs Team Liquid (BO3) - DreamLeague Playoffs",
-   "outcome": "Team Liquid",
-   "our_price": 1,
-   "our_usd": 0.0872,
-   "pnl": 0.0349,
-   "shares": 0.0872
-  },
-  {
-   "time": "2026-12-10 23:12 UTC",
-   "his_time": "2026-12-10 23:09 UTC",
-   "delay_min": 2.2,
-   "side": "BUY",
-   "title": "Boxing: Jake Paul vs. Cédric Doumbé",
-   "outcome": "Doumbé",
-   "his_price": 0.36,
-   "our_price": 0.36,
-   "slippage_c": 0.0,
-   "his_usd": 32.76,
-   "pct_of_his_book": 0.0085,
-   "our_usd": 0.0857,
-   "shares": 0.2382,
-   "fill": "maker (traded at his price)",
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-10 23:14 UTC",
-   "his_time": "2026-12-10 23:11 UTC",
-   "delay_min": 2.8,
-   "side": "BUY",
-   "title": "Will Trump meet with Gadi Eisenkot by December 31, 2026?",
-   "outcome": "No",
-   "his_price": 0.34,
-   "our_price": 0.34,
-   "slippage_c": 0.0,
-   "his_usd": 34.0,
-   "pct_of_his_book": 0.0088,
-   "our_usd": 0.0887,
-   "shares": 0.2608,
-   "fill": "maker (traded at his price)",
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-10 23:16 UTC",
-   "his_time": "2026-12-10 23:14 UTC",
-   "delay_min": 1.6,
-   "side": "BUY",
-   "title": "Will Variational launch a token by December 31, 2026?",
-   "outcome": "Yes",
-   "his_price": 0.743,
-   "our_price": 0.717,
-   "slippage_c": -2.6,
-   "his_usd": 118.92,
-   "pct_of_his_book": 0.0307,
-   "our_usd": 0.3102,
-   "shares": 0.4326,
-   "fill": "taker (ask at or below his price)",
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-10 23:16 UTC",
-   "his_time": "2026-12-10 22:30 UTC",
-   "delay_min": 45.5,
-   "side": "BUY",
-   "title": "Trump declassifies new UFO files by December 31?",
-   "outcome": "No",
-   "his_price": 0.18,
-   "our_price": 0.18,
-   "slippage_c": 0.0,
-   "his_usd": 21.72,
-   "pct_of_his_book": 0.0057,
-   "our_usd": 0.0573,
-   "shares": 0.3184,
-   "fill": "maker (traded at his price)",
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-10 23:16 UTC",
-   "his_time": "2026-12-10 23:09 UTC",
-   "delay_min": 6.5,
-   "side": "BUY",
-   "title": "Will Grand Theft Auto VI win Best Narrative at the 2026 Game Awards?",
-   "outcome": "Yes",
-   "his_price": 0.76,
-   "our_price": 0.76,
-   "slippage_c": 0.0,
-   "his_usd": 7.6,
-   "pct_of_his_book": 0.002,
-   "our_usd": 0.0199,
-   "shares": 0.0262,
-   "fill": "maker (traded at his price)",
-   "below_real_min": true
-  },
   {
    "time": "2026-12-10 23:18 UTC",
    "his_time": "2026-12-10 22:59 UTC",
@@ -7288,49 +7188,128 @@
    "shares": 0.0554,
    "fill": "maker (traded at his price)",
    "below_real_min": true
+  },
+  {
+   "time": "2026-12-11 10:40 UTC",
+   "his_time": "2026-12-11 10:22 UTC",
+   "delay_min": 18.1,
+   "side": "BUY",
+   "title": "Will FURIA Win the PGL Major Singapore 2026?",
+   "outcome": "No",
+   "his_price": 0.7800000075,
+   "our_price": 0.78,
+   "slippage_c": 0.0,
+   "his_usd": 12.44,
+   "pct_of_his_book": 0.0031,
+   "our_usd": 0.0313,
+   "shares": 0.0401,
+   "fill": "maker (traded at his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-11 10:40 UTC",
+   "his_time": "2026-12-11 10:23 UTC",
+   "delay_min": 16.8,
+   "side": "BUY",
+   "title": "Will FURIA Win the PGL Major Singapore 2026?",
+   "outcome": "No",
+   "his_price": 0.78,
+   "our_price": 0.78,
+   "slippage_c": 0.0,
+   "his_usd": 65.55,
+   "pct_of_his_book": 0.0163,
+   "our_usd": 0.1646,
+   "shares": 0.211,
+   "fill": "maker (traded at his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-11 10:42 UTC",
+   "his_time": "2026-12-11 10:38 UTC",
+   "delay_min": 4.1,
+   "side": "BUY",
+   "title": "Predict.fun FDV above $500M one day after launch?",
+   "outcome": "No",
+   "his_price": 0.122,
+   "our_price": 0.122,
+   "slippage_c": 0.0,
+   "his_usd": 14.64,
+   "pct_of_his_book": 0.0036,
+   "our_usd": 0.0367,
+   "shares": 0.3008,
+   "fill": "maker (traded at his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-11 10:44 UTC",
+   "his_time": "2026-12-11 08:12 UTC",
+   "delay_min": 151.8,
+   "side": "BUY",
+   "title": "Will \"Zero A.D.\" Opening Weekend Box Office be between 12m and 14m?",
+   "outcome": "No",
+   "his_price": 0.6299999924,
+   "our_price": 0.63,
+   "slippage_c": 0.0,
+   "his_usd": 19.99,
+   "pct_of_his_book": 0.005,
+   "our_usd": 0.0506,
+   "shares": 0.0803,
+   "fill": "maker (traded at his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-11 10:44 UTC",
+   "his_time": "2026-12-11 10:39 UTC",
+   "delay_min": 5.3,
+   "side": "BUY",
+   "title": "Will \"Zero A.D.\" Opening Weekend Box Office be between 12m and 14m?",
+   "outcome": "No",
+   "his_price": 0.6299999901,
+   "our_price": 0.63,
+   "slippage_c": 0.0,
+   "his_usd": 12.19,
+   "pct_of_his_book": 0.003,
+   "our_usd": 0.0306,
+   "shares": 0.0485,
+   "fill": "maker (traded at his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-11 10:50 UTC",
+   "his_time": "2026-12-11 09:59 UTC",
+   "delay_min": 51.0,
+   "side": "BUY",
+   "title": "Will Vesna Spasojević Brkić be the next Prime Minister of Serbia?",
+   "outcome": "No",
+   "his_price": 0.8630000009,
+   "our_price": 0.863,
+   "slippage_c": 0.0,
+   "his_usd": 11.94,
+   "pct_of_his_book": 0.003,
+   "our_usd": 0.03,
+   "shares": 0.0348,
+   "fill": "maker (traded at his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-11 10:50 UTC",
+   "his_time": "2026-12-11 10:33 UTC",
+   "delay_min": 17.5,
+   "side": "BUY",
+   "title": "Will \"Dune: Part Three\" + \"Avengers: Doomsday\" Combined Opening Weekend Box Office be between 550m and 600m?",
+   "outcome": "No",
+   "his_price": 0.65,
+   "our_price": 0.65,
+   "slippage_c": 0.0,
+   "his_usd": 12.86,
+   "pct_of_his_book": 0.0032,
+   "our_usd": 0.0323,
+   "shares": 0.0496,
+   "fill": "maker (traded at his price)",
+   "below_real_min": true
   }
  ],
  "skipped": [
-  {
-   "time": "2026-12-10 20:01 UTC",
-   "side": "BUY",
-   "title": "Will exactly 3 Knesset members abstain or not vote on the new Israeli government?",
-   "outcome": "Yes",
-   "his_usd": 2.64,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-10 20:01 UTC",
-   "side": "BUY",
-   "title": "Will exactly 1 Knesset member abstain or not vote on the new Israeli government?",
-   "outcome": "Yes",
-   "his_usd": 0.15,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-10 20:01 UTC",
-   "side": "BUY",
-   "title": "Will exactly 2 Knesset members abstain or not vote on the new Israeli government?",
-   "outcome": "Yes",
-   "his_usd": 0.21,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-10 20:01 UTC",
-   "side": "BUY",
-   "title": "Will Philadelphia 76ers win the 2027 NBA Finals?",
-   "outcome": "Yes",
-   "his_usd": 0.95,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
-  {
-   "time": "2026-12-10 20:01 UTC",
-   "side": "BUY",
-   "title": "Will Celonis IPO before 2028?",
-   "outcome": "Yes",
-   "his_usd": 3.38,
-   "reason": "copy would be under $0.01 (his trade too small)"
-  },
   {
    "time": "2026-12-10 20:01 UTC",
    "side": "BUY",
@@ -9689,6 +9668,46 @@
    "title": "Will Likud join the new Israeli government within 60 days of its formation?",
    "outcome": "Yes",
    "his_usd": 1.0,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-11 10:38 UTC",
+   "side": "BUY",
+   "title": "Predict.fun FDV above $500M one day after launch?",
+   "outcome": "No",
+   "his_usd": 1.25,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-11 10:38 UTC",
+   "side": "BUY",
+   "title": "Predict.fun FDV above $500M one day after launch?",
+   "outcome": "No",
+   "his_usd": 2.48,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-11 10:41 UTC",
+   "side": "BUY",
+   "title": "Predict.fun FDV above $500M one day after launch?",
+   "outcome": "No",
+   "his_usd": 1.37,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-11 10:44 UTC",
+   "side": "BUY",
+   "title": "Will Pete Hegseth leave the Trump administration before 2028?",
+   "outcome": "Yes",
+   "his_usd": 2.83,
+   "reason": "copy would be under $0.01 (his trade too small)"
+  },
+  {
+   "time": "2026-12-11 10:48 UTC",
+   "side": "BUY",
+   "title": "Will \"Dune: Part Three\" + \"Avengers: Doomsday\" Combined Opening Weekend Box Office be between 550m and 600m?",
+   "outcome": "No",
+   "his_usd": 0.36,
    "reason": "copy would be under $0.01 (his trade too small)"
   }
  ],
