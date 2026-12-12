@@ -1,9 +1,9 @@
 {
  "started": 1796843178,
- "updated": "2026-12-12 07:39 UTC",
- "equity": 1006.11,
+ "updated": "2026-12-12 07:51 UTC",
+ "equity": 1006.06,
  "return_pct": 0.61,
- "cash": 905.03,
+ "cash": 904.79,
  "config": {
   "mode": "maker",
   "ai_model": null,
@@ -2052,14 +2052,20 @@
    "time": "2026-12-12 07:39 UTC",
    "equity": 1006.11,
    "cash": 905.03
+  },
+  {
+   "ts": 1797061790,
+   "time": "2026-12-12 07:49 UTC",
+   "equity": 1006.04,
+   "cash": 904.79
   }
  ],
  "errors": [],
  "grok_calls": null,
- "open_positions": 537,
- "open_orders": 75,
- "reserved_in_orders": 4.2795,
- "positions_value": 96.8,
+ "open_positions": 538,
+ "open_orders": 73,
+ "reserved_in_orders": 4.1366,
+ "positions_value": 97.14,
  "positions": {
   "54892629532396715672060844552184409083592827625930470370999146720346626910259": {
    "title": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
@@ -2083,9 +2089,9 @@
    "cost": 3.77899195273015,
    "avg_price": 0.9970000000000001,
    "opened": "2026-12-09 19:12 UTC",
-   "mark": 0.994,
-   "value": 3.7676,
-   "upnl": -0.0114
+   "mark": 0.9945,
+   "value": 3.7695,
+   "upnl": -0.0095
   },
   "38920824596940566520627325808924938453425845390003657036912369412019539683738": {
    "title": "Iran full airspace closure by December 31?",
@@ -2122,22 +2128,9 @@
    "cost": 1.9364840823479774,
    "avg_price": 0.8210548995182154,
    "opened": "2026-12-11 10:50 UTC",
-   "mark": 0.8585,
-   "value": 2.0248,
-   "upnl": 0.0883
-  },
-  "107611718827122648054453932630630837300321715041050162540262769353155932472932": {
-   "title": "Marco Rubio out as Secretary of State by March 31, 2027?",
-   "outcome": "No",
-   "slug": "marco-rubio-out-as-secretary-of-state-by-march-31-2027",
-   "condition_id": "0xb598dfa814345579ff96e04c4d2b08605867d9740e18f91073960f3004261d4d",
-   "shares": 2.0706411005534426,
-   "cost": 1.4961244005245005,
-   "avg_price": 0.7225416322145906,
-   "opened": "2026-12-11 03:00 UTC",
-   "mark": 0.665,
-   "value": 1.377,
-   "upnl": -0.1191
+   "mark": 0.859,
+   "value": 2.026,
+   "upnl": 0.0895
   },
   "1195695978892971032160692726780872321918997877881937783318472479895610982913": {
    "title": "Will FK Dynamo Kyiv win on 2026-12-12?",
@@ -2152,6 +2145,19 @@
    "value": 1.3665,
    "upnl": 0.0014
   },
+  "10127954609132392083705707240208084573872164908801954773912779163086022872767": {
+   "title": "Predict.fun FDV above $1B one day after launch?",
+   "outcome": "No",
+   "slug": "predictfun-fdv-above-1b-one-day-after-launch",
+   "condition_id": "0x22f1b2d9494340727bd949b2be955d42c643442eb581edbc3b6085315cea227a",
+   "shares": 1.5190716838592022,
+   "cost": 0.9602892790888958,
+   "avg_price": 0.632155341510468,
+   "opened": "2026-12-11 19:00 UTC",
+   "mark": 0.8935,
+   "value": 1.3573,
+   "upnl": 0.397
+  },
   "50345176189042337927475842475664812812548983536464822870885517875314387094745": {
    "title": "Will the average Ornn H200 rental price in December 2026 be above $6.00?",
    "outcome": "No",
@@ -2165,18 +2171,18 @@
    "value": 1.3418,
    "upnl": 0.6664
   },
-  "10127954609132392083705707240208084573872164908801954773912779163086022872767": {
-   "title": "Predict.fun FDV above $1B one day after launch?",
+  "107611718827122648054453932630630837300321715041050162540262769353155932472932": {
+   "title": "Marco Rubio out as Secretary of State by March 31, 2027?",
    "outcome": "No",
-   "slug": "predictfun-fdv-above-1b-one-day-after-launch",
-   "condition_id": "0x22f1b2d9494340727bd949b2be955d42c643442eb581edbc3b6085315cea227a",
-   "shares": 1.5190716838592022,
-   "cost": 0.9602892790888958,
-   "avg_price": 0.632155341510468,
-   "opened": "2026-12-11 19:00 UTC",
-   "mark": 0.8505,
-   "value": 1.292,
-   "upnl": 0.3317
+   "slug": "marco-rubio-out-as-secretary-of-state-by-march-31-2027",
+   "condition_id": "0xb598dfa814345579ff96e04c4d2b08605867d9740e18f91073960f3004261d4d",
+   "shares": 2.0706411005534426,
+   "cost": 1.4961244005245005,
+   "avg_price": 0.7225416322145906,
+   "opened": "2026-12-11 03:00 UTC",
+   "mark": 0.625,
+   "value": 1.2942,
+   "upnl": -0.2019
   },
   "57215896395961892590587881975134811480859693216952469706292999050590981348372": {
    "title": "Will the Fed decrease interest rates by 50+ bps after the March 2027 meeting?",
@@ -2213,9 +2219,9 @@
    "cost": 0.9605903009521861,
    "avg_price": 0.754394248383363,
    "opened": "2026-12-11 21:51 UTC",
-   "mark": 0.892,
-   "value": 1.1358,
-   "upnl": 0.1752
+   "mark": 0.8925,
+   "value": 1.1364,
+   "upnl": 0.1758
   },
   "75686576137347780303653718777684177793992055656359096933907367439815035277019": {
    "title": "Will Russia enter Oleksiievo-Druzhkivka by December 31?",
@@ -2304,9 +2310,9 @@
    "cost": 0.7384532985845629,
    "avg_price": 0.8829177634144093,
    "opened": "2026-12-10 07:39 UTC",
-   "mark": 0.8,
-   "value": 0.6691,
-   "upnl": -0.0694
+   "mark": 0.805,
+   "value": 0.6733,
+   "upnl": -0.0652
   },
   "68824290388674385176467771482523926661374466006709550624998958447771606894467": {
    "title": "Will Anthropic's valuation hit (HIGH) $1.75T by December 31?",
@@ -2343,9 +2349,9 @@
    "cost": 0.6832409099169429,
    "avg_price": 0.749097170721808,
    "opened": "2026-12-10 13:11 UTC",
-   "mark": 0.7125,
-   "value": 0.6499,
-   "upnl": -0.0333
+   "mark": 0.712,
+   "value": 0.6494,
+   "upnl": -0.0338
   },
   "1199347462411297708554261536383728106465549157776408995359587839035010188289": {
    "title": "Will \"Zero A.D.\" Opening Weekend Box Office be between 14m and 16m?",
@@ -2356,9 +2362,9 @@
    "cost": 0.3609325397030575,
    "avg_price": 0.5527270792302147,
    "opened": "2026-12-10 02:08 UTC",
-   "mark": 0.985,
-   "value": 0.6432,
-   "upnl": 0.2823
+   "mark": 0.9855,
+   "value": 0.6435,
+   "upnl": 0.2826
   },
   "85494289623077932570542779353538752434810038211698982640294597360130202318185": {
    "title": "Houthis capture Taiz city by December 31?",
@@ -2490,19 +2496,6 @@
    "value": 0.5932,
    "upnl": 0.1028
   },
-  "39327093648989475248440677391796784378243177545825434991706549573320777654762": {
-   "title": "Will Dejan Šoškić be the next Prime Minister of Serbia?",
-   "outcome": "No",
-   "slug": "will-dejan-soskic-be-the-next-prime-minister-of-serbia",
-   "condition_id": "0x0a9dca54cd3c0a1075cef28fe33f25717d88cceb9e085b214ebb8ae4e4c57575",
-   "shares": 0.9423370430873689,
-   "cost": 0.49908543627781105,
-   "avg_price": 0.5296251908368822,
-   "opened": "2026-12-10 03:44 UTC",
-   "mark": 0.628,
-   "value": 0.5918,
-   "upnl": 0.0927
-  },
   "47034705777262302248739812475828301403931945490961704621288249494369140063821": {
    "title": "Will the Fed hike-hike-hike in the next three decisions (Dec-Jan-Mar)?",
    "outcome": "No",
@@ -2515,6 +2508,19 @@
    "mark": 0.61,
    "value": 0.5884,
    "upnl": -0.0634
+  },
+  "39327093648989475248440677391796784378243177545825434991706549573320777654762": {
+   "title": "Will Dejan Šoškić be the next Prime Minister of Serbia?",
+   "outcome": "No",
+   "slug": "will-dejan-soskic-be-the-next-prime-minister-of-serbia",
+   "condition_id": "0x0a9dca54cd3c0a1075cef28fe33f25717d88cceb9e085b214ebb8ae4e4c57575",
+   "shares": 0.9423370430873689,
+   "cost": 0.49908543627781105,
+   "avg_price": 0.5296251908368822,
+   "opened": "2026-12-10 03:44 UTC",
+   "mark": 0.624,
+   "value": 0.588,
+   "upnl": 0.0889
   },
   "7608846950898785582909274075532095176117725214617040209302818735824017435557": {
    "title": "Will the average Ornn H200 rental price in March 2027 be above $5.00?",
@@ -2594,19 +2600,6 @@
    "value": 0.5361,
    "upnl": -0.0001
   },
-  "38500013893209204374529268917445139116115122381300627914404914354886340423282": {
-   "title": "Marine Le Pen French presidential odds leader on December 31?",
-   "outcome": "No",
-   "slug": "marine-le-pen-french-presidential-odds-leader-on-december-31",
-   "condition_id": "0x1651654cff5bf93ed63b4f9cc15f6edb8527cfb8ebedf34e6bf20f8001d00b09",
-   "shares": 1.8968785516358138,
-   "cost": 0.5187635372467461,
-   "avg_price": 0.2734827365723437,
-   "opened": "2026-12-11 06:40 UTC",
-   "mark": 0.2715,
-   "value": 0.515,
-   "upnl": -0.0038
-  },
   "95143949049440805515065120245245136072200903084986833252741074455111459269340": {
    "title": "AI bubble burst in 2026?",
    "outcome": "Yes",
@@ -2616,9 +2609,9 @@
    "cost": 0.3374586148158454,
    "avg_price": 0.28116222522976914,
    "opened": "2026-12-09 22:48 UTC",
-   "mark": 0.429,
-   "value": 0.5149,
-   "upnl": 0.1774
+   "mark": 0.4195,
+   "value": 0.5035,
+   "upnl": 0.166
   },
   "66258781176728735412444403396164151177030156376223046630295391075859282225814": {
    "title": "Jensen Huang announced resignation or removal again by June 30, 2027?",
@@ -2645,6 +2638,19 @@
    "mark": 0.54,
    "value": 0.4936,
    "upnl": -0.1411
+  },
+  "38500013893209204374529268917445139116115122381300627914404914354886340423282": {
+   "title": "Marine Le Pen French presidential odds leader on December 31?",
+   "outcome": "No",
+   "slug": "marine-le-pen-french-presidential-odds-leader-on-december-31",
+   "condition_id": "0x1651654cff5bf93ed63b4f9cc15f6edb8527cfb8ebedf34e6bf20f8001d00b09",
+   "shares": 1.8968785516358138,
+   "cost": 0.5187635372467461,
+   "avg_price": 0.2734827365723437,
+   "opened": "2026-12-11 06:40 UTC",
+   "mark": 0.2585,
+   "value": 0.4903,
+   "upnl": -0.0285
   },
   "79103157239196104747073990413594931391239297146300357721258809255619597918109": {
    "title": "Will China's annual inflation in 2026 be between 0.6% and 1.0%?",
@@ -2681,9 +2687,9 @@
    "cost": 0.4803297510522754,
    "avg_price": 0.9549999999999998,
    "opened": "2026-12-11 10:02 UTC",
-   "mark": 0.9505,
-   "value": 0.4781,
-   "upnl": -0.0022
+   "mark": 0.9515,
+   "value": 0.4786,
+   "upnl": -0.0017
   },
   "107284318603127824141296897317338592741299671696589656327590665033388481497376": {
    "title": "Will FURIA Win the PGL Major Singapore 2026?",
@@ -2707,9 +2713,9 @@
    "cost": 0.3389082598385945,
    "avg_price": 0.7260281939749964,
    "opened": "2026-12-10 17:25 UTC",
-   "mark": 0.9665,
-   "value": 0.4512,
-   "upnl": 0.1123
+   "mark": 0.9645,
+   "value": 0.4502,
+   "upnl": 0.1113
   },
   "15946128494692808370379785262213684499986742164253260262170841031873134184342": {
    "title": "Russia x Ukraine major prisoner exchange by December 15, 2026?",
@@ -2720,9 +2726,9 @@
    "cost": 0.5428089882312337,
    "avg_price": 0.5852304379093167,
    "opened": "2026-12-11 17:06 UTC",
-   "mark": 0.475,
-   "value": 0.4406,
-   "upnl": -0.1022
+   "mark": 0.485,
+   "value": 0.4498,
+   "upnl": -0.093
   },
   "110886177208887422065343567692189614534501207086967839884810725570463658508033": {
    "title": "Will Nscale IPO by December 31, 2027?",
@@ -2746,9 +2752,9 @@
    "cost": 0.38966782993813237,
    "avg_price": 0.812,
    "opened": "2026-12-11 22:35 UTC",
-   "mark": 0.8785,
-   "value": 0.4216,
-   "upnl": 0.0319
+   "mark": 0.8775,
+   "value": 0.4211,
+   "upnl": 0.0314
   },
   "44828422852811281770666680981761608384449393137746140942275354269230116080098": {
    "title": "Will Labor win the third-most seats in the next Victorian state election?",
@@ -2759,9 +2765,9 @@
    "cost": 0.12701556064042374,
    "avg_price": 0.29269418959835486,
    "opened": "2026-12-11 03:40 UTC",
-   "mark": 0.9625,
-   "value": 0.4177,
-   "upnl": 0.2907
+   "mark": 0.9655,
+   "value": 0.419,
+   "upnl": 0.292
   },
   "44825112363851172847030972963897959231819034701442317803808120944832501987949": {
    "title": "No AI lab announces a solution by Dec 31, 2027?",
@@ -2902,22 +2908,9 @@
    "cost": 0.4938219273785959,
    "avg_price": 0.624774385572098,
    "opened": "2026-12-12 00:47 UTC",
-   "mark": 0.455,
-   "value": 0.3596,
-   "upnl": -0.1342
-  },
-  "79218280155274379124830791798945331315645345153156373796165902075823331423999": {
-   "title": "David Lisnard French presidential odds leader on December 31?",
-   "outcome": "Yes",
-   "slug": "david-lisnard-french-presidential-odds-leader-on-december-31",
-   "condition_id": "0xa9b9f226e80dd86e3eed0cd1990fa9dc871525343c58796f2340165ff06d4728",
-   "shares": 1.3053111465501788,
-   "cost": 0.33020641365512543,
-   "avg_price": 0.25297141951773844,
-   "opened": "2026-12-11 09:42 UTC",
-   "mark": 0.2665,
-   "value": 0.3479,
-   "upnl": 0.0177
+   "mark": 0.47,
+   "value": 0.3715,
+   "upnl": -0.1223
   },
   "33475066008891314664733507812259907942817611038851943177086655732622317995291": {
    "title": "Will the Fed Pause-Hike-Pause in the next three decisions (Oct-Dec-Jan)?",
@@ -2931,6 +2924,19 @@
    "mark": 0.24,
    "value": 0.3455,
    "upnl": -0.069
+  },
+  "79218280155274379124830791798945331315645345153156373796165902075823331423999": {
+   "title": "David Lisnard French presidential odds leader on December 31?",
+   "outcome": "Yes",
+   "slug": "david-lisnard-french-presidential-odds-leader-on-december-31",
+   "condition_id": "0xa9b9f226e80dd86e3eed0cd1990fa9dc871525343c58796f2340165ff06d4728",
+   "shares": 1.3053111465501788,
+   "cost": 0.33020641365512543,
+   "avg_price": 0.25297141951773844,
+   "opened": "2026-12-11 09:42 UTC",
+   "mark": 0.263,
+   "value": 0.3433,
+   "upnl": 0.0131
   },
   "94150236679851047249606433239778112061307418731608038336914052029825330734447": {
    "title": "Will the UK’s 2026 inflation be between 3.0% and 3.4%?",
@@ -2993,9 +2999,9 @@
    "cost": 0.32091810228531203,
    "avg_price": 0.8513273208867917,
    "opened": "2026-12-11 07:08 UTC",
-   "mark": 0.846,
-   "value": 0.3189,
-   "upnl": -0.002
+   "mark": 0.8465,
+   "value": 0.3191,
+   "upnl": -0.0018
   },
   "102538487491850424790591550212489110219679828851969333270010095726524412529367": {
    "title": "Mike Johnson out as Speaker by December 31?",
@@ -3010,19 +3016,6 @@
    "value": 0.3183,
    "upnl": 0.0212
   },
-  "1124371594349614620492075962075352612646564935841337765026519052604026126336": {
-   "title": "Will Dario Amodei be the Financial Times Person of the Year for 2026?",
-   "outcome": "Yes",
-   "slug": "will-dario-amodei-be-the-financial-times-person-of-the-year-for-2026",
-   "condition_id": "0x027c5f2c558e023193bfd758f5900098f3008000000000000000000000000000",
-   "shares": 0.6290528956035631,
-   "cost": 0.32081697813816756,
-   "avg_price": 0.5100000021943312,
-   "opened": "2026-12-10 23:48 UTC",
-   "mark": 0.5,
-   "value": 0.3145,
-   "upnl": -0.0063
-  },
   "101270945685763741464524570528684871117580155150064807182112809760994454921395": {
    "title": "Predict.fun FDV above $500M one day after launch?",
    "outcome": "Yes",
@@ -3032,9 +3025,22 @@
    "cost": 0.25611331870853427,
    "avg_price": 0.7943128275884552,
    "opened": "2026-12-10 16:45 UTC",
-   "mark": 0.973,
-   "value": 0.3137,
-   "upnl": 0.0576
+   "mark": 0.9735,
+   "value": 0.3139,
+   "upnl": 0.0578
+  },
+  "1124371594349614620492075962075352612646564935841337765026519052604026126336": {
+   "title": "Will Dario Amodei be the Financial Times Person of the Year for 2026?",
+   "outcome": "Yes",
+   "slug": "will-dario-amodei-be-the-financial-times-person-of-the-year-for-2026",
+   "condition_id": "0x027c5f2c558e023193bfd758f5900098f3008000000000000000000000000000",
+   "shares": 0.6290528956035631,
+   "cost": 0.32081697813816756,
+   "avg_price": 0.5100000021943312,
+   "opened": "2026-12-10 23:48 UTC",
+   "mark": 0.495,
+   "value": 0.3114,
+   "upnl": -0.0094
   },
   "83566465050397742775774007905996283600740582933214657153049225693410534261688": {
    "title": "Will Take-Two report less than 9 million GTA VI units sold before 2027?",
@@ -3123,9 +3129,9 @@
    "cost": 0.37960817989933476,
    "avg_price": 0.7889133254688989,
    "opened": "2026-12-11 19:40 UTC",
-   "mark": 0.6215,
-   "value": 0.2991,
-   "upnl": -0.0805
+   "mark": 0.6205,
+   "value": 0.2986,
+   "upnl": -0.081
   },
   "63450941158626700416877628351936956012523843442596598541623453697624774619574": {
    "title": "Will Hyperliquid dip to $50 by December 31, 2026?",
@@ -3140,19 +3146,6 @@
    "value": 0.2912,
    "upnl": 0.043
   },
-  "728216586583950350595456691683815304273782155955165475051000415901399908353": {
-   "title": "Will GPT Astra 6.3+ debut in the top 20 of the Text Arena leaderboard by June 30, 2027?",
-   "outcome": "No",
-   "slug": "will-gpt-astra-6pt3-debut-in-the-top-20-of-the-text-arena-leaderboard-by-june-30-2027",
-   "condition_id": "0x019c27ee6b7e6d651a2ceb5aa45e088f1f000000000000000000000000000000",
-   "shares": 0.4128961482387458,
-   "cost": 0.3277853362170454,
-   "avg_price": 0.7938687188418928,
-   "opened": "2026-12-10 03:14 UTC",
-   "mark": 0.705,
-   "value": 0.2911,
-   "upnl": -0.0367
-  },
   "10587050305380309563614519273541207626880842755623480027022923765789513371046": {
    "title": "Will the highest score achieved by an Anthropic Claude model on Humanity’s Last Exam in 2026 be 70% or higher?",
    "outcome": "No",
@@ -3165,6 +3158,19 @@
    "mark": 0.77,
    "value": 0.2908,
    "upnl": 0.0037
+  },
+  "602698666365698883475446921876765315156403682372059057059981024097764114432": {
+   "title": "Will Anthropic have a #1 AI model by June 30, 2027?",
+   "outcome": "Yes",
+   "slug": "will-anthropic-have-a-1-ai-model-by-june-30-2027",
+   "condition_id": "0x01551d8800c12beafc2191e809f293c955000000000000000000000000000000",
+   "shares": 0.5188615167737048,
+   "cost": 0.22311045221269307,
+   "avg_price": 0.43,
+   "opened": "2026-12-10 07:43 UTC",
+   "mark": 0.56,
+   "value": 0.2906,
+   "upnl": 0.0675
   },
   "31024672339375872057221321211085622849871862665157230984474981479959954849183": {
    "title": "Will Manchester City be relegated from the Premier League in 2026-27?",
@@ -3179,18 +3185,18 @@
    "value": 0.2894,
    "upnl": -0.0031
   },
-  "111541555478295663779436979769417461196771133482890082701639382407172401109229": {
-   "title": "Will Iran target an Arab country by December 31, 2026?",
-   "outcome": "Yes",
-   "slug": "will-iran-target-an-arab-country-by-december-31-2026-20261127",
-   "condition_id": "0x682cb7e80ccb337f7c965ac448b29009bbb0147f933c666d73d6bf1c86fa0d21",
-   "shares": 0.5460689468686812,
-   "cost": 0.29425557361196897,
-   "avg_price": 0.5388615765450797,
-   "opened": "2026-12-10 11:59 UTC",
-   "mark": 0.525,
-   "value": 0.2867,
-   "upnl": -0.0076
+  "728216586583950350595456691683815304273782155955165475051000415901399908353": {
+   "title": "Will GPT Astra 6.3+ debut in the top 20 of the Text Arena leaderboard by June 30, 2027?",
+   "outcome": "No",
+   "slug": "will-gpt-astra-6pt3-debut-in-the-top-20-of-the-text-arena-leaderboard-by-june-30-2027",
+   "condition_id": "0x019c27ee6b7e6d651a2ceb5aa45e088f1f000000000000000000000000000000",
+   "shares": 0.4128961482387458,
+   "cost": 0.3277853362170454,
+   "avg_price": 0.7938687188418928,
+   "opened": "2026-12-10 03:14 UTC",
+   "mark": 0.7,
+   "value": 0.289,
+   "upnl": -0.0388
   },
   "498660354529084702762431825495217918693335849849556771679492897001913188353": {
    "title": "Will Anthropic (ANT) 2027 revenue be above $120B?",
@@ -3204,32 +3210,6 @@
    "mark": 0.355,
    "value": 0.2861,
    "upnl": -0.0121
-  },
-  "32820271809605684229882887935382545913380084528832383796557800972273046056113": {
-   "title": "Will Tesla run an Ad during Super Bowl LXI?",
-   "outcome": "Yes",
-   "slug": "will-tesla-run-an-ad-during-super-bowl-lxi",
-   "condition_id": "0x592ab3b7d30319a2fc17acb638525da499507f474669ec3e4ebaade88a29a477",
-   "shares": 0.5349157236736352,
-   "cost": 0.10163398749799069,
-   "avg_price": 0.19,
-   "opened": "2026-12-10 02:24 UTC",
-   "mark": 0.53,
-   "value": 0.2835,
-   "upnl": 0.1819
-  },
-  "602698666365698883475446921876765315156403682372059057059981024097764114432": {
-   "title": "Will Anthropic have a #1 AI model by June 30, 2027?",
-   "outcome": "Yes",
-   "slug": "will-anthropic-have-a-1-ai-model-by-june-30-2027",
-   "condition_id": "0x01551d8800c12beafc2191e809f293c955000000000000000000000000000000",
-   "shares": 0.5188615167737048,
-   "cost": 0.22311045221269307,
-   "avg_price": 0.43,
-   "opened": "2026-12-10 07:43 UTC",
-   "mark": 0.545,
-   "value": 0.2828,
-   "upnl": 0.0597
   },
   "69941244166394628680354602351607477410122396317456494813867243964872517847540": {
    "title": "Will Guadalajara win the 2026 Liga MX Apertura?",
@@ -3269,6 +3249,32 @@
    "mark": 0.38,
    "value": 0.2793,
    "upnl": -0.0999
+  },
+  "111541555478295663779436979769417461196771133482890082701639382407172401109229": {
+   "title": "Will Iran target an Arab country by December 31, 2026?",
+   "outcome": "Yes",
+   "slug": "will-iran-target-an-arab-country-by-december-31-2026-20261127",
+   "condition_id": "0x682cb7e80ccb337f7c965ac448b29009bbb0147f933c666d73d6bf1c86fa0d21",
+   "shares": 0.5460689468686812,
+   "cost": 0.29425557361196897,
+   "avg_price": 0.5388615765450797,
+   "opened": "2026-12-10 11:59 UTC",
+   "mark": 0.5,
+   "value": 0.273,
+   "upnl": -0.0213
+  },
+  "32820271809605684229882887935382545913380084528832383796557800972273046056113": {
+   "title": "Will Tesla run an Ad during Super Bowl LXI?",
+   "outcome": "Yes",
+   "slug": "will-tesla-run-an-ad-during-super-bowl-lxi",
+   "condition_id": "0x592ab3b7d30319a2fc17acb638525da499507f474669ec3e4ebaade88a29a477",
+   "shares": 0.5349157236736352,
+   "cost": 0.10163398749799069,
+   "avg_price": 0.19,
+   "opened": "2026-12-10 02:24 UTC",
+   "mark": 0.51,
+   "value": 0.2728,
+   "upnl": 0.1712
   },
   "628832493712955663976512627675418425530644538295011208963465805853460791297": {
    "title": "Will Microsoft default before 2028?",
@@ -3363,20 +3369,20 @@
   }
  },
  "stats": {
-  "buys": 1527,
+  "buys": 1529,
   "sells": 0,
   "resolved": 184,
-  "bought_usd": 207.904,
+  "bought_usd": 208.291,
   "sold_usd": 0.0,
   "realized_pnl": 7.1728,
   "slippage_sum_c": -984.06,
-  "delay_sum_min": 79510.6,
-  "below_real_min": 1488,
+  "delay_sum_min": 79678.1,
+  "below_real_min": 1490,
   "merges": 100,
   "merged_usd": 29.2737,
-  "expired_orders": 905,
+  "expired_orders": 907,
   "avg_slippage_c": -0.644,
-  "avg_delay_min": 52.07
+  "avg_delay_min": 52.11
  },
  "daily": {
   "2026-12-09": {
@@ -3398,47 +3404,13 @@
    "realized_pnl": -4.3743
   },
   "2026-12-12": {
-   "buys": 109,
+   "buys": 111,
    "sells": 0,
-   "bought_usd": 7.3064,
+   "bought_usd": 7.6934,
    "realized_pnl": -0.9778
   }
  },
  "trades": [
-  {
-   "time": "2026-12-11 19:04 UTC",
-   "his_time": "2026-12-11 19:03 UTC",
-   "delay_min": 1.2,
-   "side": "BUY",
-   "title": "Will Trump speak to Volodymyr Zelenskyy by December 31?",
-   "outcome": "No",
-   "his_price": 0.19,
-   "our_price": 0.04,
-   "slippage_c": -15.0,
-   "his_usd": 57.95,
-   "pct_of_his_book": 0.0147,
-   "our_usd": 0.1482,
-   "shares": 3.7043,
-   "fill": "taker (ask at or below his price)",
-   "below_real_min": true
-  },
-  {
-   "time": "2026-12-11 19:04 UTC",
-   "his_time": "2026-12-11 19:03 UTC",
-   "delay_min": 1.2,
-   "side": "BUY",
-   "title": "Will Trump speak to Volodymyr Zelenskyy by December 31?",
-   "outcome": "No",
-   "his_price": 0.18,
-   "our_price": 0.04,
-   "slippage_c": -14.0,
-   "his_usd": 17.22,
-   "pct_of_his_book": 0.0044,
-   "our_usd": 0.044,
-   "shares": 1.1006,
-   "fill": "taker (ask at or below his price)",
-   "below_real_min": true
-  },
   {
    "time": "2026-12-11 19:04 UTC",
    "his_time": "2026-12-11 17:05 UTC",
@@ -8162,6 +8134,40 @@
    "our_usd": 0.0158,
    "shares": 0.1977,
    "fill": "taker (ask at or below his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-12 07:43 UTC",
+   "his_time": "2026-12-12 05:13 UTC",
+   "delay_min": 150.4,
+   "side": "BUY",
+   "title": "Will Gambit die in Avengers: Doomsday?",
+   "outcome": "No",
+   "his_price": 0.69,
+   "our_price": 0.69,
+   "slippage_c": 0.0,
+   "his_usd": 55.2,
+   "pct_of_his_book": 0.0144,
+   "our_usd": 0.1451,
+   "shares": 0.2103,
+   "fill": "maker (traded at his price)",
+   "below_real_min": true
+  },
+  {
+   "time": "2026-12-12 07:49 UTC",
+   "his_time": "2026-12-12 07:32 UTC",
+   "delay_min": 17.1,
+   "side": "BUY",
+   "title": "Will THE ONE (1win) Win the PGL Major Singapore 2026?",
+   "outcome": "No",
+   "his_price": 0.917,
+   "our_price": 0.917,
+   "slippage_c": 0.0,
+   "his_usd": 91.7,
+   "pct_of_his_book": 0.024,
+   "our_usd": 0.2419,
+   "shares": 0.2637,
+   "fill": "maker (traded at his price)",
    "below_real_min": true
   }
  ],
