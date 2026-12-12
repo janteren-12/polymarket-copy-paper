@@ -1,9 +1,9 @@
 {
  "started": 1796568303,
- "updated": "2026-12-12 09:51 UTC",
+ "updated": "2026-12-12 10:03 UTC",
  "equity": 1000.0,
- "return_pct": 0.0,
- "cash": 997.38,
+ "return_pct": -0.0,
+ "cash": 996.39,
  "config": {
   "mode": "grok",
   "ai_model": "",
@@ -3732,6 +3732,18 @@
    "time": "2026-12-12 09:41 UTC",
    "equity": 1000.0,
    "cash": 997.38
+  },
+  {
+   "ts": 1797069228,
+   "time": "2026-12-12 09:53 UTC",
+   "equity": 1000.0,
+   "cash": 997.38
+  },
+  {
+   "ts": 1797069836,
+   "time": "2026-12-12 10:03 UTC",
+   "equity": 1000.0,
+   "cash": 996.39
   }
  ],
  "errors": [
@@ -3744,12 +3756,12 @@
   "2026-12-09": 7,
   "2026-12-10": 7,
   "2026-12-11": 3,
-  "2026-12-12": 1
+  "2026-12-12": 3
  },
- "open_positions": 1,
+ "open_positions": 2,
  "open_orders": 0,
  "reserved_in_orders": 0,
- "positions_value": 2.62,
+ "positions_value": 3.61,
  "positions": {
   "54892629532396715672060844552184409083592827625930470370999146720346626910259": {
    "title": "Will the Fed decrease interest rates by 50+ bps after the January 2027 meeting?",
@@ -3770,20 +3782,33 @@
    "mark": 0.9905,
    "value": 2.6212,
    "upnl": -0.0049
+  },
+  "113917403684850729375701048962541264762100150492461670455458957404466794274627": {
+   "title": "Bank of Japan increases interest rates by 50+ bps after the December 2026 meeting?",
+   "outcome": "No",
+   "slug": "bank-of-japan-increases-interest-rates-by-50-bps-after-the-december-2026-meeting-20260918",
+   "condition_id": "0xefe9859e4ad5d309f07127d793f39c6a97430b299b1afc4a4f738ac0d9df4fd8",
+   "shares": 0.9876825267910126,
+   "cost": 0.9847194792106396,
+   "avg_price": 0.997,
+   "opened": "2026-12-12 10:03 UTC",
+   "mark": 0.9965,
+   "value": 0.9842,
+   "upnl": -0.0005
   }
  },
  "stats": {
-  "buys": 3,
+  "buys": 4,
   "sells": 1,
   "resolved": 0,
-  "bought_usd": 3.4459,
+  "bought_usd": 4.4306,
   "sold_usd": 0.82,
   "realized_pnl": 0.0,
   "slippage_sum_c": 0.2,
-  "delay_sum_min": 3.4,
-  "below_real_min": 2,
-  "avg_slippage_c": 0.067,
-  "avg_delay_min": 1.13
+  "delay_sum_min": 5.1,
+  "below_real_min": 3,
+  "avg_slippage_c": 0.05,
+  "avg_delay_min": 1.28
  },
  "daily": {
   "2026-12-08": {
@@ -3796,6 +3821,12 @@
    "buys": 1,
    "sells": 1,
    "bought_usd": 0.9329,
+   "realized_pnl": 0.0
+  },
+  "2026-12-12": {
+   "buys": 1,
+   "sells": 0,
+   "bought_usd": 0.9847,
    "realized_pnl": 0.0
   }
  },
@@ -3870,6 +3901,26 @@
    "pnl": 0.0,
    "shares": 0.83,
    "grok_reason": "Price 0.999 leaves almost no upside; a 50+ bp Fed hike in December is very unlikely, but a tiny position can be closed at the bid. I did not search for news."
+  },
+  {
+   "time": "2026-12-12 10:03 UTC",
+   "his_time": "2026-12-12 10:02 UTC",
+   "delay_min": 1.7,
+   "side": "BUY",
+   "title": "Bank of Japan increases interest rates by 50+ bps after the December 2026 meeting?",
+   "outcome": "No",
+   "his_price": 0.997,
+   "our_price": 0.997,
+   "slippage_c": 0.0,
+   "his_usd": 766.72,
+   "pct_of_his_book": 0.0985,
+   "our_usd": 0.9847,
+   "shares": 0.9877,
+   "below_real_min": true,
+   "grok_reason": "A 50+ bp BoJ hike is very unlikely, since the BoJ moves in 25 bp steps. The meeting is days away and the price is unchanged, but the upside is only 0.3%. I ran no searches, so this rests on the BoJ's usual step size.",
+   "grok_conf": "medium",
+   "grok_prob": 0.998,
+   "grok_mult": 0.5
   }
  ],
  "skipped": [
@@ -4048,6 +4099,14 @@
    "outcome": "No",
    "his_usd": 738.84,
    "reason": "Claude SKIP (medium): Price moved from 0.72 to 0.81 ask, so most of the edge is gone. This is a same-day football match, and I did no news check."
+  },
+  {
+   "time": "2026-12-12 10:02 UTC",
+   "side": "BUY",
+   "title": "No change in Bank of Japan’s interest rates after the December 2026 meeting?",
+   "outcome": "No",
+   "his_usd": 767.49,
+   "reason": "Claude SKIP (medium): Ask is 0.999, so the upside is about 0.1% against a 100% downside on any surprise BOJ move. This is a bond-style trade with no edge left after the delay."
   }
  ],
  "closed": [
