@@ -24,13 +24,14 @@ jobs:
           python-version: "3.12"
       - name: Install Claude Code
         run: npm install -g --silent @anthropic-ai/claude-code
-      - name: Run bot every 2 minutes
+      - name: Test the bots
+        run: python -m unittest
+      - name: Run all bots every 2 minutes
         run: python -u loop.py
         env:
           RUN_MINUTES: "330"
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
-          MAX_AI_CALLS_PER_DAY: ${{ vars.MAX_AI_CALLS_PER_DAY || '40' }}
       - name: Start the next run
         if: always()
         env:

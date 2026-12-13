@@ -1,54 +1,46 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Paper copy-bot - @xtxpleasecallme</title>
+<title>Polymarket paper bots</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <style>
-body{font-family:system-ui,sans-serif;margin:0;background:#f6f7f9;color:#1d2330}
-main{max-width:1100px;margin:auto;padding:20px}
-h1{font-size:20px;margin:0 0 4px}.sub{color:#667;font-size:13px;margin-bottom:16px}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:16px}
-.k{background:#fff;border-radius:10px;padding:12px 14px;box-shadow:0 1px 2px #0001}
-.k b{display:block;font-size:22px;margin-top:4px}.k span{font-size:12px;color:#667}
-.card{background:#fff;border-radius:10px;padding:14px;margin-bottom:16px;box-shadow:0 1px 2px #0001;overflow-x:auto}
-h2{font-size:15px;margin:0 0 10px}table{border-collapse:collapse;width:100%;font-size:13px}
-th,td{text-align:left;padding:6px 8px;border-bottom:1px solid #eee;white-space:nowrap}th{color:#667;font-weight:500}
-.pos{color:#0a7d3e}.neg{color:#c0262d}td.t{white-space:normal;min-width:220px}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14171a);--ink:light-dark(#15191d,#e9edf0);--soft:light-dark(#566069,#9aa6b0);--line:light-dark(#dde2e6,#2c3339);--hi:light-dark(#e7f1ff,#1d2c40);--up:light-dark(#0a7d3e,#4cc784);--dn:light-dark(#c0262d,#ff7b80)}
+*{box-sizing:border-box}body{font:16px/1.45 system-ui,sans-serif;margin:0;background:var(--bg);color:var(--ink)}
+main{max-width:1120px;margin:auto;padding:24px 16px 48px}
+h1{font-size:30px;line-height:1.1;margin:0 0 6px}h2{font-size:20px;margin:32px 0 8px}p{margin:0 0 12px;max-width:75ch}
+.soft{color:var(--soft);font-size:14px}.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:right;padding:8px;border-bottom:1px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}
+th{color:var(--soft);font-weight:500}th:first-child,td:first-child,.l{text-align:left}.w{white-space:normal;min-width:200px}
+#b tr[data-b]{cursor:pointer}#b tr.on{background:var(--hi)}#b button{font:inherit;font-weight:600;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}
+.up{color:var(--up)}.dn{color:var(--dn)}.fig{position:relative;height:320px}
 </style></head><body><main>
-<h1>Paper copy-bot - @xtxpleasecallme</h1>
-<div style="margin:6px 0 10px"><select id="mode" style="font-size:14px;padding:4px 8px"><option value="data.json">Blind copy portfolio</option><option value="data_grok.json">Claude-decided portfolio</option><option value="data_maker.json">Limit orders at his price (fair fills)</option></select></div>
-<div class="sub" id="sub">Loading...</div>
-<div class="kpis" id="kpis"></div>
-<div class="card"><h2>Equity</h2><canvas id="eq" height="90"></canvas></div>
-<div class="card"><h2 id="posh">Open positions</h2><table id="pos"></table></div>
-<div class="card"><h2>Latest trades (full history in logs/)</h2><table id="tr"></table></div>
-<div class="card"><h2>Skipped signals</h2><table id="sk"></table></div>
-<div class="card"><h2>Errors</h2><table id="er"></table></div>
+<h1>Which strategy makes money?</h1>
+<p>Twelve bots trade on Polymarket with $1,000 of fake money each. “Random” is the yardstick. A bot needs 30 finished bets before its result means anything.</p>
+<p class="soft" id="sub">Loading…</p>
+<div class="scroll"><table id="b"></table></div>
+<h2>Value over time</h2><div class="fig"><canvas id="c"></canvas></div>
+<h2 id="dt"></h2><p id="di"></p>
+<h2>Open bets</h2><div class="scroll"><table id="p"></table></div>
+<h2>Latest trades</h2><div class="scroll"><table id="t"></table></div>
+<p class="soft" id="e"></p>
 </main><script>
-const f=(n,d=2)=>n==null?'-':Number(n).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
-const cls=n=>n>0?'pos':n<0?'neg':'';
-function table(id,cols,rows){const el=document.getElementById(id);
- if(!rows.length){el.innerHTML='<tr><td>None yet</td></tr>';return}
- el.innerHTML='<tr>'+cols.map(c=>`<th>${c[0]}</th>`).join('')+'</tr>'+rows.map(r=>'<tr>'+cols.map(c=>{const v=c[1](r);return `<td class="${c[2]?c[2](r):''}">${v??'-'}</td>`}).join('')+'</tr>').join('')}
-let chart;function load(file){fetch(file+'?'+Date.now()).then(r=>r.json()).then(s=>{
- const pos=Object.values(s.positions||{}), tr=(s.trades||[]).slice().reverse();
- const buys=tr.filter(t=>t.side==='BUY'), slip=buys.length?buys.reduce((a,t)=>a+t.slippage_c,0)/buys.length:null;
- const delay=buys.length?buys.reduce((a,t)=>a+t.delay_min,0)/buys.length:null;
- const st=s.stats||{}, realized=st.realized_pnl??tr.reduce((a,t)=>a+(t.pnl||0),0);
- const nBuys=st.buys??buys.length, nOpen=s.open_positions??pos.length;
- const avgSlip=st.avg_slippage_c??slip, avgDelay=st.avg_delay_min??delay;
- document.getElementById('posh').textContent=nOpen>pos.length?`Open positions (largest ${pos.length} of ${nOpen})`:'Open positions';
- document.getElementById('sub').textContent=`Updated ${s.updated} - started ${new Date(s.started*1000).toISOString().slice(0,16).replace('T',' ')} UTC - fake money, start $${f(s.config?.start_bankroll,0)}`;
- const k=[['Equity','$'+f(s.equity)],['Return',`<span class="${cls(s.return_pct)}">${f(s.return_pct)}%</span>`],['Cash','$'+f(s.cash)],
-  ['Realized P&L',`<span class="${cls(realized)}">$${f(realized)}</span>`],['Open positions',nOpen],['Trades copied',nBuys],
-  ['Avg slippage',avgSlip==null?'-':f(avgSlip)+'¢'],['Avg delay',avgDelay==null?'-':f(avgDelay,1)+' min']];
- if(file==='data_maker.json') k.push(['Open limit orders',s.open_orders],['Cash in orders','$'+f(s.reserved_in_orders)],['Expired orders',st.expired_orders??0]);
- document.getElementById('kpis').innerHTML=k.map(x=>`<div class="k"><span>${x[0]}</span><b>${x[1]}</b></div>`).join('');
- const h=s.equity_history||[];
- if(chart)chart.destroy();chart=new Chart(document.getElementById('eq'),{type:'line',data:{labels:h.map(x=>x.time.slice(5,16)),datasets:[{data:h.map(x=>x.equity),borderColor:'#2f6fde',pointRadius:0,tension:.2}]},options:{plugins:{legend:{display:false}},scales:{x:{ticks:{maxTicksLimit:8}}}}});
- table('pos',[['Market',p=>p.title,()=>'t'],['Side',p=>p.outcome],['Shares',p=>f(p.shares)],['Avg',p=>f(p.avg_price*100,1)+'¢'],['Now',p=>f(p.mark*100,1)+'¢'],['Cost',p=>'$'+f(p.cost)],['Value',p=>'$'+f(p.value)],['P&L',p=>'$'+f(p.upnl),p=>cls(p.upnl)],['Opened',p=>p.opened]],pos);
- table('tr',[['Time',t=>t.time],['Action',t=>t.side],['Market',t=>t.title,()=>'t'],['Side',t=>t.outcome],['His price',t=>t.his_price!=null?f(t.his_price*100,1)+'¢':'-'],['Our price',t=>f(t.our_price*100,1)+'¢'],['Slippage',t=>t.slippage_c!=null?f(t.slippage_c)+'¢':'-'],['Delay',t=>t.delay_min!=null?t.delay_min+' min':'-'],['$',t=>'$'+f(t.our_usd,t.our_usd<1?4:2)],['P&L',t=>t.pnl!=null?'$'+f(t.pnl):'-',t=>cls(t.pnl)],['Claude',t=>t.grok_reason?`${t.grok_conf||''} x${t.grok_mult??''}: ${t.grok_reason}`:'-',()=>'t']],tr);
- table('sk',[['His time',x=>x.time],['Side',x=>x.side],['Market',x=>x.title,()=>'t'],['Outcome',x=>x.outcome],['His $',x=>'$'+f(x.his_usd)],['Reason',x=>x.reason]],(s.skipped||[]).slice().reverse());
- table('er',[['Error',x=>x,()=>'t']],(s.errors||[]).slice().reverse().map(e=>e));
-}).catch(e=>{document.getElementById('sub').textContent='No data yet - waiting for first bot run.';['kpis','pos','tr','sk','er'].forEach(i=>document.getElementById(i).innerHTML='')})}
-const sel=document.getElementById('mode');sel.onchange=()=>load(sel.value);load(sel.value);
+const $=i=>document.getElementById(i),f=(n,d=2)=>n==null?'–':Number(n).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),c=n=>n>0?'up':n<0?'dn':'',pct=n=>n==null?'–':(n>0?'+':'')+f(n)+'%';
+const COL=['#2f7de1','#e0562b','#2a9d63','#b04ad0','#c79a00','#13a3b5','#d63a76','#7a8793','#6a5be2','#8a6b3d','#5c9a1c','#ef8a3c'];
+let D,chart,sel='random';
+const table=(id,head,rows)=>$(id).innerHTML='<thead><tr>'+head.map(h=>`<th class="${h[1]||''}">${h[0]}</th>`).join('')+'</tr></thead><tbody>'+(rows.join('')||`<tr><td colspan="${head.length}">None yet</td></tr>`)+'</tbody>';
+function draw(){
+ $('sub').textContent=`Updated ${D.updated}. Value is what each bot would get by selling everything now. Select a bot for its details.`;
+ table('b',[['Bot'],['Value'],['Return'],['vs. random'],['Finished bets'],['Won'],['Profit on finished bets'],['Without best 3'],['Open'],['Fees']],D.bots.map(r=>`<tr data-b="${esc(r.bot)}" class="${r.bot===sel?'on':''}"><td><button>${esc(r.title)}</button></td><td>$${f(r.equity)}</td><td class="${c(r.return_pct)}">${pct(r.return_pct)}</td><td class="${c(r.vs_random_pct)}">${pct(r.vs_random_pct)}</td><td>${r.closed}${r.enough_data?'':' <span class="soft">(too few)</span>'}</td><td>${r.closed?f(100*r.won/r.closed,0)+'%':'–'}</td><td class="${c(r.realized)}">$${f(r.realized)}</td><td class="${c(r.realized_without_best_3)}">$${f(r.realized_without_best_3)}</td><td>${r.open_positions}${r.open_orders?` + ${r.open_orders} orders`:''}</td><td>$${f(r.fees)}</td></tr>`));
+ const names=D.bots.map(r=>r.bot).sort(),ink=getComputedStyle(document.body).color;
+ const sets=names.map((n,i)=>({label:D.bots.find(r=>r.bot===n).title,data:D.detail[n].equity.map(p=>({x:p[0]*1000,y:p[1]})),borderColor:COL[i%12],borderWidth:n===sel?4:1.5,pointRadius:0,order:n===sel?0:1}));
+ if(chart)chart.destroy();
+ if(window.Chart)chart=new Chart($('c'),{type:'line',data:{datasets:sets},options:{maintainAspectRatio:false,animation:false,parsing:false,interaction:{mode:'nearest',intersect:false},scales:{x:{type:'linear',ticks:{color:ink,maxTicksLimit:6,callback:v=>new Date(v).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}},y:{ticks:{color:ink,callback:v=>'$'+v}}},plugins:{legend:{labels:{color:ink,boxWidth:14}},tooltip:{callbacks:{title:x=>new Date(x[0].parsed.x).toLocaleString('en-GB')}}}}});
+ const r=D.bots.find(r=>r.bot===sel),d=D.detail[sel];$('dt').textContent=r.title;$('di').textContent=r.idea;
+ table('p',[['Market'],['Side','l'],['Cost'],['Value'],['Why','l']],d.positions.map(p=>`<tr><td class="w">${esc(p.title)}</td><td class="l">${esc(p.outcome)}</td><td>$${f(p.cost)}</td><td class="${c(p.value-p.cost)}">$${f(p.value)}</td><td class="l w">${esc(p.why)}</td></tr>`));
+ table('t',[['Time'],['Action','l'],['Market','l'],['Side','l'],['Price'],['Amount'],['Profit'],['Why','l']],d.trades.map(t=>`<tr><td>${esc(t.time)}</td><td class="l">${esc(t.kind)}</td><td class="l w">${esc(t.title)}</td><td class="l">${esc(t.outcome)}</td><td>${f(t.price,3)}</td><td>$${f(t.usd)}</td><td class="${c(t.pnl)}">${t.pnl==null?'–':'$'+f(t.pnl)}</td><td class="l w">${esc(t.why)}</td></tr>`));
+ $('e').textContent=d.errors.length?'Latest errors: '+d.errors.join(' | '):'';
+}
+$('b').onclick=e=>{const r=e.target.closest('tr[data-b]');if(r){sel=r.dataset.b;draw()}};
+const load=()=>fetch('data.json?'+Date.now()).then(r=>r.json()).then(j=>{if(!j.bots)throw 0;D=j;draw()}).catch(()=>{if(!D)$('sub').textContent='No results yet: the first run has not finished.'});
+load();setInterval(load,300000);
 </script></body></html>
