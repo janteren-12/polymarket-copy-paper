@@ -1,10 +1,11 @@
 """One cycle: fetch the market once, let every bot trade, then write the leaderboard and dashboard data.
 Usage: python run.py [bot names...]   (no names = all bots)"""
-import os, sys, time
+import os, signal, sys, time
 import engine as E
 from strategies import BOTS
 
 SETTLE_EVERY_S = 600
+BOT_LIMIT_S, CLAUDE_LIMIT_S = 60, 330
 MIN_CLOSED = 30       # fewer finished bets than this says nothing about a strategy
 OUT = os.environ.get("OUT_DIR", E.HERE)
 
@@ -16,6 +17,26 @@ def guard(bot, label, fn):
     except Exception as e:
         bot.s["errors"].append(f"{E.iso(E.now())} {label}: {type(e).__name__}: {e}"[:400])
         print(f"[{bot.name}] {label} failed: {e}", flush=True)
+
+
+class Slow(BaseException):
+    """Not an Exception, so a strategy's own error handling cannot swallow it."""
+
+
+def timed(fn, seconds):
+    """Stop a bot that takes too long, so it cannot hold up the others (no-op on Windows)."""
+    if not hasattr(signal, "SIGALRM"):
+        return fn()
+    def stop(*_):
+        raise Slow()
+    signal.signal(signal.SIGALRM, stop)
+    signal.alarm(seconds)
+    try:
+        return fn()
+    except Slow:
+        raise TimeoutError(f"stopped after {seconds}s, continues next cycle") from None
+    finally:
+        signal.alarm(0)
 
 
 def row(bot):
@@ -71,13 +92,23 @@ def main(names):
     except Exception as e:
         print("marks failed, using the last ones:", e, flush=True)
 
+    print(f"{len(markets)} markets ready after {time.time() - t0:.0f}s", flush=True)
     for b in bots:
-        if b.name == "claude":                 # slow: save everyone else first
-            for x in bots[:bots.index(b)]:
-                x.save()
-        guard(b, "strategy", lambda: BOTS[b.name][2](b, markets))
+        t1 = time.time()
+        if b.name == "claude":                 # can take minutes: publish everyone else first
+            b.save()
+            publish(bots)
+        guard(b, "strategy", lambda: timed(lambda: BOTS[b.name][2](b, markets),
+                                           CLAUDE_LIMIT_S if b.name == "claude" else BOT_LIMIT_S))
         b.save()
+        if time.time() - t1 > 5:
+            print(f"  {b.name} took {time.time() - t1:.0f}s", flush=True)
+    publish(bots)
+    print(f"cycle done in {time.time() - t0:.0f}s | " + " ".join(f"{b.name}={b.s['equity']}" for b in bots), flush=True)
 
+
+def publish(bots):
+    """Write the leaderboard and the dashboard data."""
     rows = sorted((row(b) for b in bots), key=lambda r: -r["equity"])
     base = next((r["return_pct"] for r in rows if r["bot"] == "random"), None)
     for r in rows:
@@ -93,8 +124,6 @@ def main(names):
                           "positions": [{k: p[k] for k in ("title", "outcome", "why")} |
                                         {"cost": round(p["cost"], 2), "value": round(p["shares"] * p["mark"], 2)} for p in top]}
     E.write_json(os.path.join(OUT, "docs", "data.json"), {**board, "detail": detail}, separators=(",", ":"))
-    print(f"{board['updated']} {len(markets)} markets, {time.time() - t0:.0f}s | " +
-          " ".join(f"{r['bot']}={r['equity']}" for r in rows), flush=True)
 
 
 if __name__ == "__main__":

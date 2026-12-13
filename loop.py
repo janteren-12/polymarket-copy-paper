@@ -8,7 +8,7 @@ INTERVAL_S = int(os.environ.get("INTERVAL_S", "120"))
 RUN_MINUTES = int(os.environ.get("RUN_MINUTES", "330"))
 COMMIT_EVERY_S = int(os.environ.get("COMMIT_EVERY_S", "1200"))
 MIN_MINUTES_TO_CHAIN = 30          # don't restart ourselves if we crashed early
-CYCLE_TIMEOUT_S = 15 * 60
+CYCLE_TIMEOUT_S = 10 * 60
 SAVE = ["bots", "logs", "leaderboard.json", "docs/data.json"]
 
 
@@ -18,8 +18,7 @@ def sh(*cmd):
 
 def cycle():
     try:
-        r = subprocess.run([sys.executable, "run.py"], capture_output=True, text=True, timeout=CYCLE_TIMEOUT_S)
-        print((r.stdout + r.stderr[-1500:]).strip(), flush=True)
+        subprocess.run([sys.executable, "-u", "run.py"], timeout=CYCLE_TIMEOUT_S)   # output goes straight to the job log
     except subprocess.TimeoutExpired:
         print(f"cycle timed out after {CYCLE_TIMEOUT_S}s", flush=True)
 
