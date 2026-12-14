@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 07:01 UTC",
+ "updated": "2026-12-14 07:21 UTC",
  "start_bankroll": 1000.0,
  "min_closed_for_a_verdict": 30,
  "bots": [
@@ -22,7 +22,7 @@
    "max_drop_pct": 5.67,
    "enough_data": false,
    "last_error": null,
-   "vs_random_pct": 17.63
+   "vs_random_pct": 17.62
   },
   {
    "bot": "last_penny",
@@ -43,7 +43,7 @@
    "max_drop_pct": 1.87,
    "enough_data": true,
    "last_error": null,
-   "vs_random_pct": 16.27
+   "vs_random_pct": 16.26
   },
   {
    "bot": "arbitrage",
@@ -64,7 +64,7 @@
    "max_drop_pct": 0.0,
    "enough_data": false,
    "last_error": null,
-   "vs_random_pct": 16.05
+   "vs_random_pct": 16.04
   },
   {
    "bot": "nothing_happens",
@@ -85,7 +85,7 @@
    "max_drop_pct": 2.22,
    "enough_data": false,
    "last_error": null,
-   "vs_random_pct": 15.97
+   "vs_random_pct": 15.96
   },
   {
    "bot": "claude",
@@ -106,28 +106,28 @@
    "max_drop_pct": 0.58,
    "enough_data": false,
    "last_error": "2026-12-13 21:28 UTC strategy: RuntimeError: claude: You've hit your 5-hour limit · resets 11:10pm (UTC)",
-   "vs_random_pct": 15.94
+   "vs_random_pct": 15.93
   },
   {
    "bot": "reversal",
    "title": "Reversal",
    "idea": "Bets against the same moves.",
    "started": "2026-12-13 18:56 UTC",
-   "equity": 965.31,
-   "return_pct": -3.47,
-   "cash": 591.88,
-   "open_positions": 20,
+   "equity": 965.19,
+   "return_pct": -3.48,
+   "cash": 634.09,
+   "open_positions": 18,
    "open_orders": 0,
    "buys": 60,
-   "closed": 40,
-   "won": 20,
-   "realized": -42.54,
-   "realized_without_best_3": -58.2,
-   "fees": 9.43,
+   "closed": 42,
+   "won": 22,
+   "realized": -40.26,
+   "realized_without_best_3": -55.92,
+   "fees": 9.56,
    "max_drop_pct": 4.38,
    "enough_data": true,
    "last_error": null,
-   "vs_random_pct": 12.58
+   "vs_random_pct": 12.56
   },
   {
    "bot": "market_maker",
@@ -148,7 +148,7 @@
    "max_drop_pct": 5.22,
    "enough_data": false,
    "last_error": null,
-   "vs_random_pct": 12.54
+   "vs_random_pct": 12.53
   },
   {
    "bot": "favorites",
@@ -169,7 +169,7 @@
    "max_drop_pct": 11.36,
    "enough_data": false,
    "last_error": null,
-   "vs_random_pct": 10.64
+   "vs_random_pct": 10.63
   },
   {
    "bot": "longshots",
@@ -190,7 +190,7 @@
    "max_drop_pct": 37.9,
    "enough_data": false,
    "last_error": null,
-   "vs_random_pct": 7.51
+   "vs_random_pct": 7.5
   },
   {
    "bot": "weather_model",
@@ -211,7 +211,7 @@
    "max_drop_pct": 14.54,
    "enough_data": false,
    "last_error": "2026-12-14 06:10 UTC strategy: TimeoutError: stopped after 60s, continues next cycle",
-   "vs_random_pct": 2.36
+   "vs_random_pct": 2.35
   },
   {
    "bot": "momentum",
@@ -232,23 +232,23 @@
    "max_drop_pct": 13.83,
    "enough_data": true,
    "last_error": null,
-   "vs_random_pct": 2.04
+   "vs_random_pct": 2.03
   },
   {
    "bot": "random",
    "title": "Random",
    "idea": "Coin-flip bets. The yardstick: a real strategy must beat it.",
    "started": "2026-12-13 18:56 UTC",
-   "equity": 839.55,
-   "return_pct": -16.05,
-   "cash": 291.51,
-   "open_positions": 40,
+   "equity": 839.59,
+   "return_pct": -16.04,
+   "cash": 328.34,
+   "open_positions": 39,
    "open_orders": 0,
    "buys": 60,
-   "closed": 20,
-   "won": 10,
-   "realized": -70.32,
-   "realized_without_best_3": -134.5,
+   "closed": 21,
+   "won": 11,
+   "realized": -53.1,
+   "realized_without_best_3": -117.28,
    "fees": 14.14,
    "max_drop_pct": 16.96,
    "enough_data": false,
