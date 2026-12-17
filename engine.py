@@ -72,6 +72,8 @@ def norm(e, m):
             "event": e["slug"], "event_title": e.get("title") or "", "tags": [t.get("label") for t in e.get("tags") or []],
             "tokens": tokens, "outcomes": json.loads(m.get("outcomes") or '["Yes","No"]'),
             "bid": bid, "ask": ask if ask > 0 else 1.0, "end": parse_ts(m.get("endDate") or e.get("endDate")),
+            "start": parse_ts(m.get("startDate") or m.get("createdAt") or e.get("startDate")),
+            "last": float(m["lastTradePrice"]) if m.get("lastTradePrice") not in (None, "") else None,
             "vol24": float(m.get("volume24hr") or 0), "chg1h": m.get("oneHourPriceChange"),
             "rate": float(fs.get("rate") or 0) if m.get("feesEnabled") else 0.0, "exp": float(fs.get("exponent") or 1),
             "min": float(m.get("orderMinSize") or 5), "tick": float(m.get("orderPriceMinTickSize") or .01),

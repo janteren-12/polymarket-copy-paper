@@ -18,6 +18,7 @@ Dashboard: https://janteren-12.github.io/polymarket-copy-paper/ · Numbers for r
 | crypto_hedged | Crypto model whose bets on prices rising and falling stay in balance |
 | last_penny_calm | Last penny without live sports and esports |
 | weather_strong | Weather model that bets only on disagreements of 15c or more |
+| ml_model | Oracle3's open-source machine-learning model (copied in `oracle3_ml/`, Apache 2.0); bets when its chance beats the price plus fee by 8c |
 | claude | Claude researches a question without seeing the price, bets if it disagrees by 10c or more |
 
 Stopped on 17 December 2026 after clear losses: momentum (follows 1-hour moves), market_maker (orders on both sides) and

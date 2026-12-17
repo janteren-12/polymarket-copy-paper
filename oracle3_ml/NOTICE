@@ -1,0 +1,5 @@
+Files in this folder are copied unchanged (except one import line in features.py) from
+Oracle3 by Yicheng Yang, https://github.com/YichengYang-Ethan/oracle3-prediction-market-agent
+commit aab8fd71bed86418ed446c4b40e2b390ecd91382, oracle3/ml/{features.py,taxonomy.py,bundle/*}.
+Licensed under the Apache License 2.0 (see LICENSE). __init__.py is ours: it mirrors
+oracle3/ml/serve.py (load_bundle, Bundle.predict, polymarket_live) for markets we already hold.

@@ -396,6 +396,40 @@ def weather_strong(bot, markets):
     enter(bot, edge_picks(weather_scores(bot, markets), .15), per_event=2)
 
 
+# ---------- Oracle3's machine-learning model (github.com/YichengYang-Ethan/oracle3-prediction-market-agent) ----------
+ML_FETCH_S, ML_POOL = 35, 1500
+
+
+def ml_scores(bot, markets):
+    """Oracle3's LightGBM model: chance of Yes from price, its history, timing and category. Trained on
+    markets that live a day or more, so shorter ones and the auto-made "Up or Down" series are left out."""
+    import oracle3_ml
+    t0, scored, fetched, failed = time.time(), [], 0, 0
+    pool = [m for m in markets if m.get("start") and m["end"] and m["end"] - m["start"] >= 86400
+            and hours_left(m) >= 1 and "up or down" not in m["q"].lower() and liquid(m, 500, .06)]
+    for m in sorted(pool, key=lambda m: -m["vol24"])[:ML_POOL]:
+        path = os.path.join(CACHE, "ml_" + m["tokens"][0][-40:] + ".json")
+        fresh = os.path.exists(path) and time.time() - os.path.getmtime(path) < 10800
+        if not fresh and time.time() - t0 > ML_FETCH_S:
+            continue
+        try:
+            hist = cached("ml_" + m["tokens"][0][-40:], 10800, lambda: http(
+                "https://data-api.polymarket.com/v2/prices-history",
+                {"token_id": m["tokens"][0], "interval": "max", "bucket_seconds": 10800, "limit": 10000}).get("data") or [])
+            fetched += not fresh
+            row = oracle3_ml.features(hist, m["start"], m["end"], now(), m["tags"], m["q"], m["bid"], m["ask"], m["last"])
+            if row:
+                scored.append((m, oracle3_ml.predict(row)))
+        except Exception:
+            failed += 1
+    bot.s["memo"].update(markets_scored=len(scored), histories_fetched=fetched, failures=failed, pool=len(pool))
+    return scored
+
+
+def ml_model(bot, markets):
+    enter(bot, edge_picks(ml_scores(bot, markets), .08))
+
+
 # ---------- Claude, on the user's plan (no paid API) ----------
 CLAUDE_PER_DAY, CLAUDE_GAP_S = 8, 9000
 
@@ -459,6 +493,8 @@ BOTS = {
     "last_penny_calm": ("Last penny, no live games", "Last penny without sports and esports.", last_penny_calm),
     "weather_strong": ("Weather model, strong only", "Weather model that bets only when it disagrees by 15c or more.",
                        weather_strong),
+    "ml_model": ("Oracle3 ML model", "Oracle3's open-source machine-learning model; bets when it beats the price plus fee by 8c.",
+                 ml_model),
     "claude": ("Claude forecaster", "Claude researches a question without seeing the price, then bets if it disagrees.",
                claude_forecaster),
 }

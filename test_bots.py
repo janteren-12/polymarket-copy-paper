@@ -92,5 +92,13 @@ class Tests(unittest.TestCase):
         self.assertFalse(S.edge_picks([(M, .48)], .05))       # 6c before the fee, under 5c after it
 
 
+    def test_oracle3_model_matches_their_package(self):
+        import oracle3_ml   # reference value from oracle3 commit aab8fd7, serve.load_bundle().predict
+        T = 1_800_000_000
+        hist = [{"timestamp": T - 86400 * 10 + 10800 * (i - 1), "resolution_seconds": 10800, "price": .3 + .002 * i}
+                for i in range(80)]
+        row = oracle3_ml.features(hist, T - 86400 * 12, T + 86400 * 5, T, ["Politics"], "q", .46, .48, None)
+        self.assertAlmostEqual(oracle3_ml.predict(row), 0.2661702332754967, 9)
+
 if __name__ == "__main__":
     unittest.main()
