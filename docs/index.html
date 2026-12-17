@@ -14,7 +14,7 @@ th{color:var(--soft);font-weight:500}th:first-child,td:first-child,.l{text-align
 .up{color:var(--up)}.dn{color:var(--dn)}.fig{position:relative;height:320px}
 </style></head><body><main>
 <h1>Which strategy makes money?</h1>
-<p>Twelve bots trade on Polymarket with $1,000 of fake money each. “Random” is the yardstick. A bot needs 30 finished bets before its result means anything.</p>
+<p>Bots trade on Polymarket with $1,000 of fake money each. “Random” is the yardstick. A bot needs 30 finished bets before its result means anything. Stopped bots open no new bets; their open bets run to the end.</p>
 <p class="soft" id="sub">Loading…</p>
 <div class="scroll"><table id="b"></table></div>
 <h2>Value over time</h2><div class="fig"><canvas id="c"></canvas></div>
@@ -30,7 +30,7 @@ let D,chart,sel='random';
 const table=(id,head,rows)=>$(id).innerHTML='<thead><tr>'+head.map(h=>`<th class="${h[1]||''}">${h[0]}</th>`).join('')+'</tr></thead><tbody>'+(rows.join('')||`<tr><td colspan="${head.length}">None yet</td></tr>`)+'</tbody>';
 function draw(){
  $('sub').textContent=`Updated ${D.updated}. Value is what each bot would get by selling everything now. Select a bot for its details.`;
- table('b',[['Bot'],['Value'],['Return'],['vs. random'],['Finished bets'],['Won'],['Profit on finished bets'],['Without best 3'],['Open'],['Fees']],D.bots.map(r=>`<tr data-b="${esc(r.bot)}" class="${r.bot===sel?'on':''}"><td><button>${esc(r.title)}</button></td><td>$${f(r.equity)}</td><td class="${c(r.return_pct)}">${pct(r.return_pct)}</td><td class="${c(r.vs_random_pct)}">${pct(r.vs_random_pct)}</td><td>${r.closed}${r.enough_data?'':' <span class="soft">(too few)</span>'}</td><td>${r.closed?f(100*r.won/r.closed,0)+'%':'–'}</td><td class="${c(r.realized)}">$${f(r.realized)}</td><td class="${c(r.realized_without_best_3)}">$${f(r.realized_without_best_3)}</td><td>${r.open_positions}${r.open_orders?` + ${r.open_orders} orders`:''}</td><td>$${f(r.fees)}</td></tr>`));
+ table('b',[['Bot'],['Value'],['Return'],['vs. random'],['Finished bets'],['Won'],['Profit on finished bets'],['Without best 3'],['Open'],['Fees']],D.bots.map(r=>`<tr data-b="${esc(r.bot)}" class="${r.bot===sel?'on':''}"><td><button>${esc(r.title)}</button>${r.retired?' <span class="soft">(stopped)</span>':''}</td><td>$${f(r.equity)}</td><td class="${c(r.return_pct)}">${pct(r.return_pct)}</td><td class="${c(r.vs_random_pct)}">${pct(r.vs_random_pct)}</td><td>${r.closed}${r.enough_data?'':' <span class="soft">(too few)</span>'}</td><td>${r.closed?f(100*r.won/r.closed,0)+'%':'–'}</td><td class="${c(r.realized)}">$${f(r.realized)}</td><td class="${c(r.realized_without_best_3)}">$${f(r.realized_without_best_3)}</td><td>${r.open_positions}${r.open_orders?` + ${r.open_orders} orders`:''}</td><td>$${f(r.fees)}</td></tr>`));
  const names=D.bots.map(r=>r.bot).sort(),ink=getComputedStyle(document.body).color;
  const sets=names.map((n,i)=>({label:D.bots.find(r=>r.bot===n).title,data:D.detail[n].equity.map(p=>({x:p[0]*1000,y:p[1]})),borderColor:COL[i%12],borderWidth:n===sel?4:1.5,pointRadius:0,order:n===sel?0:1}));
  if(chart)chart.destroy();

@@ -81,6 +81,12 @@ class Tests(unittest.TestCase):
         self.assertEqual(S.bucket("90°F or higher"), (89.5, 999.0, "F"))
         self.assertIsNone(S.bucket("Yes"))
 
+    def test_direction(self):
+        self.assertEqual(S.direction("Will Bitcoin reach $50,000 on December 18?", 0), 1)
+        self.assertEqual(S.direction("Will Bitcoin dip to $40,000 on December 18?", 0), -1)
+        self.assertEqual(S.direction("Will the price of Ethereum be above $1,500 on December 18?", 1), -1)
+        self.assertEqual(S.coin_of("Will the price of Ethereum be above $1,500?"), "Ethereum")
+
     def test_edge_includes_fee(self):
         self.assertTrue(S.edge_picks([(M, .50)], .05))
         self.assertFalse(S.edge_picks([(M, .48)], .05))       # 6c before the fee, under 5c after it

@@ -42,13 +42,13 @@ def quota(bot):
     return max(0, min(PER_CYCLE, PER_DAY - day["n"], MAX_OPEN - len(bot.pos)))
 
 
-def enter(bot, picks, per_event=1):
-    """picks = [(market, side, why)], best first."""
+def enter(bot, picks, per_event=1, allow=None):
+    """picks = [(market, side, why)], best first. allow(market, side) can veto a pick."""
     n = quota(bot)
     for m, side, why in picks[:60]:
         if n <= 0:
             return
-        if bot.has(m["id"]) or bot.in_event(m["event"]) >= per_event:
+        if bot.has(m["id"]) or bot.in_event(m["event"]) >= per_event or (allow and not allow(m, side)):
             continue
         if bot.buy(m, side, BET * bot.equity(), why):
             bot.s["memo"]["day"]["n"] += 1
@@ -93,6 +93,12 @@ def longshots(bot, markets):
 
 def last_penny(bot, markets):
     enter(bot, [(m, s, f"almost decided at {ask_of(m, s):.3f}") for m, s in price_band(markets, .965, .993, -72, 6)])
+
+
+def last_penny_calm(bot, markets):
+    """Same, without live games: a late goal cannot turn these around."""
+    enter(bot, [(m, s, f"almost decided at {ask_of(m, s):.3f}") for m, s in price_band(markets, .965, .993, -72, 6)
+                if not is_tag(m, FAST)])
 
 
 def nothing_happens(bot, markets):
@@ -240,7 +246,8 @@ def hourly_vol(closes):
     return math.sqrt(statistics.stdev(r[:48]) * statistics.stdev(r))
 
 
-def crypto_model(bot, markets):
+def crypto_scores(markets):
+    """[(market, our chance of Yes)] for crypto price markets."""
     scored = []
     for m in markets:
         hit = re.match(r"(\w+) above ___ on |What price will (\w+) hit (on )?\w+ \d", m["event_title"])
@@ -264,7 +271,34 @@ def crypto_model(bot, markets):
         if any(x[1] <= strike <= x[2] for x in past):
             continue                                     # already touched: only waiting for settlement
         scored.append((m, touch(spot, strike, sd)))
-    enter(bot, edge_picks(scored, .05), per_event=2)
+    return scored
+
+
+def crypto_model(bot, markets):
+    enter(bot, edge_picks(crypto_scores(markets), .05), per_event=2)
+
+
+def direction(question, side):
+    """+1 if the bet wins when the price goes up, -1 if it wins when it goes down, 0 if unclear."""
+    q = question.lower()
+    d = 1 if (" above " in q or " reach " in q) else -1 if " dip " in q else 0
+    return d if side == 0 else -d
+
+
+def coin_of(question):
+    return next((c for c in COINS if c.lower() in question.lower()), None)
+
+
+def crypto_hedged(bot, markets):
+    """Same model, but its bets on a coin rising and falling must stay within one bet of each other,
+    so the result shows the model's skill rather than one lucky guess about the direction."""
+    def allow(m, side):
+        d, coin, size = direction(m["q"], side), coin_of(m["q"]), BET * bot.equity()
+        if not d or not coin:
+            return False
+        net = sum(p["cost"] * direction(p["title"], p["side"]) for p in bot.pos.values() if coin_of(p["title"]) == coin)
+        return net * d <= 0 or abs(net + d * size) <= size * 1.01
+    enter(bot, edge_picks(crypto_scores(markets), .05), per_event=2, allow=allow)
 
 
 def bucket(label):
@@ -320,8 +354,8 @@ def forecast(station):
          "models": "gfs025,ecmwf_ifs025", "forecast_days": 4, "timezone": "auto"}))
 
 
-def weather_model(bot, markets):
-    """About 80 forecast runs per city, corrected for each station's recent error; bets on days not yet started."""
+def weather_scores(bot, markets):
+    """About 80 forecast runs per city, corrected for each station's recent error; days not yet started."""
     scored, failed = [], 0
     for m in markets:
         day = re.match(r"Highest temperature in .+ on (\w+ \d+)\?", m["event_title"])
@@ -351,7 +385,15 @@ def weather_model(bot, markets):
             runs, sd = [r * 1.8 + 32 for r in runs], sd * 1.8
         scored.append((m, sum(Phi((b[1] - r) / sd) - Phi((b[0] - r) / sd) for r in runs) / len(runs)))
     bot.s["memo"]["markets_scored"], bot.s["memo"]["forecast_failures"] = len(scored), failed
-    enter(bot, edge_picks(scored, .08), per_event=2)
+    return scored
+
+
+def weather_model(bot, markets):
+    enter(bot, edge_picks(weather_scores(bot, markets), .08), per_event=2)
+
+
+def weather_strong(bot, markets):
+    enter(bot, edge_picks(weather_scores(bot, markets), .15), per_event=2)
 
 
 # ---------- Claude, on the user's plan (no paid API) ----------
@@ -396,6 +438,9 @@ def claude_forecaster(bot, markets):
     enter(bot, [(x, s, f"Claude: {w[6:]}. {str(a.get('reason'))[:200]}") for x, s, w in edge_picks([(m, p)], .10)])
 
 
+# Stopped on 2026-12-17 after clear losses: no new bets, open ones run to the end, results stay on the board.
+RETIRED = {"momentum", "market_maker", "longshots"}
+
 # name -> (title, one-line idea, function). Claude runs last because it can take minutes.
 BOTS = {
     "random": ("Random", "Coin-flip bets. The yardstick: a real strategy must beat it.", random_bets),
@@ -409,6 +454,11 @@ BOTS = {
     "arbitrage": ("Arbitrage", "Buys No on many outcomes when the set costs less than its sure payout.", arbitrage),
     "crypto_model": ("Crypto model", "Compares crypto price markets with live prices and volatility.", crypto_model),
     "weather_model": ("Weather model", "Compares temperature markets with about 80 forecast runs.", weather_model),
+    "crypto_hedged": ("Crypto model, hedged", "Crypto model that keeps its bets on prices rising and falling in balance.",
+                      crypto_hedged),
+    "last_penny_calm": ("Last penny, no live games", "Last penny without sports and esports.", last_penny_calm),
+    "weather_strong": ("Weather model, strong only", "Weather model that bets only when it disagrees by 15c or more.",
+                       weather_strong),
     "claude": ("Claude forecaster", "Claude researches a question without seeing the price, then bets if it disagrees.",
                claude_forecaster),
 }

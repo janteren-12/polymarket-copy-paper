@@ -1,6 +1,6 @@
 # Polymarket paper bots
 
-Twelve trading strategies compete on Polymarket with **fake money**, $1,000 each. Nothing here places real orders.
+Trading strategies compete on Polymarket with **fake money**, $1,000 each. Nothing here places real orders.
 The repo name is historical: it began as a copy-bot, which was stopped on 13 December 2026 (see `archive/copy-bot`).
 
 Dashboard: https://janteren-12.github.io/polymarket-copy-paper/ · Numbers for reports: `leaderboard.json`
@@ -9,18 +9,22 @@ Dashboard: https://janteren-12.github.io/polymarket-copy-paper/ · Numbers for r
 |---|---|
 | random | Coin-flip bets. The yardstick: a real strategy must beat it |
 | favorites | Buys outcomes at 88-96c that end within 3 days |
-| longshots | Buys outcomes at 3-10c that end within 3 days |
 | last_penny | Buys almost decided outcomes at 96.5-99.3c and collects $1 |
 | nothing_happens | Bets No on news events priced at 5-35% chance |
-| momentum / reversal | Follows / bets against prices that moved 5c or more in an hour |
-| market_maker | Waits with buy orders on both sides and earns the spread |
+| reversal | Bets against prices that moved 5c or more in an hour |
 | arbitrage | Buys No on many outcomes when the set costs less than its sure payout |
 | crypto_model | Own chance from live prices and volatility, bets when the market disagrees |
 | weather_model | Own chance from about 80 forecast runs, bets when the market disagrees |
+| crypto_hedged | Crypto model whose bets on prices rising and falling stay in balance |
+| last_penny_calm | Last penny without live sports and esports |
+| weather_strong | Weather model that bets only on disagreements of 15c or more |
 | claude | Claude researches a question without seeing the price, bets if it disagrees by 10c or more |
 
+Stopped on 17 December 2026 after clear losses: momentum (follows 1-hour moves), market_maker (orders on both sides) and
+longshots (3-10c outcomes). They open no new bets; their results stay on the leaderboard.
+
 ## Same rules for everyone
-- Bets are 2% of equity, at most 40 open and 30 new per day, one or two per event. The market maker and arbitrage size differently.
+- Bets are 2% of equity, at most 40 open and 30 new per day, one or two per event. Arbitrage sizes differently.
 - Orders fill against the live orderbook and pay the market's real taker fee. Exchange minimum sizes apply.
 - Waiting orders fill only from real trades, after the shares already queued at that price.
 - Equity = what we would get by selling now.

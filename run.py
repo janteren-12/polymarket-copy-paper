@@ -2,7 +2,7 @@
 Usage: python run.py [bot names...]   (no names = all bots)"""
 import os, signal, sys, time
 import engine as E
-from strategies import BOTS
+from strategies import BOTS, RETIRED
 
 SETTLE_EVERY_S = 600
 BOT_LIMIT_S, CLAUDE_LIMIT_S = 60, 330
@@ -45,7 +45,7 @@ def row(bot):
     peak = drop = 0.0
     for _, v in bot.s["equity_history"]:
         peak = max(peak, v); drop = max(drop, (peak - v) / peak)
-    return {"bot": bot.name, "title": title, "idea": idea, "started": E.iso(bot.s["started"]),
+    return {"bot": bot.name, "title": title, "retired": bot.name in RETIRED, "idea": idea, "started": E.iso(bot.s["started"]),
             "equity": round(eq, 2), "return_pct": round((eq / E.START - 1) * 100, 2), "cash": round(bot.cash, 2),
             "open_positions": len(bot.pos), "open_orders": len(bot.s["orders"]), "buys": st["buys"],
             "closed": st["closed"], "won": st["won"], "realized": round(st["realized"], 2),
@@ -98,6 +98,11 @@ def main(names):
         if b.name == "claude":                 # can take minutes: publish everyone else first
             b.save()
             publish(bots)
+        if b.name in RETIRED:
+            for o in list(b.s["orders"]):
+                b.cancel(o)
+            b.save()
+            continue
         guard(b, "strategy", lambda: timed(lambda: BOTS[b.name][2](b, markets),
                                            CLAUDE_LIMIT_S if b.name == "claude" else BOT_LIMIT_S))
         b.save()
