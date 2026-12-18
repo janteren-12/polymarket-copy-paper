@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 15:34 UTC",
+ "updated": "2026-12-18 15:54 UTC",
  "start_bankroll": 1000.0,
  "min_closed_for_a_verdict": 30,
  "bots": [
@@ -9,8 +9,8 @@
    "retired": false,
    "idea": "Compares crypto price markets with live prices and volatility.",
    "started": "2026-12-13 18:56 UTC",
-   "equity": 1076.6,
-   "return_pct": 7.66,
+   "equity": 1133.1,
+   "return_pct": 13.31,
    "cash": 381.19,
    "open_positions": 36,
    "open_orders": 0,
@@ -23,7 +23,7 @@
    "max_drop_pct": 23.67,
    "enough_data": true,
    "last_error": null,
-   "vs_random_pct": 41.76
+   "vs_random_pct": 46.85
   },
   {
    "bot": "claude",
@@ -31,8 +31,8 @@
    "retired": false,
    "idea": "Claude researches a question without seeing the price, then bets if it disagrees.",
    "started": "2026-12-13 18:56 UTC",
-   "equity": 1056.28,
-   "return_pct": 5.63,
+   "equity": 1054.26,
+   "return_pct": 5.43,
    "cash": 786.34,
    "open_positions": 13,
    "open_orders": 0,
@@ -45,7 +45,7 @@
    "max_drop_pct": 7.7,
    "enough_data": false,
    "last_error": "2026-12-13 21:28 UTC strategy: RuntimeError: claude: You've hit your 5-hour limit · resets 11:10pm (UTC)",
-   "vs_random_pct": 39.73
+   "vs_random_pct": 38.97
   },
   {
    "bot": "last_penny_calm",
@@ -67,7 +67,7 @@
    "max_drop_pct": 0.86,
    "enough_data": true,
    "last_error": null,
-   "vs_random_pct": 37.26
+   "vs_random_pct": 36.7
   },
   {
    "bot": "arbitrage",
@@ -89,7 +89,7 @@
    "max_drop_pct": 0.0,
    "enough_data": false,
    "last_error": null,
-   "vs_random_pct": 34.43
+   "vs_random_pct": 33.87
   },
   {
    "bot": "last_penny",
@@ -111,29 +111,7 @@
    "max_drop_pct": 3.99,
    "enough_data": true,
    "last_error": null,
-   "vs_random_pct": 33.09
-  },
-  {
-   "bot": "ml_model",
-   "title": "Oracle3 ML model",
-   "retired": false,
-   "idea": "Oracle3's open-source machine-learning model; bets when it beats the price plus fee by 8c.",
-   "started": "2026-12-17 20:08 UTC",
-   "equity": 982.06,
-   "return_pct": -1.79,
-   "cash": 180.46,
-   "open_positions": 40,
-   "open_orders": 0,
-   "buys": 44,
-   "closed": 4,
-   "won": 1,
-   "realized": -44.0,
-   "realized_without_best_3": -61.96,
-   "fees": 8.56,
-   "max_drop_pct": 7.81,
-   "enough_data": false,
-   "last_error": null,
-   "vs_random_pct": 32.31
+   "vs_random_pct": 32.53
   },
   {
    "bot": "nothing_happens",
@@ -141,8 +119,8 @@
    "retired": false,
    "idea": "Bets No on news events priced at 5-35% chance.",
    "started": "2026-12-13 18:56 UTC",
-   "equity": 973.05,
-   "return_pct": -2.69,
+   "equity": 970.15,
+   "return_pct": -2.98,
    "cash": 222.94,
    "open_positions": 40,
    "open_orders": 0,
@@ -155,29 +133,29 @@
    "max_drop_pct": 7.32,
    "enough_data": false,
    "last_error": null,
-   "vs_random_pct": 31.41
+   "vs_random_pct": 30.56
   },
   {
-   "bot": "weather_strong",
-   "title": "Weather model, strong only",
+   "bot": "ml_model",
+   "title": "Oracle3 ML model",
    "retired": false,
-   "idea": "Weather model that bets only when it disagrees by 15c or more.",
-   "started": "2026-12-17 18:33 UTC",
-   "equity": 941.12,
-   "return_pct": -5.89,
-   "cash": 306.06,
+   "idea": "Oracle3's open-source machine-learning model; bets when it beats the price plus fee by 8c.",
+   "started": "2026-12-17 20:08 UTC",
+   "equity": 957.26,
+   "return_pct": -4.27,
+   "cash": 180.46,
    "open_positions": 40,
    "open_orders": 0,
-   "buys": 40,
-   "closed": 0,
-   "won": 0,
-   "realized": 0.0,
-   "realized_without_best_3": 0.0,
-   "fees": 3.67,
-   "max_drop_pct": 8.67,
+   "buys": 44,
+   "closed": 4,
+   "won": 1,
+   "realized": -44.0,
+   "realized_without_best_3": -61.96,
+   "fees": 8.56,
+   "max_drop_pct": 8.91,
    "enough_data": false,
-   "last_error": "2026-12-18 12:48 UTC strategy: TimeoutError: stopped after 60s, continues next cycle",
-   "vs_random_pct": 28.21
+   "last_error": null,
+   "vs_random_pct": 29.27
   },
   {
    "bot": "favorites",
@@ -185,8 +163,8 @@
    "retired": false,
    "idea": "Buys outcomes at 88-96c that end within 3 days.",
    "started": "2026-12-13 18:56 UTC",
-   "equity": 929.73,
-   "return_pct": -7.03,
+   "equity": 935.58,
+   "return_pct": -6.44,
    "cash": 265.28,
    "open_positions": 36,
    "open_orders": 0,
@@ -199,7 +177,29 @@
    "max_drop_pct": 11.43,
    "enough_data": true,
    "last_error": null,
-   "vs_random_pct": 27.07
+   "vs_random_pct": 27.1
+  },
+  {
+   "bot": "weather_strong",
+   "title": "Weather model, strong only",
+   "retired": false,
+   "idea": "Weather model that bets only when it disagrees by 15c or more.",
+   "started": "2026-12-17 18:33 UTC",
+   "equity": 932.5,
+   "return_pct": -6.75,
+   "cash": 306.06,
+   "open_positions": 40,
+   "open_orders": 0,
+   "buys": 40,
+   "closed": 0,
+   "won": 0,
+   "realized": 0.0,
+   "realized_without_best_3": 0.0,
+   "fees": 3.67,
+   "max_drop_pct": 8.67,
+   "enough_data": false,
+   "last_error": "2026-12-18 12:48 UTC strategy: TimeoutError: stopped after 60s, continues next cycle",
+   "vs_random_pct": 26.79
   },
   {
    "bot": "crypto_hedged",
@@ -207,8 +207,8 @@
    "retired": false,
    "idea": "Crypto model that keeps its bets on prices rising and falling in balance.",
    "started": "2026-12-17 18:33 UTC",
-   "equity": 819.41,
-   "return_pct": -18.06,
+   "equity": 839.3,
+   "return_pct": -16.07,
    "cash": 289.56,
    "open_positions": 33,
    "open_orders": 0,
@@ -218,10 +218,10 @@
    "realized": -82.9,
    "realized_without_best_3": -82.9,
    "fees": 5.33,
-   "max_drop_pct": 25.69,
+   "max_drop_pct": 27.14,
    "enough_data": false,
    "last_error": null,
-   "vs_random_pct": 16.04
+   "vs_random_pct": 17.47
   },
   {
    "bot": "reversal",
@@ -243,7 +243,7 @@
    "max_drop_pct": 19.74,
    "enough_data": true,
    "last_error": null,
-   "vs_random_pct": 15.07
+   "vs_random_pct": 14.51
   },
   {
    "bot": "momentum",
@@ -265,7 +265,7 @@
    "max_drop_pct": 29.73,
    "enough_data": true,
    "last_error": null,
-   "vs_random_pct": 10.24
+   "vs_random_pct": 9.68
   },
   {
    "bot": "random",
@@ -273,8 +273,8 @@
    "retired": false,
    "idea": "Coin-flip bets. The yardstick: a real strategy must beat it.",
    "started": "2026-12-13 18:56 UTC",
-   "equity": 659.03,
-   "return_pct": -34.1,
+   "equity": 664.63,
+   "return_pct": -33.54,
    "cash": 222.16,
    "open_positions": 38,
    "open_orders": 0,
@@ -295,8 +295,8 @@
    "retired": false,
    "idea": "Compares temperature markets with about 80 forecast runs.",
    "started": "2026-12-13 18:56 UTC",
-   "equity": 549.38,
-   "return_pct": -45.06,
+   "equity": 535.71,
+   "return_pct": -46.43,
    "cash": 110.39,
    "open_positions": 40,
    "open_orders": 0,
@@ -309,7 +309,7 @@
    "max_drop_pct": 48.03,
    "enough_data": true,
    "last_error": "2026-12-18 12:50 UTC strategy: TimeoutError: stopped after 60s, continues next cycle",
-   "vs_random_pct": -10.96
+   "vs_random_pct": -12.89
   },
   {
    "bot": "market_maker",
@@ -317,8 +317,8 @@
    "retired": true,
    "idea": "Waits with buy orders on both sides and earns the spread.",
    "started": "2026-12-13 18:56 UTC",
-   "equity": 470.37,
-   "return_pct": -52.96,
+   "equity": 473.57,
+   "return_pct": -52.64,
    "cash": 225.1,
    "open_positions": 12,
    "open_orders": 0,
@@ -331,7 +331,7 @@
    "max_drop_pct": 52.88,
    "enough_data": true,
    "last_error": null,
-   "vs_random_pct": -18.86
+   "vs_random_pct": -19.1
   },
   {
    "bot": "longshots",
@@ -339,8 +339,8 @@
    "retired": true,
    "idea": "Buys outcomes at 3-10c that end within 3 days.",
    "started": "2026-12-13 18:56 UTC",
-   "equity": 109.6,
-   "return_pct": -89.04,
+   "equity": 110.87,
+   "return_pct": -88.91,
    "cash": 89.67,
    "open_positions": 14,
    "open_orders": 0,
@@ -353,7 +353,7 @@
    "max_drop_pct": 91.8,
    "enough_data": true,
    "last_error": null,
-   "vs_random_pct": -54.94
+   "vs_random_pct": -55.37
   }
  ]
 }
