@@ -562,6 +562,17 @@ def trader_menu(bot, markets, n=150):
              "volume_24h": round(m["vol24"]), "fee_rate": m["rate"], "tags": m["tags"][:5]} for m in menu]
 
 
+def spot_prices():
+    out = {}
+    for coin, prod in COINS.items():
+        try:
+            out[coin] = cached(f"candles {coin}", 60, lambda: http(
+                f"https://api.exchange.coinbase.com/products/{prod}/candles", {"granularity": 3600}))[0][4]
+        except Exception:
+            pass
+    return out
+
+
 def claude_trader(bot, markets):
     memo = bot.s["memo"]
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
@@ -581,6 +592,7 @@ def claude_trader(bot, markets):
                                           "your_reason": p.get("why", "")[:150]} for p in bot.pos.values()],
                       "finished_bets": [{k: t.get(k) for k in ("time", "title", "outcome", "price", "pnl", "why")}
                                         for t in bot.s["trades"] if t.get("pnl") is not None][-15:]},
+        "spot_prices_usd": spot_prices(),
         "markets": trader_menu(bot, markets),
         "rules": {"max_trades_per_call": TRADER_MAX_TRADES, "max_usd_per_buy": round(TRADER_MAX_BET * eq, 2),
                   "min_usd_per_buy": 2, "max_open_positions": MAX_OPEN, "calls_per_day": TRADER_PER_DAY,
