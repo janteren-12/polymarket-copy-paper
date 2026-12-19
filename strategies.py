@@ -430,6 +430,50 @@ def ml_model(bot, markets):
     enter(bot, edge_picks(ml_scores(bot, markets), .08))
 
 
+# ---------- Safe bet: the market says very likely AND an independent check agrees ----------
+SAFE_LO, SAFE_HI, SAFE_HOURS = .90, .985, 72
+
+
+def crypto_touched(markets):
+    """[(market, chance of Yes)] for "will X reach/dip to $Y" markets whose price already passed the strike
+    by 0.5% inside the window on Coinbase: decided, only waiting to settle."""
+    out = []
+    for m in markets:
+        hit = re.match(r"What price will (\w+) hit (on )?\w+ \d", m["event_title"])
+        num = re.search(r"[\d,.]+", m["group"])
+        if not hit or hit[1] not in COINS or not num or not m["end"]:
+            continue
+        strike, up = float(num[0].replace(",", "").rstrip(".")), direction(m["q"], 0)
+        c = cached(f"candles {hit[1]}", 60, lambda: http(
+            f"https://api.exchange.coinbase.com/products/{COINS[hit[1]]}/candles", {"granularity": 3600}))
+        past = [x for x in c if x[0] >= m["end"] - (24 if hit[2] else 7 * 24) * 3600]
+        if up == 1 and any(x[2] >= strike * 1.005 for x in past) or up == -1 and any(x[1] <= strike * .995 for x in past):
+            out.append((m, .999))
+    return out
+
+
+def safe_bet(bot, markets):
+    """Buys outcomes priced 90-98.5c that end within 3 days, only when an independent check rates them even
+    safer: crypto price maths (or a price level already reached), or Oracle3's model for everything else.
+    No live sports or esports, where one late goal flips the result."""
+    pool = [m for m in markets if not is_tag(m, FAST) and liquid(m, 500, .03) and hours_left(m) is not None
+            and .5 <= hours_left(m) <= SAFE_HOURS
+            and any(SAFE_LO <= ask_of(m, s) <= SAFE_HI for s in (0, 1))]
+    crypto = crypto_touched(pool) + [x for x in crypto_scores(pool)]
+    done = {m["id"] for m, _ in crypto}
+    scored = [(m, p, "crypto maths") for m, p in crypto] + \
+             [(m, p, "Oracle3 model") for m, p in ml_scores(bot, [m for m in pool if m["id"] not in done])]
+    picks = []
+    for m, p, src in scored:
+        for side, q in ((0, p), (1, 1 - p)):
+            a = ask_of(m, side)
+            gain = q - a - fee(a, 1, m["rate"], m["exp"])
+            if SAFE_LO <= a <= SAFE_HI and q >= .985 and gain >= .01:
+                picks.append((gain, m, side, f"{src} {q * 100:.1f}%, price {a * 100:.1f}c"))
+    bot.s["memo"]["safe_candidates"] = len(picks)
+    enter(bot, [(m, s, w) for _, m, s, w in sorted(picks, key=lambda x: -x[0])])
+
+
 # ---------- Claude, on the user's plan (no paid API) ----------
 CLAUDE_PER_DAY, CLAUDE_GAP_S = 8, 9000
 
@@ -495,6 +539,8 @@ BOTS = {
                        weather_strong),
     "ml_model": ("Oracle3 ML model", "Oracle3's open-source machine-learning model; bets when it beats the price plus fee by 8c.",
                  ml_model),
+    "safe_bet": ("Safe bet", "Buys 90-98.5c outcomes ending within 3 days, only when crypto maths or Oracle3's model "
+                 "rates them at least 98.5% and worth 1c or more after the fee. No live sports.", safe_bet),
     "claude": ("Claude forecaster", "Claude researches a question without seeing the price, then bets if it disagrees.",
                claude_forecaster),
 }
