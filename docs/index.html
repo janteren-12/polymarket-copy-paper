@@ -18,7 +18,7 @@ th{color:var(--soft);font-weight:500}th:first-child,td:first-child,.l{text-align
 <p class="soft" id="sub">Loading…</p>
 <div class="scroll"><table id="b"></table></div>
 <h2>Value over time</h2><div class="fig"><canvas id="c"></canvas></div>
-<h2 id="dt"></h2><p id="di"></p>
+<h2 id="dt"></h2><p id="di"></p><div id="dn" hidden><p id="dl"></p><details><summary>Its own strategy notes</summary><p id="dp" style="white-space:pre-wrap"></p></details></div>
 <h2>Open bets</h2><div class="scroll"><table id="p"></table></div>
 <h2>Latest trades</h2><div class="scroll"><table id="t"></table></div>
 <p class="soft" id="e"></p>
@@ -35,7 +35,7 @@ function draw(){
  const sets=names.map((n,i)=>({label:D.bots.find(r=>r.bot===n).title,data:D.detail[n].equity.map(p=>({x:p[0]*1000,y:p[1]})),borderColor:COL[i%12],borderWidth:n===sel?4:1.5,pointRadius:0,order:n===sel?0:1}));
  if(chart)chart.destroy();
  if(window.Chart)chart=new Chart($('c'),{type:'line',data:{datasets:sets},options:{maintainAspectRatio:false,animation:false,parsing:false,interaction:{mode:'nearest',intersect:false},scales:{x:{type:'linear',ticks:{color:ink,maxTicksLimit:6,callback:v=>new Date(v).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}},y:{ticks:{color:ink,callback:v=>'$'+v}}},plugins:{legend:{labels:{color:ink,boxWidth:14}},tooltip:{callbacks:{title:x=>new Date(x[0].parsed.x).toLocaleString('en-GB')}}}}});
- const r=D.bots.find(r=>r.bot===sel),d=D.detail[sel];$('dt').textContent=r.title;$('di').textContent=r.idea;
+ const r=D.bots.find(r=>r.bot===sel),d=D.detail[sel];$('dt').textContent=r.title;$('di').textContent=r.idea;$('dn').hidden=!(d.notes||d.note);$('dl').textContent=d.note?'Latest: '+d.note:'';$('dp').textContent=d.notes||'';
  table('p',[['Market'],['Side','l'],['Cost'],['Value'],['Why','l']],d.positions.map(p=>`<tr><td class="w">${esc(p.title)}</td><td class="l">${esc(p.outcome)}</td><td>$${f(p.cost)}</td><td class="${c(p.value-p.cost)}">$${f(p.value)}</td><td class="l w">${esc(p.why)}</td></tr>`));
  table('t',[['Time'],['Action','l'],['Market','l'],['Side','l'],['Price'],['Amount'],['Profit'],['Why','l']],d.trades.map(t=>`<tr><td>${esc(t.time)}</td><td class="l">${esc(t.kind)}</td><td class="l w">${esc(t.title)}</td><td class="l">${esc(t.outcome)}</td><td>${f(t.price,3)}</td><td>$${f(t.usd)}</td><td class="${c(t.pnl)}">${t.pnl==null?'–':'$'+f(t.pnl)}</td><td class="l w">${esc(t.why)}</td></tr>`));
  $('e').textContent=d.errors.length?'Latest errors: '+d.errors.join(' | '):'';

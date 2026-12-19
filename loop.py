@@ -8,7 +8,7 @@ INTERVAL_S = int(os.environ.get("INTERVAL_S", "120"))
 RUN_MINUTES = int(os.environ.get("RUN_MINUTES", "330"))
 COMMIT_EVERY_S = int(os.environ.get("COMMIT_EVERY_S", "1200"))
 MIN_MINUTES_TO_CHAIN = 30          # don't restart ourselves if we crashed early
-CYCLE_TIMEOUT_S = 10 * 60
+CYCLE_TIMEOUT_S = 900   # a cycle with a Claude call can take up to ~8 minutes
 SAVE = ["bots", "logs", "leaderboard.json", "docs/data.json"]
 
 

@@ -95,7 +95,7 @@ def main(names):
     print(f"{len(markets)} markets ready after {time.time() - t0:.0f}s", flush=True)
     for b in bots:
         t1 = time.time()
-        if b.name == "claude":                 # can take minutes: publish everyone else first
+        if b.name in ("claude", "claude_trader"):     # can take minutes: publish everyone else first
             b.save()
             publish(bots)
         if b.name in RETIRED:
@@ -104,7 +104,7 @@ def main(names):
             b.save()
             continue
         guard(b, "strategy", lambda: timed(lambda: BOTS[b.name][2](b, markets),
-                                           CLAUDE_LIMIT_S if b.name == "claude" else BOT_LIMIT_S))
+                                           CLAUDE_LIMIT_S if b.name == "claude" else 450 if b.name == "claude_trader" else BOT_LIMIT_S))
         b.save()
         if time.time() - t1 > 5:
             print(f"  {b.name} took {time.time() - t1:.0f}s", flush=True)
@@ -125,7 +125,8 @@ def publish(bots):
         h = b.s["equity_history"]
         top = sorted(b.pos.values(), key=lambda p: -p["shares"] * p["mark"])[:40]
         detail[b.name] = {"equity": h[::max(1, len(h) // 300)] + h[-1:], "trades": b.s["trades"][-40:][::-1],
-                          "errors": b.s["errors"][-3:],
+                          "errors": b.s["errors"][-3:], "notes": b.s["memo"].get("playbook", ""),
+                          "note": b.s["memo"].get("last_note", ""),
                           "positions": [{k: p[k] for k in ("title", "outcome", "why")} |
                                         {"cost": round(p["cost"], 2), "value": round(p["shares"] * p["mark"], 2)} for p in top]}
     E.write_json(os.path.join(OUT, "docs", "data.json"), {**board, "detail": detail}, separators=(",", ":"))

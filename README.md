@@ -20,6 +20,7 @@ Dashboard: https://janteren-12.github.io/polymarket-copy-paper/ · Numbers for r
 | weather_strong | Weather model that bets only on disagreements of 15c or more |
 | ml_model | Oracle3's open-source machine-learning model (copied in `oracle3_ml/`, Apache 2.0); bets when its chance beats the price plus fee by 8c |
 | safe_bet | Buys 90-98.5c outcomes ending within 3 days only when crypto maths or Oracle3's model rates them at least 98.5% and worth 1c+ after the fee; no live sports |
+| claude_trader | Claude in charge: Claude designs its own strategy, picks every trade and size, and rewrites its notes (shown on the dashboard) from its results. 4 calls a day on the subscription (`claude_trader_prompt.md`) |
 | claude | Claude researches a question without seeing the price, bets if it disagrees by 10c or more |
 
 Stopped on 17 December 2026 after clear losses: momentum (follows 1-hour moves), market_maker (orders on both sides) and

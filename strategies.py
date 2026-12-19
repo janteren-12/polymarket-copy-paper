@@ -484,6 +484,7 @@ def claude_forecaster(bot, markets):
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     calls = memo.setdefault("calls", {})
     if not exe or not os.environ.get("CLAUDE_CODE_OAUTH_TOKEN") or calls.get(today, 0) >= CLAUDE_PER_DAY \
+            or not claude_free() \
             or now() - memo.get("last_call", 0) < CLAUDE_GAP_S:
         return
     asked = memo.setdefault("asked", [])
@@ -494,6 +495,7 @@ def claude_forecaster(bot, markets):
         return
     m = pool[0]
     memo["last_call"], memo["asked"], calls[today] = now(), (asked + [m["id"]])[-500:], calls.get(today, 0) + 1
+    os.makedirs(CACHE, exist_ok=True); open(CLAUDE_LOCK, "w").close()
     cmd = [exe, "-p", "--output-format", "json", "--system-prompt-file", os.path.join(HERE, "ai_prompt.md"),
            "--tools", "WebSearch,WebFetch", "--allowedTools", "WebSearch,WebFetch"]
     if os.environ.get("CLAUDE_MODEL"):
@@ -514,6 +516,94 @@ def claude_forecaster(bot, markets):
         raise ValueError(f"claude gave probability {p}")
     memo["last_answer"] = {"question": m["q"], "claude": p, "price": m["ask"], "reason": str(a.get("reason"))[:400]}
     enter(bot, [(x, s, f"Claude: {w[6:]}. {str(a.get('reason'))[:200]}") for x, s, w in edge_picks([(m, p)], .10)])
+
+
+# ---------- Claude in charge: Claude designs its own strategy and makes every decision ----------
+TRADER_PER_DAY, TRADER_GAP_S, TRADER_MAX_TRADES, TRADER_MAX_BET = 4, 5 * 3600, 6, .05
+CLAUDE_LOCK = os.path.join(CACHE, "claude_lock")
+
+
+def claude_free():
+    """Only one Claude call per cycle, so a cycle never runs past its time limit."""
+    return not os.path.exists(CLAUDE_LOCK) or time.time() - os.path.getmtime(CLAUDE_LOCK) > 600
+
+
+def ask_claude(prompt_file, payload, timeout):
+    exe = shutil.which("claude")
+    os.makedirs(CACHE, exist_ok=True)
+    open(CLAUDE_LOCK, "w").close()
+    cmd = [exe, "-p", "--output-format", "json", "--system-prompt-file", os.path.join(HERE, prompt_file),
+           "--tools", "WebSearch,WebFetch", "--allowedTools", "WebSearch,WebFetch"]
+    if os.environ.get("CLAUDE_MODEL"):
+        cmd += ["--model", os.environ["CLAUDE_MODEL"]]
+    r = subprocess.run(cmd, input=json.dumps(payload), capture_output=True, text=True, encoding="utf-8", timeout=timeout)
+    try:
+        out = json.loads(r.stdout)
+    except ValueError:
+        raise RuntimeError(f"claude exit {r.returncode}: {(r.stderr or r.stdout)[-200:]}")
+    text = str(out.get("result") or "")
+    if out.get("is_error"):
+        raise RuntimeError("claude: " + text[-200:])
+    return json.loads(text[text.find("{"):text.rfind("}") + 1])
+
+
+def trader_menu(bot, markets, n=150):
+    """A varied menu: busiest markets, markets ending within 2 days, a random slice, and everything we hold."""
+    ok = [m for m in markets if liquid(m, 300, .05) and (hours_left(m) or 0) > 1]
+    busy = sorted(ok, key=lambda m: -m["vol24"])[:70]
+    soon = [m for m in ok if hours_left(m) <= 48 and m not in busy][:40]
+    rest = [m for m in ok if m not in busy and m not in soon]
+    menu = busy + soon + random.Random(now() // 3600).sample(rest, min(len(rest), n - len(busy) - len(soon)))
+    held = {p["market"] for p in bot.pos.values()}
+    menu += [m for m in markets if m["id"] in held and m not in menu]
+    return [{"id": m["id"], "question": m["q"], "event": m["event_title"], "hours_left": round(hours_left(m), 1),
+             "outcomes": [{"name": m["outcomes"][s], "ask": round(ask_of(m, s), 3), "bid": round(bid_of(m, s), 3)}
+                          for s in (0, 1)],
+             "volume_24h": round(m["vol24"]), "fee_rate": m["rate"], "tags": m["tags"][:5]} for m in menu]
+
+
+def claude_trader(bot, markets):
+    memo = bot.s["memo"]
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    calls = memo.setdefault("calls", {})
+    if not shutil.which("claude") or not os.environ.get("CLAUDE_CODE_OAUTH_TOKEN") or not claude_free() \
+            or calls.get(today, 0) >= TRADER_PER_DAY or now() - memo.get("last_call", 0) < TRADER_GAP_S:
+        return
+    memo["last_call"], calls[today] = now(), calls.get(today, 0) + 1
+    by_id = {m["id"]: m for m in markets}
+    eq = bot.equity()
+    payload = {
+        "now_utc": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+        "playbook": memo.get("playbook", ""),
+        "portfolio": {"cash": round(bot.cash, 2), "total_value": round(eq, 2), "started_with": 1000,
+                      "open_positions": [{"id": p["market"], "question": p["title"], "outcome": p["outcome"],
+                                          "paid": round(p["cost"], 2), "worth_now": round(p["shares"] * p["mark"], 2),
+                                          "your_reason": p.get("why", "")[:150]} for p in bot.pos.values()],
+                      "finished_bets": [{k: t.get(k) for k in ("time", "title", "outcome", "price", "pnl", "why")}
+                                        for t in bot.s["trades"] if t.get("pnl") is not None][-15:]},
+        "markets": trader_menu(bot, markets),
+        "rules": {"max_trades_per_call": TRADER_MAX_TRADES, "max_usd_per_buy": round(TRADER_MAX_BET * eq, 2),
+                  "min_usd_per_buy": 2, "max_open_positions": MAX_OPEN, "calls_per_day": TRADER_PER_DAY,
+                  "hours_between_calls": TRADER_GAP_S // 3600},
+    }
+    a = ask_claude("claude_trader_prompt.md", payload, 420)
+    memo["playbook"] = str(a.get("playbook") or memo.get("playbook", ""))[:2500]
+    memo["last_note"] = str(a.get("note") or "")[:400]
+    done = []
+    for tr in (a.get("trades") or [])[:TRADER_MAX_TRADES]:
+        m, why = by_id.get(str(tr.get("id"))), "Claude: " + str(tr.get("reason") or "")[:200]
+        if not m or tr.get("outcome") not in m["outcomes"]:
+            done.append("skipped unknown market/outcome"); continue
+        side = m["outcomes"].index(tr["outcome"])
+        if tr.get("action") == "sell":
+            tok = m["tokens"][side]
+            done.append(f"sell {bot.sell(tok, why) if tok in bot.pos else 'not held'}")
+            continue
+        usd = min(float(tr.get("usd") or 0), TRADER_MAX_BET * eq)
+        if usd < 2 or len(bot.pos) >= MAX_OPEN or ask_of(m, side) > float(tr.get("max_price") or 1):
+            done.append("buy skipped (size, limit or price moved)"); continue
+        done.append(f"buy {bot.buy(m, side, usd, why)}")
+    memo["last_result"] = done
 
 
 # Stopped on 2026-12-17 after clear losses: no new bets, open ones run to the end, results stay on the board.
@@ -541,6 +631,8 @@ BOTS = {
                  ml_model),
     "safe_bet": ("Safe bet", "Buys 90-98.5c outcomes ending within 3 days, only when crypto maths or Oracle3's model "
                  "rates them at least 98.5% and worth 1c or more after the fee. No live sports.", safe_bet),
+    "claude_trader": ("Claude in charge", "Claude designs its own strategy, picks every trade and rewrites its "
+                      "notes from its results. 4 calls a day on the subscription.", claude_trader),
     "claude": ("Claude forecaster", "Claude researches a question without seeing the price, then bets if it disagrees.",
                claude_forecaster),
 }
