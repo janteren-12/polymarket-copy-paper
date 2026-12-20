@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 08:33 UTC",
+ "updated": "2026-12-20 08:43 UTC",
  "start_bankroll": 1000.0,
  "min_closed_for_a_verdict": 30,
  "bots": [
@@ -9,8 +9,8 @@
    "retired": false,
    "idea": "Compares crypto price markets with live prices and volatility.",
    "started": "2026-12-13 18:56 UTC",
-   "equity": 1480.33,
-   "return_pct": 48.03,
+   "equity": 1474.54,
+   "return_pct": 47.45,
    "cash": 695.52,
    "open_positions": 36,
    "open_orders": 0,
@@ -23,7 +23,7 @@
    "max_drop_pct": 23.67,
    "enough_data": true,
    "last_error": "2026-12-19 17:26 UTC strategy: HTTPError: HTTP Error 503: Service Unavailable",
-   "vs_random_pct": 90.35
+   "vs_random_pct": 89.57
   },
   {
    "bot": "claude",
@@ -31,8 +31,8 @@
    "retired": false,
    "idea": "Claude researches a question without seeing the price, then bets if it disagrees.",
    "started": "2026-12-13 18:56 UTC",
-   "equity": 1054.41,
-   "return_pct": 5.44,
+   "equity": 1053.09,
+   "return_pct": 5.31,
    "cash": 814.34,
    "open_positions": 11,
    "open_orders": 0,
@@ -45,7 +45,7 @@
    "max_drop_pct": 7.7,
    "enough_data": false,
    "last_error": "2026-12-19 16:40 UTC strategy: RuntimeError: claude: You've hit your 5-hour limit · resets 6:20pm (UTC)",
-   "vs_random_pct": 47.76
+   "vs_random_pct": 47.43
   },
   {
    "bot": "last_penny_calm",
@@ -53,7 +53,7 @@
    "retired": false,
    "idea": "Last penny without sports and esports.",
    "started": "2026-12-17 18:33 UTC",
-   "equity": 1027.61,
+   "equity": 1027.59,
    "return_pct": 2.76,
    "cash": 821.91,
    "open_positions": 10,
@@ -67,7 +67,7 @@
    "max_drop_pct": 2.48,
    "enough_data": true,
    "last_error": null,
-   "vs_random_pct": 45.08
+   "vs_random_pct": 44.88
   },
   {
    "bot": "last_penny",
@@ -89,7 +89,7 @@
    "max_drop_pct": 3.99,
    "enough_data": true,
    "last_error": null,
-   "vs_random_pct": 44.62
+   "vs_random_pct": 44.42
   },
   {
    "bot": "claude_trader",
@@ -97,8 +97,8 @@
    "retired": false,
    "idea": "Claude designs its own strategy, picks every trade and rewrites its notes from its results. 4 calls a day on the subscription.",
    "started": "2026-12-19 10:38 UTC",
-   "equity": 1004.95,
-   "return_pct": 0.49,
+   "equity": 1005.6,
+   "return_pct": 0.56,
    "cash": 989.95,
    "open_positions": 1,
    "open_orders": 0,
@@ -111,29 +111,7 @@
    "max_drop_pct": 0.26,
    "enough_data": false,
    "last_error": "2026-12-19 15:42 UTC strategy: RuntimeError: claude: You've hit your 5-hour limit · resets 6:20pm (UTC)",
-   "vs_random_pct": 42.81
-  },
-  {
-   "bot": "nothing_happens",
-   "title": "Nothing ever happens",
-   "retired": false,
-   "idea": "Bets No on news events priced at 5-35% chance.",
-   "started": "2026-12-13 18:56 UTC",
-   "equity": 1004.27,
-   "return_pct": 0.43,
-   "cash": 245.33,
-   "open_positions": 40,
-   "open_orders": 0,
-   "buys": 65,
-   "closed": 25,
-   "won": 21,
-   "realized": 15.3,
-   "realized_without_best_3": -16.06,
-   "fees": 2.22,
-   "max_drop_pct": 7.32,
-   "enough_data": false,
-   "last_error": null,
-   "vs_random_pct": 42.75
+   "vs_random_pct": 42.68
   },
   {
    "bot": "arbitrage",
@@ -155,7 +133,29 @@
    "max_drop_pct": 0.0,
    "enough_data": false,
    "last_error": null,
-   "vs_random_pct": 42.69
+   "vs_random_pct": 42.49
+  },
+  {
+   "bot": "nothing_happens",
+   "title": "Nothing ever happens",
+   "retired": false,
+   "idea": "Bets No on news events priced at 5-35% chance.",
+   "started": "2026-12-13 18:56 UTC",
+   "equity": 1002.74,
+   "return_pct": 0.27,
+   "cash": 245.33,
+   "open_positions": 40,
+   "open_orders": 0,
+   "buys": 65,
+   "closed": 25,
+   "won": 21,
+   "realized": 15.3,
+   "realized_without_best_3": -16.06,
+   "fees": 2.22,
+   "max_drop_pct": 7.32,
+   "enough_data": false,
+   "last_error": null,
+   "vs_random_pct": 42.39
   },
   {
    "bot": "safe_bet",
@@ -163,8 +163,8 @@
    "retired": false,
    "idea": "Buys 90-98.5c outcomes ending within 3 days, only when crypto maths or Oracle3's model rates them at least 98.5% and worth 1c or more after the fee. No live sports.",
    "started": "2026-12-19 10:24 UTC",
-   "equity": 1000.29,
-   "return_pct": 0.03,
+   "equity": 1000.84,
+   "return_pct": 0.08,
    "cash": 680.87,
    "open_positions": 16,
    "open_orders": 0,
@@ -177,7 +177,7 @@
    "max_drop_pct": 0.15,
    "enough_data": false,
    "last_error": "2026-12-19 17:26 UTC strategy: HTTPError: HTTP Error 503: Service Unavailable",
-   "vs_random_pct": 42.35
+   "vs_random_pct": 42.2
   },
   {
    "bot": "crypto_hedged",
@@ -185,8 +185,8 @@
    "retired": false,
    "idea": "Crypto model that keeps its bets on prices rising and falling in balance.",
    "started": "2026-12-17 18:33 UTC",
-   "equity": 932.85,
-   "return_pct": -6.72,
+   "equity": 930.77,
+   "return_pct": -6.92,
    "cash": 426.55,
    "open_positions": 35,
    "open_orders": 0,
@@ -199,7 +199,7 @@
    "max_drop_pct": 38.61,
    "enough_data": false,
    "last_error": "2026-12-19 17:26 UTC strategy: HTTPError: HTTP Error 503: Service Unavailable",
-   "vs_random_pct": 35.6
+   "vs_random_pct": 35.2
   },
   {
    "bot": "favorites",
@@ -207,8 +207,8 @@
    "retired": false,
    "idea": "Buys outcomes at 88-96c that end within 3 days.",
    "started": "2026-12-13 18:56 UTC",
-   "equity": 928.21,
-   "return_pct": -7.18,
+   "equity": 927.21,
+   "return_pct": -7.28,
    "cash": 401.1,
    "open_positions": 29,
    "open_orders": 0,
@@ -221,7 +221,7 @@
    "max_drop_pct": 14.06,
    "enough_data": true,
    "last_error": null,
-   "vs_random_pct": 35.14
+   "vs_random_pct": 34.84
   },
   {
    "bot": "weather_strong",
@@ -229,8 +229,8 @@
    "retired": false,
    "idea": "Weather model that bets only when it disagrees by 15c or more.",
    "started": "2026-12-17 18:33 UTC",
-   "equity": 905.76,
-   "return_pct": -9.42,
+   "equity": 910.05,
+   "return_pct": -9.0,
    "cash": 305.53,
    "open_positions": 40,
    "open_orders": 0,
@@ -243,7 +243,7 @@
    "max_drop_pct": 12.74,
    "enough_data": true,
    "last_error": "2026-12-20 03:16 UTC strategy: TimeoutError: stopped after 60s, continues next cycle",
-   "vs_random_pct": 32.9
+   "vs_random_pct": 33.12
   },
   {
    "bot": "ml_model",
@@ -251,8 +251,8 @@
    "retired": false,
    "idea": "Oracle3's open-source machine-learning model; bets when it beats the price plus fee by 8c.",
    "started": "2026-12-17 20:08 UTC",
-   "equity": 881.43,
-   "return_pct": -11.86,
+   "equity": 884.93,
+   "return_pct": -11.51,
    "cash": 194.4,
    "open_positions": 40,
    "open_orders": 0,
@@ -265,7 +265,7 @@
    "max_drop_pct": 18.59,
    "enough_data": false,
    "last_error": null,
-   "vs_random_pct": 30.46
+   "vs_random_pct": 30.61
   },
   {
    "bot": "momentum",
@@ -287,7 +287,7 @@
    "max_drop_pct": 29.73,
    "enough_data": true,
    "last_error": null,
-   "vs_random_pct": 18.46
+   "vs_random_pct": 18.26
   },
   {
    "bot": "reversal",
@@ -309,7 +309,7 @@
    "max_drop_pct": 34.3,
    "enough_data": true,
    "last_error": null,
-   "vs_random_pct": 9.39
+   "vs_random_pct": 9.19
   },
   {
    "bot": "random",
@@ -317,17 +317,17 @@
    "retired": false,
    "idea": "Coin-flip bets. The yardstick: a real strategy must beat it.",
    "started": "2026-12-13 18:56 UTC",
-   "equity": 576.8,
-   "return_pct": -42.32,
-   "cash": 157.78,
+   "equity": 578.79,
+   "return_pct": -42.12,
+   "cash": 145.74,
    "open_positions": 40,
    "open_orders": 0,
-   "buys": 239,
-   "closed": 199,
+   "buys": 240,
+   "closed": 200,
    "won": 97,
-   "realized": -343.32,
-   "realized_without_best_3": -505.63,
-   "fees": 52.73,
+   "realized": -354.71,
+   "realized_without_best_3": -517.01,
+   "fees": 53.24,
    "max_drop_pct": 46.29,
    "enough_data": true,
    "last_error": null,
@@ -339,8 +339,8 @@
    "retired": false,
    "idea": "Compares temperature markets with about 80 forecast runs.",
    "started": "2026-12-13 18:56 UTC",
-   "equity": 563.51,
-   "return_pct": -43.65,
+   "equity": 566.73,
+   "return_pct": -43.33,
    "cash": 157.68,
    "open_positions": 40,
    "open_orders": 0,
@@ -353,7 +353,7 @@
    "max_drop_pct": 49.43,
    "enough_data": true,
    "last_error": "2026-12-20 03:15 UTC strategy: TimeoutError: stopped after 60s, continues next cycle",
-   "vs_random_pct": -1.33
+   "vs_random_pct": -1.21
   },
   {
    "bot": "market_maker",
@@ -361,8 +361,8 @@
    "retired": true,
    "idea": "Waits with buy orders on both sides and earns the spread.",
    "started": "2026-12-13 18:56 UTC",
-   "equity": 395.38,
-   "return_pct": -60.46,
+   "equity": 398.85,
+   "return_pct": -60.12,
    "cash": 225.1,
    "open_positions": 12,
    "open_orders": 0,
@@ -375,7 +375,7 @@
    "max_drop_pct": 61.81,
    "enough_data": true,
    "last_error": null,
-   "vs_random_pct": -18.14
+   "vs_random_pct": -18.0
   },
   {
    "bot": "longshots",
@@ -397,7 +397,7 @@
    "max_drop_pct": 92.81,
    "enough_data": true,
    "last_error": null,
-   "vs_random_pct": -48.44
+   "vs_random_pct": -48.64
   }
  ]
 }
